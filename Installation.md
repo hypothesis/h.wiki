@@ -19,7 +19,7 @@ SYSTEMCTL_SKIP_REDIRECT=1
 #JAVA_OPTS="$JAVA_OPTS -Xss128k"
 ```
 
-Then cd to the hypothesis/h subdirectory and follow the instructions on the github page:
+Then cd to the hypothesis/h subdirectory and run the following commands:
 ```
 virtualenv --no-site-packages .
 source bin/activate
