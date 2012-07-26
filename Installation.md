@@ -26,3 +26,8 @@ virtualenv --no-site-packages .
 source bin/activate
 pip install -r requirements.txt
 ```
+
+To launch the service, you can use:
+```
+python run.py
+```
