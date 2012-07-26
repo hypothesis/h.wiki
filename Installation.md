@@ -3,6 +3,7 @@
 ```
 $ yum install --nogpgcheck http://nodejs.tchol.org/repocfg/fedora/nodejs-stable-release.noarch.rpm
 $ yum install nodejs-compat-symlinks npm python-{pip,virtualenv} rubygem-{compass,sass}
+[ Make sure to install at least version 0.12.2 of rubygem-compass. If not available as an RPM, you can use "gem install compass" ]
 $ npm install -g coffee-script handlebars uglify-js
 ```
 
