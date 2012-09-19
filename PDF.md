@@ -12,6 +12,6 @@ The annotator is known to load and function (somewhat) on some versions of FF.
 
 Needs investigation.
 
-### Pages on rendered on-demand, meaning annotations outside the viewport often fail to anchor.
+### Pages are rendered on-demand, meaning annotations outside the viewport often fail to anchor.
 
 After some spelunking, it appears a 'pagechange' event is fired when the page changes. (See [the source](https://github.com/mozilla/pdf.js/blob/master/web/viewer.js#L339))
