@@ -1,0 +1,17 @@
+For PDF support, [PDF.js](https://github.com/mozilla/pdf.js) is assumed.
+
+# Current Status
+
+The annotator is known to load and function (somewhat) on some versions of FF.
+
+# Future Work
+
+## Major Issues
+
+### Not loading on FF17
+
+Needs investigation.
+
+### Pages on rendered on-demand, meaning annotations outside the viewport often fail to anchor.
+
+After some spelunking, it appears a 'pagechange' event is fired when the page changes. (See [the source](https://github.com/mozilla/pdf.js/blob/master/web/viewer.js#L339))
