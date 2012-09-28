@@ -1,8 +1,6 @@
-This is a page for discussion about Matching Metamoderators, starting with a discussion between dwhly and pirroh most recently.
+This is a page for discussion about Matching Metamoderators, starting with a discussion between dwhly and pirroh on Sept 26, 2012
 
 I think there are some fundamental principles that might be good to frame the design requirements, and perhaps your discussions:
-
-(Your thoughts solicited here).
 
 ### It is metamoderation that determines reputation
 Moderation is where reputation is leveraged in a specific discussion.  But being metamoderated is how reputation is accumulated.
