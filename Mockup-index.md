@@ -20,7 +20,7 @@ I would honestly really prefer to use multiple pop up windows for this -jehan
 * Smaller black help pane and sorting tabs etc: http://jtremback.github.com/Hypothesis-Annotator-UI/build-1fab49f/index.html
 
 ### Activity Stream Mockups
-
+Although it seemed like a good idea at the time, I'm really glad we didn't use masonry here!
 * Masonry 3 column: http://jtremback.github.com/actStreamMock/build-acb1687/index.html
 * Masonry 2 column: http://jtremback.github.com/actStreamMock/build-9077353/index.html
 * Stream Sidebuttons: http://jtremback.github.com/actStreamMock/build-4f15445/index.html
@@ -29,19 +29,31 @@ I would honestly really prefer to use multiple pop up windows for this -jehan
 * Final layout (as of now): http://jtremback.github.com/actStreamMock/build-1327dbf/index.html
 
 ### Source Page in Frame:
+This is one thing that we could do when a user follows a link to an annotation, but doesn't have the extension. The source page is displayed in a frame with a detail view of the annotation in question alongside, displayed in a demi-sidebar.
 
 * http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html
 
-### Standalone Annotation:
+**Pros**
+* Replicates look and feel of sidebar
+* Design is consistent
+* User knows what they'll get when they install, just better
 
+**Cons**
+* Scrolling and heatmap is impossible due to XSS restrictions
+* This could cause confusion, especially if annotation is far down page
+
+### Standalone Annotation:
+This is another thing we could do if the user follows a link to an annotation without the extension. The annotation and the source quote are displayed side by side, in a format almost identical to the activity stream.
 * http://jtremback.github.com/standalone/build-a8213d8/index.html
 
+**Pros**
+* Design is very versatile
+* Could be unified with activity stream and printable views, this is really great because it simplifies the interface as a whole
+* Clear and does not cause confusion
 
-
-
-
-
-
+**Cons**
+* Does not emulate the sidebar interface like the other one does
+* Source page is a click away, and does not allow side-by-side with annotation detail
 
 New Fakebar:
 
