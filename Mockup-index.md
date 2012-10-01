@@ -65,6 +65,9 @@ This is another thing we could do if the user follows a link to an annotation wi
 * Does not emulate the sidebar interface like the other one does
 * Source page is a click away, and does not allow side-by-side with annotation detail
 
-New Fakebar:
+***
 
-to do
+### FakeBar Uno
+This mockup allows for easy development of designs relating to the sidebar, without having to get into the actual repo. Right now it shows the current state of the sidebar design, plus a new slideover effect for the detail view and heatmap pointers. Coming soon: Different format for bucket items, deep threading collapsing,
+
+* http://jtremback.github.com/fakebarUno/build-f053650/index.html 
