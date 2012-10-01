@@ -9,21 +9,21 @@ This captures the early design process that went into the perfection of the side
 * Another new style- colored stances: http://jtremback.github.com/build-ec7f13b/index.html
 * Final Style: http://jtremback.github.com/build-8fcf5b8/index.html#myAnchor
 
-
+***
 
 ### Registration Forms
 This captures the flow that should be used for the registration forms. This should allow the user to sign up and or log in and change their profile with a minimum of confusion. Note the use of a copy n paste confirmation code. This is a step that is not usually taken, but it keeps the user in the flow of one sidebar instance.
 
 * Reg forms: http://jtremback.github.com/scratchpad/build-51900a0/index.html
 
-
+***
 
 ### Help Pane
 I would honestly really prefer to use multiple pop up windows for this -jehan
 * Big Black Help pane: http://jtremback.github.com/Hypothesis-Annotator-UI/build-9bf2136/index.html
 * Smaller black help pane and sorting tabs etc: http://jtremback.github.com/Hypothesis-Annotator-UI/build-1fab49f/index.html
 
-
+***
 
 ### Activity Stream Mockups
 Although it seemed like a good idea at the time, I'm really glad we didn't use masonry here!
@@ -34,7 +34,7 @@ Although it seemed like a good idea at the time, I'm really glad we didn't use m
 * Stream Sidebuttons 3 (icon only): http://jtremback.github.com/actStreamMock/build-dd3af9b/index.html
 * Final layout (as of now): http://jtremback.github.com/actStreamMock/build-1327dbf/index.html
 
-
+***
 
 ### Source Page in Frame:
 This is one thing that we could do when a user follows a link to an annotation, but doesn't have the extension. The source page is displayed in a frame with a detail view of the annotation in question alongside, displayed in a demi-sidebar.
@@ -50,7 +50,7 @@ This is one thing that we could do when a user follows a link to an annotation, 
 * Scrolling and heatmap is impossible due to XSS restrictions
 * This could cause confusion, especially if annotation is far down page
 
-
+***
 
 ### Standalone Annotation:
 This is another thing we could do if the user follows a link to an annotation without the extension. The annotation and the source quote are displayed side by side, in a format almost identical to the activity stream.
