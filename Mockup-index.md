@@ -1,3 +1,6 @@
+##Early Concepts
+These were crafted by Jehan upon his joining the team and reflect blue sky imagining of what the interface could be, instead of the fine-tuning of later iterations. A slight inset blue shadow indicates a clickable area. The JS is not great, and you will need to refresh to "reverse your path" through the mockup.
+
 ### Early Concept A
 This concept uses a basic heatmap and bucket view, but injects the annotation detail right into the source page, below the source quotation. The aggressiveness and immediacy of this approach is striking- it takes full control of the source and changes it directly. No confining annotations to the edge of the screen like unwanted houseguests, they are put front and center as equal parts of the annotated document. There are also possibilities of maybe displaying bucket view horizontally instead of vertically- the heatmap would stretch vertically along the side as it does now, with a bucket unfolding across the center of the document, scrolling side-to-side with a swipe.
 
@@ -24,7 +27,9 @@ This is a refinement of C, and deals with some of the usability issues by adding
 
 * http://jtremback.github.com/Early-Layouts/build_d-385bc3e/index.html
 
-### Sidebar Development:
+***
+
+## Sidebar Development:
 This was based on early concept B, which is the concept we chose to focus on. It captures the early design process that went into the perfection of the sidebar as it is now. Much of the work was in structuring the markup, so look under the hood!
 
 * Very Early: http://jtremback.github.com/build1334680520/index.html
@@ -56,6 +61,12 @@ I would honestly really prefer to use multiple pop up windows for this -jehan
 
 ***
 
+##Axure Mockups
+These were made using Axure, an absolute positioning web mockup tool. What they lack in detail and realism they make up for in sheer number.
+
+
+***
+
 ### Nav Flow Variations
 This is an an Axure document with a mockup of a few basic nav flows. You will have to click around a bit to get it to work, could be better annotated
 * http://share.axure.com/BFQIQV/
@@ -71,6 +82,11 @@ This is an Axure document with several writer variations layed out on the same p
 ### Activity Stream Variations
 This document has a huge number of explorations of the activity stream. Take some time to look around. Var1 contains different annotation units, the rest are different compositions.
 * http://share.axure.com/IKR15E/
+
+***
+
+## Realistic Late-stage Designs
+These were made with the semi-finalized markup and visual style. They expand upon the basic sidebar interface to round out the interface and make it a complete app.
 
 ***
 
