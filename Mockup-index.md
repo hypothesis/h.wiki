@@ -11,6 +11,11 @@ This captures the early design process that went into the perfection of the side
 
 ***
 
+### Many Different Tab Styles
+* http://jtremback.github.com/tab-mockups/build-86bea30/index.html
+
+***
+
 ### Registration Forms
 This captures the flow that should be used for the registration forms. This should allow the user to sign up and or log in and change their profile with a minimum of confusion. Note the use of a copy n paste confirmation code. This is a step that is not usually taken, but it keeps the user in the flow of one sidebar instance.
 
