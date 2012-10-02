@@ -25,6 +25,24 @@ I would honestly really prefer to use multiple pop up windows for this -jehan
 
 ***
 
+### Nav Flow Variations
+This is an an Axure document with a mockup of a few basic nav flows. You will have to click around a bit to get it to work, could be better annotated
+* http://share.axure.com/BFQIQV/
+
+***
+
+### Writer Variations
+This is an Axure document with several writer variations layed out on the same page.
+* http://share.axure.com/ZSFE2O/
+
+***
+
+### Activity Stream Variations
+This document has a huge number of explorations of the activity stream. Take some time to look around. Var1 contains different annotation units, the rest are different compositions.
+* http://share.axure.com/IKR15E/
+
+***
+
 ### Activity Stream Mockups
 Although it seemed like a good idea at the time, I'm really glad we didn't use masonry here!
 * Masonry 3 column: http://jtremback.github.com/actStreamMock/build-acb1687/index.html
