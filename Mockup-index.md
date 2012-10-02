@@ -59,6 +59,18 @@ Although it seemed like a good idea at the time, I'm really glad we didn't use m
 
 ***
 
+### Browser Icon Vars
+These are a bunch of different styles of browser icons
+* http://imgur.com/a/Upon4#0
+
+***
+
+### Icon Embossing Vars
+These are a bunch of different ways of embossing icons
+* http://imgur.com/a/bpx2x
+
+***
+
 ### Source Page in Frame:
 This is one thing that we could do when a user follows a link to an annotation, but doesn't have the extension. The source page is displayed in a frame with a detail view of the annotation in question alongside, displayed in a demi-sidebar.
 
