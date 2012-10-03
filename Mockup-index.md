@@ -145,6 +145,6 @@ This is another thing we could do if the user follows a link to an annotation wi
 ***
 
 ### FakeBar Uno
-This mockup allows for easy development of designs relating to the sidebar, without having to get into the actual repo. Right now it shows the current state of the sidebar design, plus a new slideover effect for the detail view and heatmap pointers. Coming soon: Different format for bucket items, deep threading collapsing,
+This mockup allows for easy development of designs relating to the sidebar, without having to get into the actual repo. Right now it shows the current state of the sidebar design, plus a new slideover effect for the detail view and heatmap pointers. Coming soon: Different format for bucket items, deep threading collapsing. ONLY WORKS IN CHROME
 
 * http://jtremback.github.com/fakebarUno/build-f053650/index.html 
