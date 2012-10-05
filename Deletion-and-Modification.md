@@ -6,7 +6,7 @@ Though we imagine many potential subsequent refinements to these two features, s
 
 ### Deletion vs. Flag for Deletion
 
-_Deletion _
+_Deletion_
 
 A proposal is that annotations should only be able to be deleted outright by their authors—and then deleted completely only when those deletions have not been replied to by others.
 
