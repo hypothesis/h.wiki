@@ -18,7 +18,7 @@ No further direct annotations of the deleted annotation would be permitted.
 
 _Flag for Deletion_
 
-If another user with sufficiently high reputation (i.e. an administrator) wants to delete an annotation, they would flag it for deletion, and provide a rationale.   If the annotation had already been replied to, the rationale would be displayed instead.
+If another user with sufficiently high reputation (i.e. an administrator) wants to delete an annotation, they would **flag** it for deletion, and provide a rationale.   One can imagine different reputation levels might have different privileges. Some might be able to delete immediately, others might require a concurring metamoderation. If the annotation had already been replied to, the rationale would be displayed instead.  
 
 ### Modification
 
