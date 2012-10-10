@@ -152,3 +152,7 @@ This mockup allows for easy development of designs relating to the sidebar, with
 Here is a mockup of the "my history" view. This view shows all of the current user's annotations, ordered by recency.
 
 * http://jtremback.github.com/fakebarUno/build-5f087a3/index.html
+
+Here are the new toolbar controls, they are shown in full when the user hovers them.
+
+* http://jtremback.github.com/fakebarUno/build-a5b7892/index.html
