@@ -22,6 +22,7 @@ This could be done by allowing them to choose a username. To accommodate many us
 * Users have the opportunity to mint a new name upon sign-up.
 * Some users have already reserved a username, under the assumption that usernames will exist.
 * The possibility exists for users to control multiple personas or profiles with the same authentication credentials.
+* Users might enjoy the opportunity to pick and use a short, memorable username.
 
 ### Cons
 
@@ -42,4 +43,4 @@ Have users provide their email address as an identity. In a manner similar to Go
 ### Cons
 
 * It may be possible that most users' primary email addresses are tied to their real world identities. Minting a new pseudonym would require registering a new e-mail address.
-* Users might enjoy the opportunity to pick and use a short, memorable username.
+* Users might miss having the opportunity to pick and use a short, memorable username.
