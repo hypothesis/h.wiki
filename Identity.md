@@ -45,3 +45,13 @@ Have users provide their email address as an identity. In a manner similar to Go
 * It may be possible that most users' primary email addresses are tied to their real world identities. Minting a new pseudonym would require registering a new e-mail address.
 * Users might miss having the opportunity to pick and use a short, memorable username.
 * The identity system is tied to DNS. While major identity providers can be expected not to re-use or otherwise transfer ownership of an e-mail address, domain names may change hands frequently.
+
+## Some combination of the above
+It may be possible to unite the proposals. For example, usernames could be allowed to contain an '@' symbol if and only if the username is identical to the user's email address.
+
+### Pros
+* Users get to choose a username
+* By defaulting to using the email address as a username, sign-up friction can be reduced
+
+### Cons
+* Namespace clashes can still occur (with accounts on other services)
