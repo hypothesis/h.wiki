@@ -23,6 +23,7 @@ This could be done by allowing them to choose a username. To accommodate many us
 * Some users have already reserved a username, under the assumption that usernames will exist.
 * The possibility exists for users to control multiple personas or profiles with the same authentication credentials.
 * Users might enjoy the opportunity to pick and use a short, memorable username.
+* Users could change their stored e-mail address without having to migrate their identity.
 
 ### Cons
 
