@@ -4,5 +4,6 @@ This could be done by allowing them to choose a username (at least 15 case insen
 
 Users can assert their real name either by making their username close enough to this identity that others can distinguish it, or by asserting their real name in a profile field for Name (though this field could be filled with anything theoretically).
 
+A critical consideration for reputation based systems is limiting the availability of 'cheap pseudonyms'.  While email addresses are not trivial to get, they are available in reasonably sufficient numbers (for instance, it's relatively simple to obtain, say, 10 email addresses from various services) that it may make sense to limit usernames to another scarce resource.  Two factor authentication via SMS is one widely deployed approach, which limits usernames based on the scarcity of telephone numbers, and more specifically mobile devices that support SMS.  Since obtaining another telephone number usually requires a separate contract with a commercial entity, this creates substantial headwind against manufacturing additional identities purely for the sake of initiating attacks on reputation systems.
 
 
