@@ -13,6 +13,7 @@ http://pinterest.com/iphone/bookmarklet/
 http://pinterest.com/about/goodies/
 
 Thoughts:
+
 1) Choose a stable, simple URL to locate our bookmarklet.  This should not only house the bookmarklet, but also a simple set of step-by-step directions to drag it onto 
 http://hypothes.is/bookmarklet
 
