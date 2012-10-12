@@ -4,7 +4,7 @@ This wiki is the main source of documentation for developers interested in using
 
 ### Installation
 
-[How to install hypothes.is locally](https://github.com/hypothesis/h/wiki/Installation)
+[How to install hypothes.is locally](https://github.com/hypothesis/h/wiki/Installation).
 
 ### Mockups
 
