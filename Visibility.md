@@ -9,6 +9,7 @@ Visibile only to you.
 
 ## Personal (visible by direct link only)
 (this may be a bad choice of terminology)
+
 Not generally visible on a page, but if you explicitly share the link, then others can see it. This may be an important bridge for us to help encourage annotation of pages for use as supporting detail for blog posts, articles, etc. 
 
 ### Closed
