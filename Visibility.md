@@ -8,10 +8,11 @@ We can imagine a number of visibility "modes" for annotations:
 Visibile only to you.
 
 ## Personal (visible by direct link only)
+(this may be a bad choice of terminology)
 Not generally visible on a page, but if you explicitly share the link, then others can see it. This may be an important bridge for us to help encourage annotation of pages for use as supporting detail for blog posts, articles, etc. 
 
 ### Closed
-No one can reply to this annotation-- strictly for your own private use.
+Anyone with the link can view, but no one can reply to this annotation.
 
 ### Open
 Anyone can also reply to the annotation-- but again, the annotation is otherwise not generally discoverable by visiting the page.
