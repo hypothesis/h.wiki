@@ -8,7 +8,7 @@ This wiki is the main source of documentation for developers interested in using
 
 ### Mockups
 
-[Mockups of key functionality](https://github.com/hypothesis/h/wiki/Mockup-index) we have built or are intending to build
+[Mockups of key functionality](https://github.com/hypothesis/h/wiki/Mockup-index) we have built or are intending to build.
 
 ### Discuss / Listen / Lurk / Contact
 
