@@ -4,7 +4,7 @@ The identity model used by Hypothes.is is a crucial design decision and comes wi
 
 A critical consideration for reputation-based systems is the availability of 'cheap pseudonyms'. While email addresses are not trivial to get, it's relatively simple to obtain several from various services. Therefore, it may make sense to tie usernames to an even scarcer resource. Two factor authentication via SMS is one widely deployed approach, which limits usernames based on the scarcity of telephone numbers, and more specifically mobile devices that support SMS. Since obtaining another telephone number often requires a separate contract with a commercial entity which creates a substantial barrier against the manufacturing of additional identities purely for the sake of initiating attacks on the reputation system.
 
-Also, checking email addresses against spam blacklists might provide additional insight into the likely integrity of users, and could be a factor in terms of how to onboard new users.
+Also, checking email addresses against spam blacklists might provide additional insight into the likely integrity of users, and could be a factor in terms of how to onboard them.
 
 # Goals
 
