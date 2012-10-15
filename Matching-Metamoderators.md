@@ -2,8 +2,7 @@ This is a page for discussion about Matching Metamoderators, and incorporates no
 
 Metamoderation is a process by which a member of a community, knowledgable about a specific domain, will be invited to review a single interaction (an annotation or a reply) within that community in order to help calibrate the quality of that interaction.  A question is: how should potential metamoderators be matched to opportunities to do so?
 
-### It is metamoderation that determines reputation
-Moderation is where reputation is leveraged in a specific discussion.  But being metamoderated is how reputation is accumulated.
+Some thoughts:
 
 ### A 100% emergent approach.  
 i.e The contributions and interactions between individuals within the system, over many transactions and iterations, are the only inputs that should guide matching metamoderation.  we don't pre-seed individuals by importing external judgements about them (published papers, biographies, linkedin profiles, degrees, external ratings, etc).
@@ -25,6 +24,9 @@ In other words, we want to make sure that we don't irritate experts by wasting t
 
 ### Matching metamoderators is done through the power of suggestion.  
 We can't *force* people, particularly experts, to metamoderate anything.  Therefore the algorithm needs to present a prioritized list to candidate metamoderators of where we think their expertise can be best applied.  If we do a good job, an "opportunity" at or near the top of the list will intrigue them, and they'll help us by clicking through and evaluating.  "High priority" opportunities that don't get accepted will continue to roll to additional candidates.  We should display a value that shows how good of a match we think any opportunity is for an individual. 
+
+### Metamoderation that determines reputation
+Moderation is where reputation is leveraged in a specific discussion.  But being metamoderated is how reputation is accumulated.
 
 ### The more time, and the more interactions that happen, the better the matching gets.
 Over time, the algorithm should get better.  How do we design for this and perform against it.
