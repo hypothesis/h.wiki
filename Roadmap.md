@@ -1,12 +1,14 @@
 ## DRAFT Roadmap of releases
 
-### Developer release
+### DB release
 -	Unify live and reserved username db
+
+### Developer release
 -	Chrome extension
--	UI improvements (slide over, etc)
+-	UI improvements (slide over, replies)
 -	Improve documentation
 
-## Personal research release
+###  Personal research release
 -	Personal annotations
 -	Highlighting
 -	Delete and modify  / edit annotations
@@ -17,21 +19,21 @@
 -	FF extension
 -	User documentation
 
-## Group release
+### Group release
 -	Group administrator
 -	Ability to select visibility of groups when annotating
 
-## Moderation release
+###  Moderation release
 -	Flags
 -	Two factor auth
 -	Upvotes / downvotes
 
-## Meta-moderation release
+###  Meta-moderation release
 -	Meta-moderation matching
 -	Meta-moderation activity stream
 
-## Social release
+###  Social release
 -	Following
 
-## Embedded release
+###  Embedded release
 -	Features targeted at supporting the embedding of h. 
