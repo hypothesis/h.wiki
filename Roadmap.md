@@ -4,8 +4,9 @@
 -	Unify live and reserved username db
 
 ### Developer release
--	Chrome extension
--	UI improvements (slide over, replies)
+-	Angular, horus
+-       Chrome extension
+-	UI improvements (slide over, replies, collapsing threads)
 -	Improve documentation
 
 ###  Personal research release
