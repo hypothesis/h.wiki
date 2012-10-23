@@ -9,7 +9,7 @@
 -	UI improvements (slide over, replies, collapsing threads)
 -	Improve documentation
 
-###  Personal research release
+###  Personal research release (0.2)
 -	Personal annotations
 -	Highlighting
 -	Delete and modify  / edit annotations
@@ -20,11 +20,11 @@
 -	FF extension
 -	User documentation
 
-### Group release
+### Group release (0.3)
 -	Group administrator
 -	Ability to select visibility of groups when annotating
 
-###  Moderation release
+###  Moderation release (0.4)
 -	Flags
 -	Two factor auth
 -	Upvotes / downvotes
