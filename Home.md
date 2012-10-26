@@ -4,7 +4,7 @@ This wiki is the main source of documentation for developers interested in using
 
 ### Installation
 
-[How to install hypothes.is locally](https://github.com/hypothesis/h/wiki/Installation).
+[How to install hypothes.is locally](installation).
 
 ### Roadmap
 
@@ -12,8 +12,8 @@ The project maintains a high level [roadmap](roadmap) of future versions, subjec
 
 ### Mockups
 
-[Mockups of key functionality](https://github.com/hypothesis/h/wiki/Mockup-index) we have built or are intending to build.
+[Mockups of key functionality](mockup-index) we have built or are intending to build.
 
 ### Discuss / Listen / Lurk / Contact
 
-You can find [all the ways to talk to or listen to us here](https://github.com/hypothesis/h/wiki/Discuss,-Listen,-Lurk,-Contact).
+You can find [all the ways to talk to or listen to us here](Discuss,-Listen,-Lurk,-Contact).
