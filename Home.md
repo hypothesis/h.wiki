@@ -6,6 +6,10 @@ This wiki is the main source of documentation for developers interested in using
 
 [How to install hypothes.is locally](https://github.com/hypothesis/h/wiki/Installation).
 
+### Roadmap
+
+The project maintains a high level [roadmap](roadmap) of future versions, subject to ongoing revision.
+
 ### Mockups
 
 [Mockups of key functionality](https://github.com/hypothesis/h/wiki/Mockup-index) we have built or are intending to build.
