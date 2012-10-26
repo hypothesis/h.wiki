@@ -1,3 +1,92 @@
+###Threadcollapsing
+This shows a possible way for us to fit deep threading into the limited space in our sidebar. Threads that are above or below the viewport have their indentation collapsed, and no longer take up space.
+
+Here is a basic view to prove how it works.
+* http://jtremback.github.com/fakebarUno/build-bde7f2c/index.html
+
+Here is an intermediate version that does not work quite right
+* http://jtremback.github.com/fakebarUno/build-e7f7897-A/index.html
+
+Here is a more finalized version that collapses by level, still needs refinement
+* http://jtremback.github.com/fakebarUno/build-e7f7897/index.html
+
+
+***
+
+### FakeBar Uno
+This mockup allows for easy development of designs relating to the sidebar, without having to get into the actual repo. Right now it shows the current state of the sidebar design, plus a new slideover effect for the detail view and heatmap pointers. Coming soon: Different format for bucket items, deep threading collapsing. 
+
+* http://jtremback.github.com/fakebarUno/build-f053650/index.html 
+
+Here is a mockup of the "my history" view. This view shows all of the current user's annotations, ordered by recency.
+
+* http://jtremback.github.com/fakebarUno/build-5f087a3/index.html
+
+Here are the new toolbar controls, they are shown in full when the user hovers them.
+
+* http://jtremback.github.com/fakebarUno/build-a5b7892/index.html
+
+***
+
+### Source Page in Frame:
+This is one thing that we could do when a user follows a link to an annotation, but doesn't have the extension. The source page is displayed in a frame with a detail view of the annotation in question alongside, displayed in a demi-sidebar.
+
+* http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html
+
+**Pros**
+* Replicates look and feel of sidebar
+* Design is consistent
+* User knows what they'll get when they install, just better
+
+**Cons**
+* Scrolling and heatmap is impossible due to XSS restrictions
+* This could cause confusion, especially if annotation is far down page
+
+***
+
+### Standalone Annotation:
+This is another thing we could do if the user follows a link to an annotation without the extension. The annotation and the source quote are displayed side by side, in a format almost identical to the activity stream.
+* http://jtremback.github.com/standalone/build-a8213d8/index.html
+
+**Pros**
+* Design is very versatile
+* Could be unified with activity stream and printable views, this is really great because it simplifies the interface as a whole
+* Clear and does not cause confusion
+
+**Cons**
+* Does not emulate the sidebar interface like the other one does
+* Source page is a click away, and does not allow side-by-side with annotation detail
+
+***
+
+## Realistic Late-stage Designs
+These were made with the semi-finalized markup and visual style. They expand upon the basic sidebar interface to round out the interface and make it a complete app.
+
+***
+
+### Activity Stream Mockups
+Although it seemed like a good idea at the time, I'm really glad we didn't use masonry here!
+* Masonry 3 column: http://jtremback.github.com/actStreamMock/build-acb1687/index.html
+* Masonry 2 column: http://jtremback.github.com/actStreamMock/build-9077353/index.html
+* Stream Sidebuttons: http://jtremback.github.com/actStreamMock/build-4f15445/index.html
+* Stream Sidebuttons 2 (linkbutton style): http://jtremback.github.com/actStreamMock/build-ab04a68/index.html
+* Stream Sidebuttons 3 (icon only): http://jtremback.github.com/actStreamMock/build-dd3af9b/index.html
+* Final layout (as of now): http://jtremback.github.com/actStreamMock/build-1327dbf/index.html
+
+***
+
+### Browser Icon Vars
+These are a bunch of different styles of browser icons
+* http://imgur.com/a/Upon4#0
+
+***
+
+### Icon Embossing Vars
+These are a bunch of different ways of embossing icons
+* http://imgur.com/a/bpx2x
+
+***
+
 ##Early Concepts
 These were crafted by Jehan upon his joining the team and reflect blue sky imagining of what the interface could be, instead of the fine-tuning of later iterations. A slight inset blue shadow indicates a clickable area. The JS is not great, and you will need to refresh to "reverse your path" through the mockup.
 
@@ -83,76 +172,3 @@ This is an Axure document with several writer variations layed out on the same p
 This document has a huge number of explorations of the activity stream. Take some time to look around. Var1 contains different annotation units, the rest are different compositions.
 * http://share.axure.com/IKR15E/
 
-***
-
-## Realistic Late-stage Designs
-These were made with the semi-finalized markup and visual style. They expand upon the basic sidebar interface to round out the interface and make it a complete app.
-
-***
-
-### Activity Stream Mockups
-Although it seemed like a good idea at the time, I'm really glad we didn't use masonry here!
-* Masonry 3 column: http://jtremback.github.com/actStreamMock/build-acb1687/index.html
-* Masonry 2 column: http://jtremback.github.com/actStreamMock/build-9077353/index.html
-* Stream Sidebuttons: http://jtremback.github.com/actStreamMock/build-4f15445/index.html
-* Stream Sidebuttons 2 (linkbutton style): http://jtremback.github.com/actStreamMock/build-ab04a68/index.html
-* Stream Sidebuttons 3 (icon only): http://jtremback.github.com/actStreamMock/build-dd3af9b/index.html
-* Final layout (as of now): http://jtremback.github.com/actStreamMock/build-1327dbf/index.html
-
-***
-
-### Browser Icon Vars
-These are a bunch of different styles of browser icons
-* http://imgur.com/a/Upon4#0
-
-***
-
-### Icon Embossing Vars
-These are a bunch of different ways of embossing icons
-* http://imgur.com/a/bpx2x
-
-***
-
-### Source Page in Frame:
-This is one thing that we could do when a user follows a link to an annotation, but doesn't have the extension. The source page is displayed in a frame with a detail view of the annotation in question alongside, displayed in a demi-sidebar.
-
-* http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html
-
-**Pros**
-* Replicates look and feel of sidebar
-* Design is consistent
-* User knows what they'll get when they install, just better
-
-**Cons**
-* Scrolling and heatmap is impossible due to XSS restrictions
-* This could cause confusion, especially if annotation is far down page
-
-***
-
-### Standalone Annotation:
-This is another thing we could do if the user follows a link to an annotation without the extension. The annotation and the source quote are displayed side by side, in a format almost identical to the activity stream.
-* http://jtremback.github.com/standalone/build-a8213d8/index.html
-
-**Pros**
-* Design is very versatile
-* Could be unified with activity stream and printable views, this is really great because it simplifies the interface as a whole
-* Clear and does not cause confusion
-
-**Cons**
-* Does not emulate the sidebar interface like the other one does
-* Source page is a click away, and does not allow side-by-side with annotation detail
-
-***
-
-### FakeBar Uno
-This mockup allows for easy development of designs relating to the sidebar, without having to get into the actual repo. Right now it shows the current state of the sidebar design, plus a new slideover effect for the detail view and heatmap pointers. Coming soon: Different format for bucket items, deep threading collapsing. 
-
-* http://jtremback.github.com/fakebarUno/build-f053650/index.html 
-
-Here is a mockup of the "my history" view. This view shows all of the current user's annotations, ordered by recency.
-
-* http://jtremback.github.com/fakebarUno/build-5f087a3/index.html
-
-Here are the new toolbar controls, they are shown in full when the user hovers them.
-
-* http://jtremback.github.com/fakebarUno/build-a5b7892/index.html
