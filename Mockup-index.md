@@ -1,3 +1,9 @@
+###fakebarDos
+Built with markup of the app from around halloween, this is even higher fidelity and will be used to finalize design for the personal research release
+
+Here it is with a visibility selector and the ability to reply, favorite, and flag annotations
+* http://jtremback.github.com/fakebarDos/build-d2709a9//index.html
+
 ###Threadcollapsing
 This shows a possible way for us to fit deep threading into the limited space in our sidebar. Threads that are above or below the viewport have their indentation collapsed, and no longer take up space.
 
@@ -171,4 +177,3 @@ This is an Axure document with several writer variations layed out on the same p
 ### Activity Stream Variations
 This document has a huge number of explorations of the activity stream. Take some time to look around. Var1 contains different annotation units, the rest are different compositions.
 * http://share.axure.com/IKR15E/
-
