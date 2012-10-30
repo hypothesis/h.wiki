@@ -4,7 +4,6 @@
 -	Unify live and reserved username db
 
 ### Extension release (0.1)
--	Angular, horus
 -       Chrome extension
 -	UI improvements (slide over, replies, collapsing threads)
 -	Improve documentation
