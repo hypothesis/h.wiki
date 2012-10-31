@@ -6,7 +6,7 @@ Currently hypertext link anchors do not support the ability for outside individu
 
 ## Getting the link 
 
-All annotations will have a share icon visible on hover in the detail view after they are created. Hovering over this link will expose a link which can be pasted into any communication (hypertext anchor, tweet, post, etc).  There may also be a shorten function which would take a regular link (https://hypothes.is/a/Ju7fYlNd9s) and create something shorter+
+All annotations will have a share icon visible on hover in the detail view after they are created. Hovering over this link will expose a link which can be pasted into any communication (hypertext anchor, tweet, post, etc).  There may also be a shorten function which would take a regular link (e.g. https://hypothes.is/a/Ju7fYlNd9s) and create something shorter+
 
 ## Link syntax
 
