@@ -2,7 +2,7 @@
 
 Annotations should be able to be linked to directly with a unique URI.  This includes replies to annotations (which are structurally annotations themselves).  For the sake of simplicity, we'll refer to both root annotations and their replies collectively as annotations here.
 
-Currently hypertext link anchors do not support the ability for outside individuals to effectively specify arbitrary sub-page text selections, nor do they support directives for the browser to fetch annotations from remote stores to overlay against those selections.  Thus, until such a time as we have these capabilities, linking to annotations requires an intermediary service, such as hypothes.is, to receive the click request and then attempt to fulfill it by juxtaposing the annotation with the context to which it refers.
+Currently hypertext link anchors do not support the ability for outside individuals to effectively specify arbitrary sub-page text selections, nor do they support directives for the browser to fetch annotations from remote stores to overlay against those selections.  Thus, until such a time as we have these capabilities, linking to annotations requires an intermediary service, such as hypothes.is, to receive the click request and then attempt to fulfill it by juxtaposing the annotation together with the context to which it refers.
 
 ## Getting the link 
 
