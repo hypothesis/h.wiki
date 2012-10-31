@@ -2,7 +2,7 @@
 
 Annotations should be able to be linked to directly with a unique URI.  This includes replies to annotations (which are structurally annotations themselves).  For the sake of simplicity, we'll refer to both root annotations and their replies collectively as annotations here.
 
-Currently hypertext link anchors do not support the ability for outside individuals to effectively specify arbitrary sub-page text selections, nor do they support directives for the browser to fetch annotations from remote stores to overlay against those selections.  Thus, until such a time as we have such capabilities, linking to annotations requires an intermediary service, such as hypothes.is, to receive the click request and then attempt to fulfill it by juxtaposing the annotation with the context to which it refers.
+Currently hypertext link anchors do not support the ability for outside individuals to effectively specify arbitrary sub-page text selections, nor do they support directives for the browser to fetch annotations from remote stores to overlay against those selections.  Thus, until such a time as we have these capabilities, linking to annotations requires an intermediary service, such as hypothes.is, to receive the click request and then attempt to fulfill it by juxtaposing the annotation with the context to which it refers.
 
 ## Getting the link 
 
@@ -22,6 +22,12 @@ Clicking on a link to an annotation might result in several different behaviors.
 
 ### With extension installed
 
-If the user clicking a hypothes.is link
+If the user clicking a hypothes.is link has our extension installed, clicking an h. annotation link should take them to the source page in question (http://nytimes...), scroll that page to the source selected by the annotation (or its great-grandparent, for instance if its not the root annotation), pop out the sidebar and show the annotation linked to, along with the direct parent of that annotation (which may be the selected source text, or may be another annotation it is a reply to).
+
+### Without extension installed
+
+Without the extension, because of cross-domain restrictions, we cannot actively scroll the source to the relevant selection.  However, it's likely still favorable if possible to show the source, positioned at its top, in a frame if necessary with the sidebar in detail view popped out.
+
+Some sites don't like being stuck in a frame and will try to break out (the nytimes among them).  For these sites, if the user doesn't have the extension installed, we may need to create an interstitial/landing page for the user to be directed to instead.  One requirement for this would probably be that we maintain a table/directory of sites that cannot be framed and reference this in determining which version to show users.
 
 
