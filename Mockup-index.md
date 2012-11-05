@@ -1,8 +1,8 @@
 ###fakebarDos
 Built with markup of the app from around halloween, this is even higher fidelity and will be used to finalize design for the personal research release
 
-Here it is with a visibility selector and the ability to reply, favorite, and flag annotations
-* http://jtremback.github.com/fakebarDos/build-d2709a9//index.html
+Here it is with a visibility selector and the ability to reply, favorite, share, and flag annotations
+* http://jtremback.github.com/fakebarDos/build-9c21b00/index.html
 
 ###Threadcollapsing
 This shows a possible way for us to fit deep threading into the limited space in our sidebar. Threads that are above or below the viewport have their indentation collapsed, and no longer take up space.
