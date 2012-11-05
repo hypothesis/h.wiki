@@ -31,7 +31,7 @@ One can imagine different reputation levels might have different privileges. Fla
 ###Jtremback's interpretation
 Made some changes that I believe simplify the process.
 
-### Edit/Delete
+### Self Edit/Delete
 I propose that we simply allow users to edit their own annotations using the pen icon that is normally used to reply to other's annotations, possibly with some minor visual changes to indicate the different functionality.
 
 If a user wishes to delete their annotation entirely, they simply delete the whole body.
