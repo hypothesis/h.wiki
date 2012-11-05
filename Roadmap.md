@@ -22,6 +22,7 @@
 ### Group release (0.3)
 -	Group administrator
 -	Ability to select visibility of groups when annotating
+* Favoriting
 
 ###  Moderation release (0.4)
 -	Flags
