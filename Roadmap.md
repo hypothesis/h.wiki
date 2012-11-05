@@ -11,23 +11,27 @@
     * collapsing threads
 -	Improve documentation
 
-###  Personal research release (0.2)
+###  Personal research release - A (0.2)
 -	Personal annotations
 -	Highlighting
 -	Delete and modify  / edit annotations
--	My annotations view
 -	Markdown
 -	Link to an annotation
--	Improved PDF support
--	FF extension
--	User documentation
 
-### Group release (0.3)
+### Personal research release - B (0.3)
+* My annotations view
+* Search
+* Tagging
+* Improved PDF support
+* FF extension
+* User documentation
+
+### Group release (0.4)
 -	Group administrator
 -	Ability to select visibility of groups when annotating
 * Favoriting
 
-###  Moderation release (0.4)
+###  Moderation release (0.5)
 -	Flags
 -	Two factor auth
 -	Upvotes / downvotes
