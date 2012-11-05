@@ -14,7 +14,7 @@
 ###  Personal research release - A (0.2)
 -	Personal annotations
 -	Highlighting
--	Delete and modify  / edit annotations
+-	Delete and modify  / edit annotations ([desc](https://github.com/hypothesis/h/wiki/Deletion-and-Modification), mockup)
 -	Markdown
 -	Link to an annotation
 
