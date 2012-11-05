@@ -5,7 +5,10 @@
 
 ### Extension release (0.1)
 -       Chrome extension
--	UI improvements (slide over, replies, collapsing threads)
+-	UI improvements
+* * slide over
+* * replies
+* * collapsing threads
 -	Improve documentation
 
 ###  Personal research release (0.2)
