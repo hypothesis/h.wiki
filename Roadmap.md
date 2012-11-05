@@ -16,7 +16,7 @@
 -	Highlighting
 -	Delete and modify  / edit annotations ([desc](https://github.com/hypothesis/h/wiki/Deletion-and-Modification), mockup)
 -	Markdown
--	Link to an annotation
+-	Link to an annotation ([desc](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), mockup)
 
 ### Personal research release - B (0.3)
 * My annotations view
