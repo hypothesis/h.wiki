@@ -20,14 +20,4 @@ SYSTEMCTL_SKIP_REDIRECT=1
 #JAVA_OPTS="$JAVA_OPTS -Xss128k"
 ```
 
-Then cd to the hypothesis/h subdirectory and run the following commands:
-```
-virtualenv --no-site-packages .
-source bin/activate
-pip install -r requirements.txt
-```
-
-To launch the service, you can use:
-```
-python run.py
-```
+Then run the following commands from the README from the directory where you've cloned the repository.
