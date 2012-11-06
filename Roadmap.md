@@ -3,7 +3,7 @@
 ### Unified DB release
 -	Unify live and reserved username db
 
-### Extension release (0.1) - CURRENT
+### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 -       Chrome extension
 -	UI improvements
     * slide over
