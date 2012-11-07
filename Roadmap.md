@@ -19,7 +19,7 @@
 -	Link to an annotation ([desc](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 
 ### Personal research release - B (0.3)
-* My annotations view([mockup, click on clock icon in control bar(http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
+* My annotations view([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 * Search
 * Tagging
 * Improved PDF support
