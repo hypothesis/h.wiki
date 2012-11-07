@@ -1,19 +1,19 @@
 ## DRAFT Roadmap of releases
 
-### Unified DB release
+### ~~Unified DB release~~
 -	Unify live and reserved username db
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 -       Chrome extension
 -	UI improvements
     * slide over([mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
-    * replies
+    * ~~replies~~
     * collapsing threads([mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
 -	Improve documentation
 
 ###  Personal research release - A (0.2)
 -	Personal annotations
--	Highlighting
+-	~~Highlighting~~
 -	Delete and modify / edit annotations ([desc](https://github.com/hypothesis/h/wiki/Deletion-and-Modification), mockup)
 -	Markdown
 -	Link to an annotation ([desc](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
