@@ -1,6 +1,9 @@
 ###fakebarDos
 Built with markup of the app from around halloween, this is even higher fidelity and will be used to finalize design for the personal research release
 
+More full featured vis. display
+* http://jtremback.github.com/fakebarDos/build-cea4d78/index.html
+
 Here it is with a visibility selector and the ability to reply, favorite, share, and flag annotations
 * http://jtremback.github.com/fakebarDos/build-9c21b00/index.html
 
