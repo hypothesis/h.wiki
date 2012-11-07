@@ -36,9 +36,7 @@ I propose that we simply allow users to edit their own annotations using the pen
 
 If a user wishes to delete their annotation entirely, they simply delete the whole body.
 
-This preserves a record of the annotation having occurred and preserves the tree structure. The downside to this is that it cheapens deletion. This is undesirable in our system, which values permanence. 
-
-To counteract this downside, all edits and deletions made after the annotation has been replied to could be piped into the metamoderation system and would need to be approved by a metamoderator or two before being applied. Edits and deletions made before the annotation has been replied to would be applied immediately.
+This preserves a record of the annotation having occurred and preserves the tree structure. The downside to this is that it cheapens deletion. To counteract this, editing the content could carry a reputational cost.
 
 ### Amendment
 Similarly.  If an annotation has not been replied to, it should be able to be modified without restriction.  Otherwise, it should only be able to be amended.  The display should include a “Amended on (date/time)” stamp, and then the subsequent text.
