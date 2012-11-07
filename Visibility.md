@@ -29,3 +29,8 @@ Shown as being authored by the group, but visible to anyone else as well. Groups
 
 ## Global
 Visible to anyone, no restrictions in replying.
+
+# Mockup
+Here is a mockup of a visibility scheme that includes Public, Private, and the option to share with a number of groups. 
+
+* http://jtremback.github.com/fakebarDos/build-cea4d78/index.html
