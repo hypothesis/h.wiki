@@ -28,7 +28,14 @@ A Flag for Deletion option might be available within the list of other flags sti
 One can imagine different reputation levels might have different privileges. Flags by some might result in deletion immediately, others might require a concurring metamoderation. If the annotation had already been replied to, the rationale would be displayed instead. 
 
 ***
-###Jtremback's interpretation
+###Interpretation discussed by tilgovi and jtremback on IRC at one point (i may be misinterpreting tilgovi's idea)
+
+###Self Edit
+
+The user can edit however they, including deleting the whole body, however there is a link to reveal the original annotation.
+
+***
+###Jtremback's interpretation 1
 Made some changes that I believe simplify the process.
 
 ### Self Edit/Delete
