@@ -32,7 +32,7 @@ One can imagine different reputation levels might have different privileges. Fla
 
 ###Self Edit
 
-The user can edit however they, including deleting the whole body, however there is a link to reveal the original annotation.
+The user can edit however they, including deleting the whole body, however there is a link to reveal the original annotation. At the expense of some reputation, the user can choose to omit the link to the original, effectively deleting it.
 
 ***
 ###Jtremback's interpretation 1
