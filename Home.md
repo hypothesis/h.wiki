@@ -17,7 +17,7 @@ The project maintains a high level [roadmap](wiki/roadmap) of future versions, s
 ### Large Problems
 
 * [Matching metamoderators](wiki/matching-metamoderators)
-* [Robust anchoring](wiki/robust-anchoring)
+* [Robust anchoring](wiki/Robust-anchoring)
 * [Linking to annotations](wiki/linking-to-an-annotation)
 
 ### Discuss / Listen / Lurk / Contact
