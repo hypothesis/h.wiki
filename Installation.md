@@ -1,23 +1,13 @@
-## Fedora
+To make things as easy as possible for all downstream consumers of the project, installation instructions for various platforms can be found in the source repository itself. Links are provided here for your convenience.
 
-```
-$ yum install --nogpgcheck http://nodejs.tchol.org/repocfg/fedora/nodejs-stable-release.noarch.rpm
-$ yum install nodejs-compat-symlinks npm python-{pip,virtualenv} rubygem-{compass,sass}
-[ Make sure to install at least version 0.12.2 of rubygem-compass. If not available as an RPM, you can use "gem install compass" ]
-$ npm install -g coffee-script handlebars uglify-js
-```
+Feel free to add a section for a new platform, particularly if you think it may be a niche use case. Pull requests which create an `Install.<Platform>.rst` are preferred. And of course, edits to existing docs should be done in a pull request.
 
-Follow the instructions on this page to build and install the elasticsearch server, but don't start it just yet: https://github.com/tavisto/elasticsearch-rpms
+## Included in the source
+* [Debian](Install.Debian.rst)
+* [Fedora](Install.Fedora.rst)
+* [Ubuntu](Install.Ubuntu.rst)
+* [Generic](Install.rst)
 
-Before you start the elasticsearch daemon:
+## Other, community-contributed instructions
 
-1. Edit the /etc/init.d/elasticsearch script and insert the following line at the beginning of the script (before it sources /etc/rc.d/init.d/functions):
-```
-SYSTEMCTL_SKIP_REDIRECT=1
-```
-2. In /usr/share/elasticsearch/bin/elasticsearch.in.sh, comment out the javaopts that reduces the per-thread stack:
-```
-#JAVA_OPTS="$JAVA_OPTS -Xss128k"
-```
-
-Then run the following commands from the README from the directory where you've cloned the repository.
+Add yours here.
