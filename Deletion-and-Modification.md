@@ -10,9 +10,9 @@ A proposal is that annotations should only be able to be deleted outright by the
 
 A delete control would probably be available within the sidebar, at the location of the specific annotation... perhaps grouped among the others that appear at upper right on hover.
 
-If an annotation has been replied to by someone else, then a deletion request should be accompanied by a rationale for the deletion, which would be displayed instead, and the deletion should have a negative impact on the users reputation.  Any preceding negative (meta) moderation that had already taken place, along with reputation impact, would persist despite the request for deletion.
+Selecting delete reveals a confirm/cancel dialog, along with a text entry box that allows a rationale to be provided.  Any preceding negative (meta) moderation that had already taken place, along with reputation impact, would persist despite the request for deletion.
 
-In effect, the annotation data structure itself would remain, but the original body would be (replaced?) by the rationale for deletion.  Both the original date of creation and the deletion request date should probably be preserved somehow.
+In effect, the annotation data structure itself would remain, but the original body would be (replaced?) by the rationale for deletion.  The user's name and the original date of annotation will be obscured.  The username will be replaced by "[deleted]" and the date will be replaced with the deletion date.
 
 No further direct annotations of the deleted annotation would be permitted. 
 
