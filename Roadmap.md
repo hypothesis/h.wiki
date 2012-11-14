@@ -4,7 +4,7 @@
 -	Unify live and reserved username db
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
--       Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [description](https://github.com/hypothesis/h/wiki/Browser-extension))
+-       Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
 -	UI improvements
     * slide over ([mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
     * ~~replies~~
@@ -14,9 +14,9 @@
 ###  Personal research release - A (0.2)
 -	Personal annotations
 -	~~Highlighting~~
--	Delete and modify / edit annotations ([description](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
+-	Delete and modify / edit annotations ([wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 -	~~Markdown~~
--	Link to an annotation ([description](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
+-	Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 
 ### Personal research release - B (0.3)
 * My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
@@ -37,7 +37,7 @@
 -	Upvotes / downvotes
 
 ###  Meta-moderation release
--	Meta-moderation matching ([description](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
+-	Meta-moderation matching ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
 -	Meta-moderation activity stream
 
 ###  Social release
