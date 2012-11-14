@@ -6,9 +6,9 @@
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 -       Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
 -	UI improvements
-    * slide over ([mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
+    * slide over ([issue](https://github.com/hypothesis/h/issues/150), [mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
     * ~~replies~~
-    * collapsing threads ([mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
+    * collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
 -	Improve documentation
 
 ###  Personal research release - A (0.2)
