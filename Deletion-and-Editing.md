@@ -8,7 +8,7 @@ Annotations should be able to be deleted outright by their authors.
 
 A delete control would probably be available within the sidebar, at the location of the specific annotation... perhaps grouped among the others that appear at upper right on hover.
 
-Selecting delete reveals a [confirm/cancel dialog](http://jtremback.github.com/fakebarDos/build-6bba203/index.html) (hover over user "woah2" select triangle control at right), along with a text entry box that allows a rationale to be provided.  Any preceding negative (meta) moderation that had already taken place, along with reputation impact, would persist despite the request for deletion.
+Selecting delete reveals a [confirm/cancel dialog](http://jtremback.github.com/fakebarDos/build-82150b4/index.html) (hover over user "woah2" select triangle control at right), along with a text entry box that allows a rationale to be provided.  Any preceding negative (meta) moderation that had already taken place, along with reputation impact, would persist despite the request for deletion.
 
 In effect, the annotation data structure itself would remain, but the original body would be (replaced?) by the rationale for deletion.  The user's name and the original date of annotation will be obscured.  The username will be replaced by "[deleted]" and the date will be replaced with the deletion date.
 
