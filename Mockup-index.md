@@ -1,6 +1,9 @@
 ###fakebarDos
 Built with markup of the app from around halloween, this is even higher fidelity and will be used to finalize design for the personal research release
 
+Edit and Delete functionality
+* http://jtremback.github.com/fakebarDos/build-6bba203/index.html
+
 More full featured vis. display
 * http://jtremback.github.com/fakebarDos/build-cea4d78/index.html
 
