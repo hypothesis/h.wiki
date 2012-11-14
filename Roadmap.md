@@ -1,4 +1,4 @@
-## DRAFT Roadmap of releases
+## Roadmap of releases
 
 ### ~~Unified DB release~~
 -	Unify live and reserved username db
