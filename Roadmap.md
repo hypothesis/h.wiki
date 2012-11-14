@@ -37,7 +37,7 @@
 -	Upvotes / downvotes
 
 ###  Meta-moderation release
--	Meta-moderation matching
+-	Meta-moderation matching ([description](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
 -	Meta-moderation activity stream
 
 ###  Social release
