@@ -14,8 +14,8 @@ In effect, the annotation data structure itself would remain, but the original b
 
 No further direct annotations of the deleted annotation would be permitted. 
 
-### Amendment
-Similarly.  If an annotation has not been replied to, it should be able to be modified without restriction.  Otherwise, it should only be able to be amended.  The display should include a “Amended on (date/time)” stamp, and then the subsequent text.
+### Editing
+An annotation should be able to be modified without restriction. The option to do this will be in the same location as the delete function. A text entry box should appear allowing full editing, and on confirmation, the new text should appear.  Edited annotations will include an "Edited on (date/time)” stamp, as well as a link to the original text.
 
 ### Flag for Deletion
 
@@ -25,31 +25,10 @@ A Flag for Deletion option might be available within the list of other flags sti
 
 One can imagine different reputation levels might have different privileges. Flags by some might result in deletion immediately, others might require a concurring metamoderation. If the annotation had already been replied to, the rationale would be displayed instead. 
 
-***
-###Interpretation discussed by tilgovi and jtremback on IRC at one point (i may be misinterpreting tilgovi's idea)
-
-###Self Edit
-
-The user can edit however they want, including deleting the whole body, however there is a link to reveal the original annotation. At the expense of some reputation, the user can choose to omit the link to the original, effectively deleting it.
-
-***
-###Jtremback's interpretation 1
-Made some changes that I believe simplify the process.
-
-### Self Edit/Delete
-I propose that we simply allow users to edit their own annotations using the pen icon that is normally used to reply to other's annotations, possibly with some minor visual changes to indicate the different functionality.
-
-If a user wishes to delete their annotation entirely, they simply delete the whole body.
-
-This preserves a record of the annotation having occurred and preserves the tree structure. The downside to this is that it cheapens deletion. To counteract this, editing the content could carry a reputational cost.
-
-### Amendment
-Similarly.  If an annotation has not been replied to, it should be able to be modified without restriction.  Otherwise, it should only be able to be amended.  The display should include a “Amended on (date/time)” stamp, and then the subsequent text.
-
 ### Flag for Deletion
-This is based on the principle that some annotations are so bad, they shouldn't exist. Ideally, the rep system would take care of this by sending those annotations straight to the bottom. 
+This is based on the principle that some annotations are so bad, they shouldn't exist (spam, obnoxious trolling). Ideally, the rep system would take care of this by sending those annotations straight to the bottom. 
 
-However, on some pages, there will only be a few annotations. This would result in the bad annotations being sent to the bottom, but still being visible, making hypothes.is look bad. To counteract this, annotations that have gotten a certain amount of negative feedback could be automatically collapsed. 
+However, on some pages, there will only be a few annotations. So even if the bad annotations are sent to the bottom, they'd still be visible, resulting in "[broken windows](http://en.wikipedia.org/wiki/Broken_windows_theory)". To counteract this, annotations that have gotten a certain amount of negative feedback could be automatically collapsed. 
 
 The other downside to this scheme is that users may not want to invest the effort in replying with a conventional reply to something that is clearly junk (blatant spam).
 
