@@ -25,6 +25,3 @@ When the extension is in listening mode, it will make a request to the annotatio
 When the extension is in active mode, the sidebar will be deployed on the page (i.e. injected into the page DOM).  Currently we do not imagine that the icon in the address bar changes visibly from the Listening state above-- however, it may make sense to have a slight change to reflect this.
 
  
-
-
-sidebar need not be redeployed on each page, but might be
