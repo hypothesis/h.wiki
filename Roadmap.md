@@ -41,7 +41,8 @@
 -	Meta-moderation activity stream
 
 ###  Social release
--	Following
+- Following
+- Stored searches
 
 ###  Embedded release
 -	Features targeted at supporting the embedding of h. 
