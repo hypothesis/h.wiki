@@ -1,0 +1,30 @@
+The functionality originally held within the the bookmarklet should also be packaged as an extension for popular browser types (Chrome and FF initially, then Safari and IE, perhaps others as appropriate).
+
+The extension will allow a number of important characteristics and features.
+- That the code for the sidebar need not be redownloaded each time its deployed (slow!) but might be much more quickly injected into the DOM of intended pages.
+- That the application can signal when there are annotations on a page, and how many, without the user having to actively deploy the sidebar.
+- That the user can specify the behavior of the application per their preferences.
+
+We imagine an icon--perhaps a [page action](http://goo.gl/5qgRY) icon located within the address bar of the browser (similar to the way [flashblock](https://chrome.google.com/webstore/detail/flashblock/gofhjkjmkpinhpoiabjplobcaignabnl) works) that will reflect the status of the extension with respect to the page.
+
+There are three primary states:
+1) Sleeping
+2) Listening
+3) Active
+
+1) Sleeping
+
+Sleeping is when the extension is technically enabled but the sidebar is not injected into the DOM and the application is not registering the URLs visited and requesting annotation counts.  The icon should visibly reflect this dormant state.  (Shown as a greyed out speech bubble, [here](http://imgur.com/a/Upon4#VEjn9) at the extreme upper left)
+
+2) Listening
+
+When the extension is in listening mode, it will make a request to the annotation store each time a new URL is visited to request the total annotation count for that page.  That number will then be reflected in the speech bubble icon (like [this](http://imgur.com/a/Upon4#2ZrdQ))
+
+3) Active
+
+When the extension is in active mode, the sidebar will be deployed on the page (i.e. injected into the page DOM).  Currently we do not imagine that the icon in the address bar changes visibly from the Listening state above-- however, it may make sense to have a slight change to reflect this.
+
+ 
+
+
+sidebar need not be redeployed on each page, but might be
