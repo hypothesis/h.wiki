@@ -14,7 +14,7 @@
 ###  Personal research release - A (0.2)
 -	Personal annotations
 -	~~Highlighting~~
--	Delete and modify / edit annotations ([description](https://github.com/hypothesis/h/wiki/Deletion-and-Modification), mockup)
+-	Delete and modify / edit annotations ([description](https://github.com/hypothesis/h/wiki/Deletion-and-Modification), [mockups](http://jtremback.github.com/fakebarDos/build-6bba203/index.html))
 -	~~Markdown~~
 -	Link to an annotation ([description](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 
