@@ -1,5 +1,3 @@
-### Deletion and Modification.
-
 Annotations should be able to be modified and deleted after they’re created.  The question is exactly how, when and by whom.
 
 Though we imagine many potential subsequent refinements to these two features, starting simply seems prudent.
