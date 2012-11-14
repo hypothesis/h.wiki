@@ -4,7 +4,7 @@
 -	Unify live and reserved username db
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
--       Chrome extension
+-       Chrome extension ([desc](https://github.com/hypothesis/h/wiki/Browser-extension))
 -	UI improvements
     * slide over([mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
     * ~~replies~~
