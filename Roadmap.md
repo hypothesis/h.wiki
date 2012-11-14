@@ -23,7 +23,7 @@
 * Search
 * Tagging
 * Improved PDF support
-* FF extension
+* FF extension (see Chrome extension above)
 * User documentation
 
 ### Group release (0.4)
