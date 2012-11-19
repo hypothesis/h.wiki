@@ -12,6 +12,8 @@ Selecting delete reveals a [confirm/cancel dialog](http://jtremback.github.com/f
 
 In effect, the annotation data structure itself would remain, but the original body would be (replaced?) by the rationale for deletion.  The user's name and the original date of annotation will be obscured.  The username will be replaced by "[deleted]" and the date will be replaced with the deletion date.
 
+Here is a little [external discussion](http://informationarchitects.net/blog/twitterror/) about this phenomenon w/ respect to twitter.  (Thanks to Laurian for this).
+
 No further direct annotations of the deleted annotation would be permitted. 
 
 ### Editing
