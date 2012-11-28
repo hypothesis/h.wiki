@@ -10,13 +10,14 @@
     * replies (Done)
     * collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
     * Drag / resize sidebar frame (Done 11/25/2012)
--	Improve documentation
+    * Markdown (Done 11/15/2012)
+* Highlighting (Done)
+* Improve documentation
 
 ###  Personal research release - A (0.2)
 -	Personal annotations
--	Highlighting (Done)
 -	Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
--	Markdown (Done 11/15/2012)
+
 -	Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 
 ### Personal research release - B (0.3)
