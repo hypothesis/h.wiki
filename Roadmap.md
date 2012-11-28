@@ -11,7 +11,7 @@
     * collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
     * Drag / resize sidebar frame (Done 11/25/2012)
 * Markdown (Done 11/15/2012)
-* Highlighting (Done)
+* Highlighting (Done?)
 * Improve documentation
 
 ###  Personal research release - A (0.2)
