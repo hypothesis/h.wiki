@@ -9,6 +9,7 @@
     * slide over ([issue](https://github.com/hypothesis/h/issues/150), [mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
     * replies (Done)
     * collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
+    * Drag / resize sidebar frame (Done 11/25/2012)
 -	Improve documentation
 
 ###  Personal research release - A (0.2)
