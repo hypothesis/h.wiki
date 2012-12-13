@@ -1,4 +1,3 @@
-##Early Concepts
 These were crafted by Jehan upon his joining the team and reflect blue sky imagining of what the interface could be, instead of the fine-tuning of later iterations. A slight inset blue shadow indicates a clickable area. The JS is not great, and you will need to refresh to "reverse your path" through the mockup.
 
 ### Early Concept A
