@@ -22,7 +22,15 @@ For each annotation, we will store:
 The process of finding the anchor consists of three phases:
 
 1.  **Scanning phase**: when the content of the document is available (and finalized), we analyze the whole document, and compute the mapping between the DOM elements, and absolute character positions. This needs to be done only once.
-2. **Locating phase**: for each annotation, we do a _fuzzy-search_ (in the text of the current page) for the stored prefix and postfix. We try to locate where they went. We are starting at the stored location, and move from there. **Question group 1: What distance limit do we set here? And what match threshold? When searching for the postfix, do we factor in where the prefix was found? How much variation  of the prefix-postfix distance, when deciding whether to accept the postfix?** If the prefix and postfix was located, and the locations were accepted, then we move to the _verification phase._ **Q2: What happens if we can't find a satisfactory match here?**
-3. **Verification phase**: for each annotation, we take the current text between the located prefix and postfix, and compare it with the stored body. If the Levenshtein distance is acceptable (**Q3: what is the limit here?**), we have our anchor. (When showing the quote, we can show a visual diff, computed from the stored body and what was found.) **Q4: If we located the context, but the body is too different, what do we do? Do we "track back", and try to locate a different context?**
+2. **Locating phase**: for each annotation, we do a _fuzzy-search_ (in the text of the current page) for the stored prefix and postfix. We try to locate where they went. We are starting at the stored location, and move from there. **Q1: When searching for the postfix, do we factor in where the prefix was found? How much variation of the prefix-postfix distance can we allow, when deciding whether to accept the postfix?** If the prefix and postfix was located, and the locations were accepted, then we move to the _verification phase._ **Q2: What happens if we can't find a satisfactory match here?**
+3. **Verification phase**: for each annotation, we take the current text between the located prefix and postfix, and compare it with the stored body. If the Levenshtein distance is acceptable, we have our anchor. When showing the quote, we can show a visual diff, computed from the stored body and what was found. **Q3: If we located the context, but the body is too different, what do we do? Do we "track back", and try to locate a different context?**
 
 (to be continued)
+
+## To be decided by running some experiments ##
+
+* What MatchDistance and MatchThreshold to use on the _Location phase_ ? (Question goes for both prefix and postfix.)
+* What is the limit of the Levenshtein distance we can accept in the _Verification phase_? (Maybe as a function of the length of the text.)
+* If the performance acceptable?
+* What kind of situations can be handled by this approach?
+
