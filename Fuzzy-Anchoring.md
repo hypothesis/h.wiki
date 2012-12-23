@@ -31,5 +31,5 @@ The process of finding the anchor consists of three phases:
 
 * What MatchDistance and MatchThreshold to use on the _Location phase_ ? (Question goes for both prefix and postfix.)
 * What is the limit of the Levenshtein distance we can accept in the _Verification phase_? (Maybe as a function of the length of the text.)
-* If the performance acceptable?
+* Is the performance acceptable?
 * What kind of situations can be handled by this approach?
