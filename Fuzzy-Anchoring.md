@@ -36,7 +36,8 @@ The process of reattaching the anchor consists of three phases:
 
 ## Proposed optimizations ##
 
-* Maybe if the position changes, we could update the data in the DB, so that new visitors can the modified anchoring points faster
+* Maybe if the position changes, we could update the data in the DB, so that new visitor's browsers will reattach the modified anchoring points faster. 
+    * A challenge here is that pages that have different views with the same [canonical URL](http://support.google.com/webmasters/bin/answer.py?hl=en&answer=139394) might send conflicting signals. For instance [this WaPo article](http://www.washingtonpost.com/politics/tea-party-stays-on-the-sidelines-as-obama-republicans-in-congress-tackle-fiscal-cliff/2012/12/23/9f82a0d0-4b7e-11e2-a6a6-aabac85e8036_story.html) can be accessed many ways.  Here's the [single-page printable version](http://www.washingtonpost.com/politics/tea-party-stays-on-the-sidelines-as-obama-republicans-in-congress-tackle-fiscal-cliff/2012/12/23/9f82a0d0-4b7e-11e2-a6a6-aabac85e8036_print.html).  Here's [page two](http://www.washingtonpost.com/politics/tea-party-stays-on-the-sidelines-as-obama-republicans-in-congress-tackle-fiscal-cliff/2012/12/23/9f82a0d0-4b7e-11e2-a6a6-aabac85e8036_story_1.html) of the article.  All have the same canonical URL.  We would associate any annotation with that same URL, and attempt to reattach any annotation made to any of the pages.  That's a good thing because it means you don't have to be on exactly the same version of the page to see the annotations made to any other, but it makes the question of trying to attach efficiently using original position a difficult one-- and of course updating the position an even trickier question.
 
 ## Implementation ##
 
