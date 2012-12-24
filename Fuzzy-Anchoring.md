@@ -2,14 +2,14 @@
 
 (This is a draft, not finalized in any way, it does not even contain all the bits that has already been discussed. Please don't use it in any way.)
 
-## Task: ##
+## Task ##
 
 Given a (stored) annotation, and a web page, decide
 * where the annotation should be re-attached
 * exactly what has changed (both in the annotation and the body)
 * whether we should reattach the annotation at all
 
-## Input: ##
+## Input ##
 
 For each annotation, we will store:
 * The original content of the body
@@ -33,3 +33,27 @@ The process of finding the anchor consists of three phases:
 * What is the limit of the Levenshtein distance we can accept in the _Verification phase_? (Maybe as a function of the length of the text.)
 * Is the performance acceptable?
 * What kind of situations can be handled by this approach?
+
+## Proposed optimizations ##
+
+* Maybe if the position changes, we could update the data in the DB, so that new visitors can the modified anchoring points faster
+
+## Implementation ##
+
+The experimental implementation of the requested features lives in the [inner-peace demo](https://github.com/csillag/inner-peace). (This is going to be merged into the application.)
+
+See the [live demo](http://s3.amazonaws.com/inner-peace-demo/index.html).
+
+Unfortunately, the README file is a little obsolete. About the structure of the code:
+
+* There is a library called "dom-text-mapper", which is responsible for
+  scanning the DOM and creating the DOM element <-> text position mapping,
+  and projecting ranges back to the DOM. This library has no dependencies.
+
+* There is a library called "dom-text-matcher", which can search for text in the DOM,
+  and highlight/select the result. This library depends on the dom-text-mapper library
+  for the DOM mapping, and can use several different text matching engines.
+  For fuzzy matching, it depends on our modified version of the d-m-p library.
+
+* The demo app is called "dom-text-matcher-demo". (Formerly: inner-peace-demo)
+
