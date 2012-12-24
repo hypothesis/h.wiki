@@ -42,7 +42,7 @@ The process of finding the anchor consists of three phases:
 
 The experimental implementation of the requested features lives in the [inner-peace demo](https://github.com/csillag/inner-peace). (This is going to be merged into the application.)
 
-See the [live demo](http://s3.amazonaws.com/inner-peace-demo/index.html).
+See the [live demo](http://s3.amazonaws.com/inner-peace-demo/index.html). (It loads a little slowly, because of heaps of uncompressed JS and on-the-fly CoffeeScript compilation. Will be way faster in the production version.)
 
 Unfortunately, the README file is a little obsolete. About the structure of the code:
 
