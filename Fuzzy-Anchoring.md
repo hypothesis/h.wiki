@@ -2,6 +2,8 @@
 
 (This is a draft, not finalized in any way, it does not even contain all the bits that has already been discussed. Please don't use it in any way.)
 
+This page addresses the more general problem of robust anchors, which are covered under a [separate wiki page](Robust-anchors)
+
 ## Task ##
 
 Given a (stored) annotation, and a source document (e.g. a web page), decide
