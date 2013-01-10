@@ -1,9 +1,9 @@
 ## Roadmap of releases
 
-### Unified DB release (Done)
+### Unified DB release Done
 -	Unify live and reserved username db
 
-### Candidate release .0.6
+### Candidate release (0.0.6) - Done, Jan 9, 2013
 - Flash messages (#233)
 - Static asset build script (#161)
 - Finish registration form flow (#159)
