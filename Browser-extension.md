@@ -5,7 +5,7 @@ The extension will allow a number of important characteristics and features.
 - That the application can signal when there are annotations on a page, and how many, without the user having to actively deploy the sidebar.
 - That the user can specify the behavior of the application per their preferences.
 
-We imagine an icon--perhaps a [page action](http://goo.gl/5qgRY) icon located within the address bar of the browser (similar to the way [flashblock](https://chrome.google.com/webstore/detail/flashblock/gofhjkjmkpinhpoiabjplobcaignabnl) works) that will reflect the status of the extension with respect to the page.
+We imagine an icon--a [page action](http://goo.gl/5qgRY) icon located within the address bar of the browser (similar to the way [flashblock](https://chrome.google.com/webstore/detail/flashblock/gofhjkjmkpinhpoiabjplobcaignabnl) works) that will reflect the status of the extension with respect to the page.
 
 There are three primary states:
 1) Sleeping
@@ -22,7 +22,7 @@ When the extension is in listening mode, it will make a request to the annotatio
 
 3) Active
 
-When the extension is in active mode, the sidebar will be deployed on the page (i.e. injected into the page DOM).  Currently we do not imagine that the icon in the address bar changes visibly from the Listening state above-- however, it may make sense to have a slight change to reflect this.
+When the extension is in active mode, the sidebar will be deployed on the page (i.e. injected into the page DOM).  Currently we do not imagine that the icon in the address bar changes visibly from the Listening state above-- however, it may make sense to have a slight change to reflect this.  When the extension is subsequently taken out of active state, then the sidebar should be removed.
 
 ### Configurability
 
