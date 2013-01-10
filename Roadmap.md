@@ -3,13 +3,19 @@
 ### Unified DB release (Done)
 -	Unify live and reserved username db
 
+### Candidate release .0.6
+- Flash messages (#233)
+- Static asset build script (#161)
+- Finish registration form flow (#159)
+- Separate detail and bucket views (#162)
+- slide over ([issue](https://github.com/hypothesis/h/issues/150), [mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
+- Drag / resize sidebar frame (Done 11/25/2012)
+- replies (Done)
+
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 -       Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
 -	UI improvements
-    * slide over ([issue](https://github.com/hypothesis/h/issues/150), [mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
-    * replies (Done)
 
-    * Drag / resize sidebar frame (Done 11/25/2012)
 * Markdown (Done 11/15/2012)
 * Highlighting (Done?)
 * Improve documentation
