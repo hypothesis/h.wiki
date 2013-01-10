@@ -11,10 +11,10 @@
 - slide over ([issue](https://github.com/hypothesis/h/issues/150), [mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
 - Drag / resize sidebar frame (Done 11/25/2012)
 - replies (Done)
+- Markdown (Done 11/15/2012)
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 -       Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
-* Markdown (Done 11/15/2012)
 * Highlighting (Done?)
 * Improve documentation
 * New alpha page
