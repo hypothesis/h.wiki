@@ -17,6 +17,7 @@
 * Markdown (Done 11/15/2012)
 * Highlighting (Done?)
 * Improve documentation
+* New alpha page
 
 ###  Personal research release - A (0.2)
 - Personal annotations
