@@ -14,7 +14,7 @@ There are three primary states:
 
 1) Sleeping
 
-Sleeping is when the extension is technically enabled but the sidebar is not injected into the DOM and the application is not registering the URLs visited and requesting annotation counts.  The icon should visibly reflect this dormant state.  (Shown as a greyed out speech bubble, [here](http://imgur.com/a/Upon4#VEjn9) at the extreme upper left)
+Sleeping is when the extension is technically enabled but the sidebar is not injected into the DOM and the application is not registering the URLs visited and requesting annotation counts.  The icon should visibly reflect this dormant state.  (Shown as a greyed out speech bubble, [here](http://imgur.com/a/Upon4#VEjn9) at the extreme upper left)   There is no communication that happens to a remote server in this state-- (including code updates?)
 
 2) Listening
 
@@ -23,5 +23,10 @@ When the extension is in listening mode, it will make a request to the annotatio
 3) Active
 
 When the extension is in active mode, the sidebar will be deployed on the page (i.e. injected into the page DOM).  Currently we do not imagine that the icon in the address bar changes visibly from the Listening state above-- however, it may make sense to have a slight change to reflect this.
+
+### Configurability
+
+The extension should (without deploying the sidebar) allow the selection of backend store that the extension directs sign in requests to, and that annotation read/write requests are performed against.  Initially we imagine only a single store at a time, eventually, one might imagine adding many stores and being able to toggle them on/off (perhaps in the sidebar pull down menu) for read/write, allowing a user to pull from multiple stores for any given page.
+
 
  
