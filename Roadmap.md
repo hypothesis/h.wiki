@@ -14,7 +14,8 @@
 - Markdown (Done 11/15/2012)
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
--       Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
+- Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
+- Selectable store of annotations in extension
 * Highlighting (Done?)
 * Improve documentation
 * New alpha page
