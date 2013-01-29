@@ -29,6 +29,7 @@
 
 ### Personal research release - B (0.3)
 * My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
+* Views and sorts
 * Search
 * Tagging
 * Improved PDF support
