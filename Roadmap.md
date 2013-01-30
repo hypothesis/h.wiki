@@ -32,7 +32,7 @@
 * Views and sorts
 * Search
 * Tagging
-* PDF support
+* PDF support ([wiki](PDF))
 * FF extension (see Chrome extension above)
 * User documentation
 
@@ -61,3 +61,6 @@
 
 ###  Embedded release (0.9)
 -	Features targeted at supporting the embedding of h. 
+
+###  Mobile release (1.0)
+- Features targeting mobile functionality
