@@ -2,7 +2,7 @@ For PDF support, [PDF.js](https://github.com/mozilla/pdf.js) is assumed.
 
 # Current Status
 
-The annotator is known to load and function (somewhat) on some versions of FF.
+The annotator has previously loaded and functioned (somewhat) on previous versions of FF leveraging pdf.js
 
 # Future Work
 
