@@ -41,18 +41,23 @@
 -	Ability to select visibility of groups when annotating ([mockup, click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
 * Favoriting
 
-###  Moderation release (0.5)
+### Advanced editing release (0.5)
+* Annotations of annotations
+* WYSIWYG editor
+* Annotations that suggest changes the source
+
+###  Moderation release (0.6)
 -	Flags
 -	Two factor auth
 -	Upvotes / downvotes
 
-###  Meta-moderation release
+###  Meta-moderation release (0.7)
 -	Meta-moderation matching ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
 -	Meta-moderation activity stream
 
-###  Social release
+###  Social release (0.8)
 - Following
 - Stored searches
 
-###  Embedded release
+###  Embedded release (0.9)
 -	Features targeted at supporting the embedding of h. 
