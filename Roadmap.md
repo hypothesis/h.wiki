@@ -32,7 +32,7 @@
 * Views and sorts
 * Search
 * Tagging
-* Improved PDF support
+* PDF support
 * FF extension (see Chrome extension above)
 * User documentation
 
