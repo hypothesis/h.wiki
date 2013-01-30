@@ -23,3 +23,7 @@ After some spelunking, it appears a 'pagechange' event is fired when the page ch
 ### Selecting text not working properly when kerning is tight
 
 (See pdf.js https://github.com/mozilla/pdf.js/issues/1883)
+
+### Usability.  
+
+Getting PDFs to render in the browser instead of downloading to disk
