@@ -34,6 +34,7 @@
 * Tagging
 * PDF support ([wiki](PDF))
 * FF extension (see Chrome extension above)
+* Embedded annotations
 * User documentation
 
 ### Group release (0.4)
