@@ -14,7 +14,11 @@ Needs investigation.
 
 ### Support for PDF in Chrome
 
-Bundle PDF.js?
+Bundle PDF.js?  Support native Chrome PDF renderer?
+
+### Package pdf.js together with h.
+
+Support for launching h. together with a pdf w/o having extension installed.
 
 ### Pages are rendered on-demand, meaning annotations outside the viewport often fail to anchor.
 
