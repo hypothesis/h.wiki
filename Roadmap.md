@@ -21,7 +21,7 @@
 * New alpha page
 
 ###  Personal research release - A (0.2)
-- Personal annotations
+- Personal annotations ([wiki](visibility))
 - Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
