@@ -30,8 +30,6 @@
 ### Personal research release - B (0.3)
 * My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 * Views and sorts
-* Search
-* Tagging
 * PDF support ([wiki](PDF))
 * FF extension (see Chrome extension above)
 * Embedded annotations
@@ -45,7 +43,9 @@
 ### Advanced editing release (0.5)
 * Annotations of annotations
 * WYSIWYG editor
-* Annotations that suggest changes the source
+* Annotations that suggest changes to the source
+* Search
+* Tagging
 
 ###  Moderation release (0.6)
 -	Flags
