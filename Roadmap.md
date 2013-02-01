@@ -20,14 +20,14 @@
 * Improve documentation
 * New alpha page
 
-###  Personal research release - A (0.2)
+###  Personal research release - A
 - Personal annotations ([wiki](visibility))
 - Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 - collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
 
-### Personal research release - B (0.3)
+### Personal research release - B
 * My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 * Views and sorts
 * PDF support ([wiki](PDF))
@@ -35,33 +35,36 @@
 * Embedded annotations
 * User documentation
 
-### Group release (0.4)
+### Live release
+- Pub/sub implementation, allows live updating of annotations
+
+### Group release
 -	Group administrator
 -	Ability to select visibility of groups when annotating ([mockup, click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
 * Favoriting
 
-### Advanced editing release (0.5)
+### Advanced editing release
 * Annotations of annotations
 * WYSIWYG editor
 * Annotations that suggest changes to the source
 * Search
 * Tagging
 
-###  Moderation release (0.6)
+###  Moderation release
 -	Flags
 -	Two factor auth
 -	Upvotes / downvotes
 
-###  Meta-moderation release (0.7)
+###  Meta-moderation release
 -	Meta-moderation matching ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
 -	Meta-moderation activity stream
 
-###  Social release (0.8)
+###  Social release
 - Following
 - Stored searches
 
-###  Embedded release (0.9)
+###  Embedded release
 -	Features targeted at supporting the embedding of h. 
 
-###  Mobile release (1.0)
+###  Mobile release
 - Features targeting mobile functionality
