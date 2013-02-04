@@ -43,7 +43,7 @@
 -	Ability to select visibility of groups when annotating ([mockup, click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
 * Favoriting
 
-### Advanced editing release
+### Accessibility release
 - Review markup to ensure accessibility via screenreaders, etc.
 - Increased text size support for reduced vision
 
