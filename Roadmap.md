@@ -44,6 +44,10 @@
 * Favoriting
 
 ### Advanced editing release
+- Review markup to ensure accessibility via screenreaders, etc.
+- Increased text size support for reduced vision
+
+### Advanced editing release
 * Annotations of annotations
 * WYSIWYG editor
 * Annotations that suggest changes to the source
