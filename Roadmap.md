@@ -41,7 +41,7 @@
 ### Group release
 -	Group administrator
 -	Ability to select visibility of groups when annotating ([mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
-* Favoriting [hover any annotation and click on the star icon to favorite the annotation]http://jtremback.github.com/fakebarDos/build-82150b4/index.html
+* Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
 
 ### Accessibility release
 - Review markup to ensure accessibility via screenreaders, etc.
@@ -55,7 +55,7 @@
 * Tagging
 
 ###  Moderation release
--	Flags [hover over an annotation from a user that is not woah2, then click on the downward arrow to see a menu with the option to flag the annotation]http://jtremback.github.com/fakebarDos/build-82150b4/index.html
+-	Flags [hover over an annotation from a user that is not woah2, then click on the downward arrow to see a menu with the option to flag the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
 -	Two factor auth
 -	Upvotes / downvotes
 
