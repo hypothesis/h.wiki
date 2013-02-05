@@ -16,12 +16,12 @@
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 - Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
 - Selectable store of annotations in extension
-* Highlighting (Done?)
+* Highlighting (Done?) (Needs clarification)
 * Improve documentation
 * New alpha page
 
 ###  Personal research release - A
-- Personal annotations ([wiki](visibility))
+- Personal annotations ([wiki](visibility)([mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html) This mockup depicts a superset of the behavior. For this release, it will not have the group selection)
 - Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
@@ -40,7 +40,7 @@
 
 ### Group release
 -	Group administrator
--	Ability to select visibility of groups when annotating ([mockup, click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
+-	Ability to select visibility of groups when annotating ([mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
 * Favoriting
 
 ### Accessibility release
