@@ -33,7 +33,7 @@
 * PDF support ([wiki](PDF))
 * FF extension (see Chrome extension above)
 * Embedded annotations
-* User documentation
+* User documentation (need to do user testing before I can write this properly. -Jehan)
 
 ### Live release
 - Pub/sub implementation, allows live updating of annotations
