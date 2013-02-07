@@ -15,10 +15,10 @@
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 - Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
-- Selectable store of annotations in extension
+- Selectable store of annotations in extension (done)
 * Highlighting (Done?) (Needs clarification)
 * Improve documentation
-* New alpha page
+* New alpha page (done)
 
 ###  Personal research release - A
 - Personal annotations ([wiki](visibility), [mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html) This mockup depicts a superset of the behavior. For this release, it will not have the group selection)
@@ -29,7 +29,7 @@
 
 ### Personal research release - B
 * My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
-* Views and sorts
+* Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
 * PDF support ([wiki](PDF))
 * FF extension (see Chrome extension above)
 * Embedded annotations
@@ -49,7 +49,7 @@
 
 ### Advanced editing release
 * Annotations of annotations
-* WYSIWYG editor
+* WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
 * Annotations that suggest changes to the source
 * Search
 * Tagging
@@ -61,7 +61,7 @@
 
 ###  Meta-moderation release
 -	Meta-moderation matching ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
--	Meta-moderation activity stream
+-	Meta-moderation activity stream ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 
 ###  Social release
 - Following
