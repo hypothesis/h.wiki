@@ -32,7 +32,7 @@
 * Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
 * PDF support ([wiki](PDF))
 * FF extension (see Chrome extension above)
-* Embedded annotations
+* Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
 * User documentation (need to do user testing before I can write this properly. -Jehan)
 
 ### Live release
