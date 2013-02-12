@@ -47,6 +47,16 @@ and
 
 New tabs start Sleeping - _click icon_ -> Active - _click icon_ -> back to Sleeping
 
+#####Option 4
+Menu drops down from icon on double click allowing user to switch between
+
+New tabs start Listening - _click icon_ -> Active - _click icon_ -> back to Listening
+
+and
+
+New tabs start Sleeping - _click icon_ -> Active - _click icon_ -> back to Sleeping
+
+
 ### Configurability
 
 The extension should (without deploying the sidebar) allow the selection of backend store that the extension directs sign in requests to, and that annotation read/write requests are performed against.  Initially we imagine only a single store at a time, eventually, one might imagine adding many stores and being able to toggle them on/off (perhaps in the sidebar pull down menu) for read/write, allowing a user to pull from multiple stores for any given page.
