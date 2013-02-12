@@ -7,6 +7,7 @@ The extension will allow a number of important characteristics and features.
 
 We imagine an icon--a [page action](http://goo.gl/5qgRY) icon located within the address bar of the browser (similar to the way [flashblock](https://chrome.google.com/webstore/detail/flashblock/gofhjkjmkpinhpoiabjplobcaignabnl) works) that will reflect the status of the extension with respect to the page.
 
+###Extension Listening States
 There are three primary states:
 1) Sleeping
 2) Listening
@@ -23,6 +24,28 @@ When the extension is in listening mode, it will make a request to the annotatio
 3) Active
 
 When the extension is in active mode, the sidebar will be deployed on the page (i.e. injected into the page DOM).  Currently we do not imagine that the icon in the address bar changes visibly from the Listening state above-- however, it may make sense to have a slight change to reflect this.  When the extension is subsequently taken out of active state, then the sidebar should be removed.
+
+###Switching Between States
+It is beneficial for the user to be able to tell when a page has annotations on it. However, to do this, it is necessary for the extension to send URLs visited back to our server. Some users may prefer to disable this, so we should come up with a few different ways to allow users to switch between these states.
+
+#####Option 1
+New tabs start Listening - _click icon_ -> Active - _click icon_ -> Sleeping - _click icon_ -> back to Listening
+
+Option in settings menu to start new tabs Sleeping.
+
+#####Option 2
+New tabs start Listening - _click icon_ -> Active - _click icon_ -> Menu drops down from icon allowing user to select Listening or Sleeping - _click icon_ -> back to Active
+
+New tabs start Sleeping or Listening depending on which option the user last selected in the icon dropdown referenced above.
+
+#####Option 3
+Option in settings menu switches between
+
+New tabs start Listening - _click icon_ -> Active - _click icon_ -> back to Listening
+
+and
+
+New tabs start Sleeping - _click icon_ -> Active - _click icon_ -> back to Sleeping
 
 ### Configurability
 
