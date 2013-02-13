@@ -61,8 +61,8 @@ New tabs start Sleeping -click icon-> Active -click icon-> back to Sleeping
 
 #####Scheme 4
 [[images/extension-state-scheme-4.jpg]]
-_Browser Icon Menu_ drops down from icon on double click allowing user to switch between
 ---
+_Browser Icon Menu_ drops down from icon on double click allowing user to switch between
 New tabs start _Listening_ -click icon-> _Active_ -click icon-> back to _Listening_
 
 and
