@@ -26,7 +26,7 @@ When the extension is in listening mode, it will make a request to the annotatio
 When the extension is in active mode, the sidebar will be deployed on the page (i.e. injected into the page DOM).  Currently we do not imagine that the icon in the address bar changes visibly from the Listening state above-- however, it may make sense to have a slight change to reflect this.  When the extension is subsequently taken out of active state, then the sidebar should be removed.
 
 ###Switching Between States
-It is beneficial for the user to be able to tell when a page has annotations on it. However, to do this, it is necessary for the extension to send URLs visited back to our server. Some users may prefer to disable this, so we should come up with a few different ways to allow users to switch between these states.
+It is beneficial for the user to be able to tell when a page has annotations on it. However, to do this, it is necessary for the extension to send URLs visited back to our server. Some users may prefer to disable this, either temporarily or as the standard mode, here are a few suggested approaches to allow users to switch between these states. These approaches would work in concert with the extension settings described further below.
 
 #####Scheme 1
 New tabs start Listening - _click icon_ -> Active - _click icon_ -> Sleeping - _click icon_ -> back to Listening
