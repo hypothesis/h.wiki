@@ -66,10 +66,13 @@ The extension should (without deploying the sidebar) allow the selection of back
 Obviously, there will be settings that are not accessible from the surface of the interface. These will tend to be "global" settings that apply to the functioning of the extension as a whole and settings that we do not anticipate the user changing often, because it would be a waste of space and complexity to display these controls more prominently. For example, several of the schemes for extension state control above reference the "settings menu". We need to decide where this menu will go and whether there will be multiple settings menus for different settings. 
 
 #####Toolbar Menu
+[[images/h-interface-menu.jpg]]
 This menu drops down from the upper right of the toolbar, inside the sidebar interface. Currently, it allows the user to sign out and shows the annotation store that the extension is connected to. This menu could contain binary settings, or there could be a "Settings" link in this that opens up a panel inside the sidebar holding the controls for several different settings. 
 
 #####Browser Icon Menu
+[[images/browser-icon-menu.jpg]]
 This could be a menu that drops down from the extension icon in the browser on a double click. It might be better for this to contain settings that are binary and less involved, because of the space constraints.
 
 #####In-Browser Menu
+[[images/in-browser-menu.jpg]]
 Extensions on Chrome and Firefox are able to have a settings menu that is accessible inside of the browser's interface for installing, uninstalling and disabling extensions. This is naturally less accessible, but may(!) have the advantage that users are accustomed to looking for settings there. Any settings menu accessible inside the sidebar interface could also be duplicated here.
