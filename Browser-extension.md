@@ -85,9 +85,13 @@ New tabs start _Sleeping_ -click icon-> _Active_ -click icon-> back to _Sleeping
 
 Alternately, the control in the _Browser Icon Menu_ could switch all open tabs between _Sleeping_ and _Listening_
 
+##Scheme 5
+[[images/extension-state-scheme-5.jpg]]
+---
+Click on _Browser Icon_ switches between _Listening_ and _Active_. There is no _Sleeping_ mode. If the user wants the privacy, they can switch into an incognito tab, or uninstall h.
+
 #Settings Menu
 Obviously, there will be settings that are not accessible from the surface of the interface. These will tend to be "global" settings that apply to the functioning of the extension as a whole and settings that we do not anticipate the user changing often, because it would be a waste of space and complexity to display these controls more prominently. For example, several of the schemes for extension state control above reference the "settings menu". We need to decide where this menu will go and whether there will be multiple settings menus for different settings. 
-
 
 ##**_Toolbar Menu_**
 [[images/h-interface-menu.jpg]]
