@@ -44,27 +44,33 @@ It is beneficial for the user to be able to tell when a page has annotations on 
 ---
 New tabs start _Listening_ -click icon-> _Active_ -click icon-> _Sleeping_ -click icon-> back to _Listening_
 
-Option in settings menu to start new tabs Sleeping.
+Option in _Settings Menu_ to start new tabs Sleeping.
+
+Alternately, the control in the _Settings Menu_ could switch all open tabs between _Sleeping_ and _Listening_
 
 
 ##Scheme 2
 [[images/extension-state-scheme-2.jpg]]
 ---
-New tabs start _Listening_ -click icon-> _Active_ -click icon-> _Browser Icon Menu_ drops down from icon allowing user to select _Listening_ or _Sleeping_ -click icon-> back to Active
+New tabs start _Listening_ -click icon-> _Active_ -click icon-> _Browser Icon Menu_ drops down from icon allowing user to select _Listening_ or _Sleeping_ -click-> back to Active
 
-New tabs start _Sleeping_ or _Listening_ depending on which option the user last selected in the icon dropdown referenced above.
+New tabs start _Sleeping_ or _Listening_ depending on which option the user last selected in the _Browser Icon Menu_ referenced above.
+
+Alternately, the control in the _Browser Icon Menu_ could switch all open tabs between _Sleeping_ and _Listening_
 
 
 ##Scheme 3
 [[images/extension-state-scheme-3.jpg]]
 ---
-Option in settings menu switches between
+Option in _Settings Menu_ switches between
 
 New tabs start _Listening_ -click icon-> _Active_ -click icon-> back to _Listening_
 
 and
 
-New tabs start Sleeping -click icon-> Active -click icon-> back to Sleeping
+New tabs start _Sleeping_ -click icon-> _Active_ -click icon-> back to _Sleeping_
+
+Alternately, the control in the _Settings Menu_ could switch all open tabs between _Sleeping_ and _Listening_
 
 
 ##Scheme 4
@@ -77,6 +83,7 @@ and
 
 New tabs start _Sleeping_ -click icon-> _Active_ -click icon-> back to _Sleeping_
 
+Alternately, the control in the _Browser Icon Menu_ could switch all open tabs between _Sleeping_ and _Listening_
 
 #Settings Menu
 Obviously, there will be settings that are not accessible from the surface of the interface. These will tend to be "global" settings that apply to the functioning of the extension as a whole and settings that we do not anticipate the user changing often, because it would be a waste of space and complexity to display these controls more prominently. For example, several of the schemes for extension state control above reference the "settings menu". We need to decide where this menu will go and whether there will be multiple settings menus for different settings. 
