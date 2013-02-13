@@ -5,7 +5,7 @@ The extension will allow a number of important characteristics and features.
 - That the application can signal when there are annotations on a page, and how many, without the user having to actively deploy the sidebar.
 - That the user can specify the behavior of the application per their preferences.
 
-We imagine an icon--a [page action](http://goo.gl/5qgRY) icon located within the address bar of the browser (similar to the way [flashblock](https://chrome.google.com/webstore/detail/flashblock/gofhjkjmkpinhpoiabjplobcaignabnl) works) that will reflect the status of the extension with respect to the page.
+We imagine a **_Browser Icon_**-- a [page action](http://goo.gl/5qgRY) icon located within the address bar of the browser (similar to the way [flashblock](https://chrome.google.com/webstore/detail/flashblock/gofhjkjmkpinhpoiabjplobcaignabnl) works) that will reflect the status of the extension with respect to the page.
 
 ###Extension Listening States
 There are three primary states:
