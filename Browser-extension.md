@@ -36,18 +36,21 @@ It is beneficial for the user to be able to tell when a page has annotations on 
 
 #####Scheme 1
 [[images/extension-state-scheme-1.jpg]]
+---
 New tabs start _Listening_ -click icon-> _Active_ -click icon-> _Sleeping_ -click icon-> back to _Listening_
 
 Option in settings menu to start new tabs Sleeping.
 
 #####Scheme 2
 [[images/extension-state-scheme-2.jpg]]
+---
 New tabs start _Listening_ -click icon-> _Active_ -click icon-> _Browser Icon Menu_ drops down from icon allowing user to select _Listening_ or _Sleeping_ -click icon-> back to Active
 
 New tabs start _Sleeping_ or _Listening_ depending on which option the user last selected in the icon dropdown referenced above.
 
 #####Scheme 3
 [[images/extension-state-scheme-3.jpg]]
+---
 Option in settings menu switches between
 
 New tabs start _Listening_ -click icon-> _Active_ -click icon-> back to _Listening_
@@ -59,7 +62,7 @@ New tabs start Sleeping -click icon-> Active -click icon-> back to Sleeping
 #####Scheme 4
 [[images/extension-state-scheme-4.jpg]]
 _Browser Icon Menu_ drops down from icon on double click allowing user to switch between
-
+---
 New tabs start _Listening_ -click icon-> _Active_ -click icon-> back to _Listening_
 
 and
@@ -75,7 +78,7 @@ The extension should (without deploying the sidebar) allow the selection of back
 Obviously, there will be settings that are not accessible from the surface of the interface. These will tend to be "global" settings that apply to the functioning of the extension as a whole and settings that we do not anticipate the user changing often, because it would be a waste of space and complexity to display these controls more prominently. For example, several of the schemes for extension state control above reference the "settings menu". We need to decide where this menu will go and whether there will be multiple settings menus for different settings. 
 
 #####**_Toolbar Menu_**
-[[images/h-interface-menu.jp]]
+[[images/h-interface-menu.jpg]]
 This menu drops down from the upper right of the toolbar, inside the sidebar interface. Currently, it allows the user to sign out and shows the annotation store that the extension is connected to. This menu could contain binary settings, or there could be a "Settings" link in this that opens up a panel inside the sidebar holding the controls for several different settings. This link could also go directly to the _In-Browser Menu_
 
 #####**_In-Browser Menu_**
