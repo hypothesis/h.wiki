@@ -21,7 +21,7 @@ The purpose of this page is to document the process that happens when annotation
 * **Back at the sidebar:** When all the annotations have been processed this way, Annotator's ```loadAnnotation()``` method publishes and **annotationsLoaded** event.
 * The Hypothesis object (h: services.coffee) has a handler subscribed to the **annotationsLoaded** event, and when it recieves one, it calls the jwz threading library, to build a tree of all the loaded annotations.
 * The Hypothes object has an other handler registered for the same event, which 
-    * calls Annotator.Host's ```getHighlights()``` method (via XDM)), and with the retreived data,
+    * calls Annotator.Host's ```getHighlights()``` method (via XDM)), and with the retrieved data,
     * calls Annotator.Plugin.Heatmap's ```updateHeatmap()``` method.
 * **In host frame:** Annotator.Host's ```getHighlights()``` method is invoked. It uses jQuery to collect info about the elements with **annotator-hl** class (those classes were added earlier by Annotator's ```setupAnnotation()``` method, and their positions.
 * **Back in sidebar:**  Hypothesis object's event handler has now retreived the highlights. For each of them, it attaches the actual annotation data (stored in by jwz library, accessed from Hypothesis as $threading), and then it calls Annotator.Plugin.Heatmap's ```updateHeatmap()``` method. (h: heatmap.coffee)
@@ -29,7 +29,7 @@ The purpose of this page is to document the process that happens when annotation
 * The summery mode instance of the Viewer (h: controllers.coffee) is subscribed to heatmap's ***update*** event, with the ```refresh()``` method, so this is called now.
 * ```refresh()``` calls ```$scope.focus()```
 * ```$scope.focus``` calls Host.Annotator's ```setActiveHighlights()``` method, with an array containing the IDs of all the annotations.
-* **In host frame:**: all elements with tha **annotator-hl** class are collected, and the **annotator-hl-active** class is added/removed based on whether the given annotations's id was in the passed ID list.
+* **In host frame:**: all elements with tha **annotator-hl** class are collected, and the **annotator-hl-active** class is added/removed based on whether the given annotation's id was in the passed ID list.
 * App (h: controllers.coffee) is subscribed to heatmap's **update** event, too, and upon receiving it, it does some more magic.
 
-
+(To be continued.)
