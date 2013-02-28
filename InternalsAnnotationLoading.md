@@ -8,7 +8,7 @@ The purpose of this page is to document the process that happens when annotation
 * When data arrives from the backend, ```_onLoadAnnotationsFromSearch()``` is called, which in turn calls ```_onLoadAnnotations()``` with the data
 * ```_onLoadAnnotations()``` stores the data in the (store plugin's) _data_ field, and calls Annotator's ```loadAnnotatations()``` with the data. (Annotator: annotator.coffee)
 * ```loadAnnotations()``` breaks the loading process into bunches of 10, and calls ```setupAnnotation()``` method for the loaded annotations, which is overridden by the Hypothesis class. (h: services.coffee).
-* ```setupAnnotation()``` adds an empty ranges field for replies (non-reply annotations will already have a range), and using the XDM mechanism, calls Annotator.Host's setupAnnotation, with the ID and ranges of the annotation. (The rest of the annotation's data is not passed.) (h: host.coffee)
+* ```setupAnnotation()``` adds an empty ranges field for replies (non-reply annotations will already have a range), and (if this is not a reply) using the XDM mechanism, calls Annotator.Host's setupAnnotation, with the ID and ranges of the annotation. (The rest of the annotation's data is not passed.) (h: host.coffee)
 * **In host frame:** Annotator.Host's ```setupAnnotation()``` method is called
 * It calls the ```setupAnnotation()``` method of it's parent, Annotator (Annotator: annotator.coffee)
 * Annotator's ```setupAnnotation()``` method
