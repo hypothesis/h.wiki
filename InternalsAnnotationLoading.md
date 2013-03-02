@@ -25,7 +25,7 @@ The purpose of this page is to document the process that happens when annotation
     * calls Annotator.Plugin.Heatmap's ```updateHeatmap()``` method.
 * **In host frame:** Annotator.Host's ```getHighlights()``` method is invoked. It uses jQuery to collect info about the elements with **annotator-hl** class (those classes were added earlier by Annotator's ```setupAnnotation()``` method, and their positions.
 * **Back in sidebar:**  Hypothesis object's event handler has now retreived the highlights. For each of them, it attaches the actual annotation data (stored in by jwz library, accessed from Hypothesis as $threading), and then it calls Annotator.Plugin.Heatmap's ```updateHeatmap()``` method. (h: heatmap.coffee)
-* The ```updateHeadmep()``` method updates the heatmap with the received data, and published an **updated** event when ready.
+* The ```updateHeatmap()``` method updates the heatmap with the received data, and published an **updated** event when ready.
 * The summery mode instance of the Viewer (h: controllers.coffee) is subscribed to heatmap's ***update*** event, with the ```refresh()``` method, so this is called now.
 * ```refresh()``` calls ```$scope.focus()```
 * ```$scope.focus``` calls Host.Annotator's ```setActiveHighlights()``` method, with an array containing the IDs of all the annotations.
