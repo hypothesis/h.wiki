@@ -22,7 +22,9 @@ Support for launching h. together with a pdf w/o having extension installed.
 
 ### Pages are rendered on-demand, meaning annotations outside the viewport often fail to anchor.
 
-After some spelunking, it appears a 'pagechange' event is fired when the page changes. (See [the source](https://github.com/mozilla/pdf.js/blob/master/web/viewer.js#L339))
+After some spelunking, it appears a 'pagechange' event is fired when the page changes. (See [the source](https://github.com/mozilla/pdf.js/blob/master/web/viewer.js#L339)) 
+
+Tracking as Issue [#89](https://github.com/hypothesis/h/issues/89)
 
 ### Selecting text not working properly when kerning is tight
 
