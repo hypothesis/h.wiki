@@ -1,4 +1,4 @@
-Given the prevalence of PDF in scholarship on the Web it would be very useful for hypothesis to support the  annotation of PDFs. For PDF support [pdf.js](https://github.com/mozilla/pdf.js) is assumed, since it adds the PDF text to the DOM, where it can be found by the annotator. The annotator has previously loaded and functioned (somewhat) on FF using the pdf.js plugin. However there are several issues for getting comprehensive PDF support. This page is here to tie the various issues together, and provide a view of what is planned for PDF support in h.
+Given the prevalence of PDF Web scholarship it is very desirable for hypothesis to support the  annotation of PDFs. For PDF support [pdf.js](https://github.com/mozilla/pdf.js) is assumed, since it adds the PDF text to the DOM, where it can be found by the annotator. The annotator has previously loaded and functioned (somewhat) on FF using the pdf.js plugin. However there are several issues for getting comprehensive PDF support. This page is here to tie the various issues together, and provide a view of what is planned for PDF support in h.
 
 ### Existing Issues
 
