@@ -1,33 +1,27 @@
-For PDF support, [PDF.js](https://github.com/mozilla/pdf.js) is assumed.
+For PDF support [PDF.js](https://github.com/mozilla/pdf.js) is assumed. The annotator has previously loaded and functioned (somewhat) on FF using the pdf.js plugin.
 
-# Current Status
+# Major Issues
 
-The annotator has previously loaded and functioned (somewhat) on FF leveraging pdf.js
+## Not loading in Firefox
 
-# Future Work
+Firefox 19 includes pdf.js support, but the annotator isn't visible. Tracking as [Issue #286](https://github.com/hypothesis/h/issues/286)
 
-## Major Issues
-
-### Not loading on Firefox
-
-Firefox 19 includes pdf.js support, but h doesn't seem to be viewable. Tracking as [Issue #286](https://github.com/hypothesis/h/issues/286)
-
-### Support for PDF in Chrome
+## Support for PDF in other browsers
 
 Bundle PDF.js?  Support native Chrome PDF renderer?
 
-### Package pdf.js together with h.
+## Other browsers Package pdf.js together with h.
 
-Support for launching h. together with a pdf w/o having extension installed.
+Support for launching h together with a pdf w/o having extension installed.
 
-### Pages are rendered on-demand, meaning annotations outside the viewport often fail to anchor.
+## Pages are rendered on-demand, meaning annotations outside the viewport often fail to anchor.
 
 After some spelunking, it appears a 'pagechange' event is fired when the page changes. (See [the source](https://github.com/mozilla/pdf.js/blob/master/web/viewer.js#L339)). Tracking as [Issue #89](https://github.com/hypothesis/h/issues/89)
 
-### Selecting text not working properly when kerning is tight
+## Selecting text not working properly when kerning is tight
 
 (See pdf.js https://github.com/mozilla/pdf.js/issues/1883)
 
-### Usability.  
+## Usability
 
 Getting PDFs to render in the browser instead of downloading to disk
