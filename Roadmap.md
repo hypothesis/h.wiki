@@ -53,6 +53,7 @@
 * Annotations that suggest changes to the source
 * Search
 * Tagging
+* Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
 
 ###  Moderation release
 -	Flags [hover over an annotation from a user that is not woah2, then click on the downward arrow to see a menu with the option to flag the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
