@@ -18,7 +18,7 @@ The purpose of this page is to document the process that happens when annotation
     * Reads the quotes from the current document (we will ignore those quotes collected here, this is the host frame, only used for highlights and heatmap)
     * Adds highlights for all the ranges
 * Back in Annotator.Host's ```setupAnnotation()``` method, some jQuery configuration is done, so that the defined highlighs of the annotations will never be tried to be serialized. (This would normally happen when communicating via XDM, but it won't work here, since those structures contain references to DOM elements.)
-* **Back at the sidebar:** When all the annotations have been processed this way, Annotator's ```loadAnnotation()``` method publishes and **annotationsLoaded** event.
+* **Back at the sidebar:** When all the annotations have been processed this way, Annotator's ```loadAnnotation()``` method publishes an **annotationsLoaded** event.
 * The Hypothesis object (h: services.coffee) has a handler subscribed to the **annotationsLoaded** event, and when it recieves one, it calls the jwz threading library, to build a tree of all the loaded annotations.
 * The Hypothes object has an other handler registered for the same event, which 
     * calls Annotator.Host's ```getHighlights()``` method (via XDM)), and with the retrieved data,
