@@ -1,11 +1,11 @@
 This page collects links to documents about integrating with other services. The target audience is developers who want to add functionality to the platform or add annotation to their own services and sites.
 
-### Integrating the client into an existing site
+## Integrating the client into an existing site
 
 (TODO)
 
-### Integrations with other services
-## Zotero
+## Integrations with other services
+# Zotero
 As far as I know, the major concerns of Zotero are:
 - Storing and searching items in a library
 - Assigning user-supplied metadata to these items
