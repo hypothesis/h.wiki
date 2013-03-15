@@ -1,1 +1,1 @@
-Stub
+For discussions about how to tag annotations and other objects related to a document.
