@@ -78,7 +78,7 @@ Displaying the different annotations in some sort of tree, gruoped by document o
 
 * **Option #1**: Display a tree with the groupings previously discussed, and have some compact, one or two line description of the comments. (right side of the image below)
 
-* **Option #2**: The user would probably benefit from seeing a larger part of the annotations, possibly displayed using the usual 'annotation' template, with a button at the top to return to the complete tree view. This way the user can also access the usual 'view replies', 'get link', etc. functionality.
+* **Option #2**: The user would probably benefit from seeing a larger part of the annotations, possibly displayed using the usual 'annotation' template, with a button at the top to return to the complete tree view. This way the user can also access the usual 'view replies', 'get link', etc. functionality. (left side of the image below)
 
 Option #2 seems best, but what if the leaf directories that the user can 'focus' or 'zoom in' on are still too big? Should we interpolate between #1 and #2 and have a more compact annotation display template, yet with more functionality than #1, and the ability to expand to the full annotation template?
 
