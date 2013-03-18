@@ -61,6 +61,8 @@ It also makes sense to sort the annotations grouped by document, by date, descen
 ## UI
 The required UI components therefore are:
 
+### Option Controls
+
 *Checkbox*: Group by Document
 
 * **Option #1**: Not grouped by date
@@ -69,3 +71,15 @@ The required UI components therefore are:
 * **Option #4**: Items automatically grouped by *just* year and month if the user scrolls far enough into the past
 
 Option #3 seems most reasonable?
+
+### 'Linear' or 'Tree' Display when 'Focusing' on a particular node
+
+Displaying the different annotations in some sort of tree, gruoped by document or week, month, etc., definately seems necessary. What to do when a user click on a category - that probably has relatively few comments - however, is still a question. 
+
+* **Option #1**: Display a tree with the groupings previously discussed, and have some compact, one or two line description of the comments. (right side of the image below)
+
+* **Option #2**: The user would probably benefit from seeing a larger part of the annotations, possibly displayed using the usual 'annotation' template, with a button at the top to return to the complete tree view. This way the user can also access the usual 'view replies', 'get link', etc. functionality.
+
+Option #2 seems best, but what if the leaf directories that the user can 'focus' or 'zoom in' on are still too big? Should we interpolate between #1 and #2 and have a more compact annotation display template, yet with more functionality than #1, and the ability to expand to the full annotation template?
+
+!['Linear' Focus vs. Tree](http://www.hcs.harvard.edu/~ibtp/h/H_History_FocusVsTree.png)
