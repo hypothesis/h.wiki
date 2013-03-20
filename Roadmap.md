@@ -34,6 +34,8 @@
 * FF extension (see Chrome extension above)
 * Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
 * User documentation (need to do user testing before I can write this properly. -Jehan)
+* Highlighting
+* Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
 
 ### Live release
 - Pub/sub implementation, allows live updating of annotations
@@ -41,7 +43,6 @@
 ### Group release
 -	Group administrator
 -	Ability to select visibility of groups when annotating ([mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
-* Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
 
 ### Accessibility release
 - Review markup to ensure accessibility via screenreaders, etc.
