@@ -8,6 +8,16 @@ Currently hypertext link anchors do not support the ability for outside individu
 
 All annotations will have a share icon visible on hover in the detail view after they are created. Hovering over the share icon specifically will expose a link which can be pasted into any communication (hypertext anchor, tweet, post, etc).  There may also be a shorten function which would take a regular link (e.g. https://hypothes.is/a/Ju7fYlNd9s) and create something shorter+
 
+### A 'Grab the Link' button?
+
+As users may want to grab links to text fragments very often, a special button could possibly be introduced (the right button on the picture): 
+
+!['Link to Selection' button](http://www.hcs.harvard.edu/~ibtp/h/link_to_annotation.png)
+
+As the annotation that will result in this will have no body, it could be displayed more succinctly, for example as follows:
+
+![Succinct bodyless annotation display](http://www.hcs.harvard.edu/~ibtp/h/link_to_annotation_sidebar.png)
+
 ## Link syntax
 
 A question is what is the regular long form link syntax?  I've suggested one above, but we should be explicit about it.  
@@ -15,6 +25,12 @@ A question is what is the regular long form link syntax?  I've suggested one abo
 Proposal:  [domain]/a/[annotationID]
 
 I think the /a/ is important to give us the freedom to use root for other functions in the future.  But what format should the [annotationID] be in?  My guess is that it should be a long enough hash that there's less of a chance that people could cycle sequentially through (for instance) numbers, and guess at annotation IDs.  Obviously any sufficiently constrained namespace or hash-space can be explored, but with techniques like rate limiting we can probably sufficiently address such explorations.  
+
+## Previewing a link
+
+Instead of following a link - which may lead to difficulties, as described in the next section - a preview of the 'target' text be useful, and save the user from having to load and navigate between many pages.
+
+![Link Preview](http://www.hcs.harvard.edu/~ibtp/h/link_preview.png)
 
 ## Following a link
 
@@ -29,5 +45,4 @@ If the user clicking a hypothes.is link has our extension installed, clicking an
 Without the extension, because of cross-domain restrictions, we cannot actively scroll the source to the relevant selection.  However, it's likely still favorable if possible to show the source, positioned at its top, in a frame if necessary with the sidebar in detail view popped out.
 
 Some sites don't like being stuck in a frame and will try to break out (the nytimes among them).  For these sites, if the user doesn't have the extension installed, we may need to create an interstitial/landing page for the user to be directed to instead.  One requirement for this would probably be that we maintain a table/directory of sites that cannot be framed and reference this in determining which version to show users.
-
 
