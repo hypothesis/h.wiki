@@ -16,7 +16,6 @@
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 - Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
 - Selectable store of annotations in extension (done)
-* Highlighting (Done?) (Needs clarification)
 * Improve documentation
 * New alpha page (done)
 
