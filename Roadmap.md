@@ -26,10 +26,10 @@
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 * PDF support ([wiki](PDF))
 - collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
+
 ### Personal research release - B
 * My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 * Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
-
 * FF extension (see Chrome extension above)
 * Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
 * User documentation (need to do user testing before I can write this properly. -Jehan)
