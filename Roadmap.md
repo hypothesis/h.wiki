@@ -24,18 +24,17 @@
 - Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
+* PDF support ([wiki](PDF))
 - collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
-
 ### Personal research release - B
 * My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 * Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
-* PDF support ([wiki](PDF))
+
 * FF extension (see Chrome extension above)
 * Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
 * User documentation (need to do user testing before I can write this properly. -Jehan)
 * Highlighting
 * Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
-
 ### Live & offline release
 - Live updating of annotations, without requiring a reload/refresh of page. If new annotations are created somewhere else, the interface automatically updates.
 - Offline annotations
