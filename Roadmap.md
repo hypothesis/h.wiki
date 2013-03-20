@@ -51,6 +51,7 @@
 
 ### Advanced editing release
 * Annotations of annotations
+* Annotations without selectors (top-level annotations)
 * WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
 * Annotations that suggest changes to the source
 * Search
