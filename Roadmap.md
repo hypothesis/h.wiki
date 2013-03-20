@@ -58,7 +58,7 @@
 * Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
 
 ###  Moderation release
--	Flags [hover over an annotation from a user that is not woah2, then click on the downward arrow to see a menu with the option to flag the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
+-	Flags ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 -	Two factor auth
 -	Upvotes / downvotes
 
