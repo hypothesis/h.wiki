@@ -37,8 +37,9 @@
 * Highlighting
 * Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
 
-### Live release
-- Pub/sub implementation, allows live updating of annotations
+### Live & offline release
+- Live updating of annotations, without requiring a reload/refresh of page. If new annotations are created somewhere else, the interface automatically updates.
+- Offline annotations
 
 ### Group release
 -	Group administrator
