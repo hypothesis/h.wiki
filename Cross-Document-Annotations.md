@@ -118,7 +118,7 @@ plugin as in Solution A, but in addition to looking for equivalent URLs it
 would look for *any* metadata it could find about the document, and post it 
 along with the Annotation. When the annotation-store receives the annotation
 which includes metadata about the document being annotated (the target) it 
-would persist the annotation as it currently does but also persis the article
+would persist the annotation as it currently does but also persist the document's
 metadata as a separate ElasticSearch document:
 
     {
