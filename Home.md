@@ -28,6 +28,7 @@ We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and
 * [Matching metamoderators](wiki/matching-metamoderators)
 * [Robust anchoring](wiki/robust-anchors) and [Fuzzy anchoring](wiki/fuzzy-anchoring)
 * [Linking to annotations](wiki/linking-to-an-annotation)
+* [Cross Document Annotations](wiki/cross-document)
 
 ### Discuss / Listen / Lurk / Contact
 
