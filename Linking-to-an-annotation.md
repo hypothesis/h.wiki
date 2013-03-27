@@ -24,7 +24,7 @@ A question is what is the regular long form link syntax?  I've suggested one abo
 
 Proposal:  [domain]/a/[annotationID]
 
-I think the /a/ is important to give us the freedom to use root for other functions in the future.  But what format should the [annotationID] be in?  My guess is that it should be a long enough hash that there's less of a chance that people could cycle sequentially through (for instance) numbers, and guess at annotation IDs.  Obviously any sufficiently constrained namespace or hash-space can be explored, but with techniques like rate limiting we can probably sufficiently address such explorations.  
+The /a/ is important to give us the freedom to use root namespace for other functions in the future.  But what format should the [annotationID] be in, and how long?  Should it be a fixed length, or should it grow as address space fills? 
 
 ## Previewing a link
 
