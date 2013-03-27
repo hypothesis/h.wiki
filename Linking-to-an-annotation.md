@@ -6,11 +6,11 @@ Currently hypertext link anchors do not support the ability for outside individu
 
 ## Getting the link 
 
-All annotations will have a share icon visible on hover in the detail view after they are created. Hovering over the share icon specifically will expose a link which can be pasted into any communication (hypertext anchor, tweet, post, etc).  There may also be a shorten function which would take a regular link (e.g. https://hypothes.is/a/Ju7fYlNd9s) and create something shorter+
+All annotations will have a share icon visible on hover in the detail view after they are created. Hovering over the share icon specifically will expose a link which can be pasted into any communication (hypertext anchor, tweet, post, etc).  This link should be as short as possible (e.g. https://hpt.is/a/Ju7fYlNd9s).
 
-### A 'Grab the Link' button?
+## Highlighting
 
-As users may want to grab links to text fragments very often, a special button could possibly be introduced (the right button on the picture): 
+Grabbing a link to a text selection that has no annotation body, is a special case of linking to an annotation.  Since users may want to do this frequently, a special button could possibly be introduced (the right button on the picture): 
 
 !['Link to Selection' button](http://www.hcs.harvard.edu/~ibtp/h/link_to_annotation.png)
 
