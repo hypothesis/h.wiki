@@ -12,7 +12,7 @@ All annotations will have a share icon visible on hover in the detail view after
 
 Grabbing a link to a text selection that has no annotation body is a special case of linking to an annotation. This is effectively a highlight--i.e. an annotation with a selector and no body. Since users may want to do this frequently, a special button could possibly be introduced (the right button on the picture): 
 
-[NOTE: A problem here is how the link will be copied to the clipboard.  Currently, the consensus is that this can only be done with Flash, unless the user explicitly invokes a Ctrl-C.  Can someone verify this? We're all pretty sure we don't want any Flash in h.]
+[NOTE: A problem here is how the link will be copied to the clipboard.  Currently, the consensus is that this can only be done with Flash, unless the user explicitly invokes a Ctrl-C on a selected or highlighted URL.  Can someone verify this?  I think we're all pretty sure we don't want any Flash in h.  If this is indeed true, then a window, either in the sidebar or elsewhere needs to appear with the link selected.]
 
 !['Link to Selection' button](http://www.hcs.harvard.edu/~ibtp/h/link_to_annotation.png)
 
@@ -32,9 +32,9 @@ The /a/ is important to give us the freedom to use root namespace for other func
 
 ## Previewing a link
 
-Instead of following a link - which may lead to difficulties, as described in the next section - a preview of the 'target' text be useful, and save the user from having to load and navigate between many pages.
-
 [NOTE: A problem here is that highlighting is only done when the tab is clicked or annotations are hovered in the sidebar. With our current approach this preview would not work. Also, what if there are 10 annotations on the same sentence?  Preview gets messy. This may be challenging to do like this.]
+
+Instead of following a link - which may lead to difficulties, as described in the next section - a preview of the 'target' text be useful, and save the user from having to load and navigate between many pages.
 
 ![Link Preview](http://www.hcs.harvard.edu/~ibtp/h/link_preview.png)
 
