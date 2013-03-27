@@ -4,11 +4,11 @@ Annotations should be able to be linked to directly with a unique URI.  This inc
 
 Currently hypertext link anchors do not support the ability for outside individuals to effectively specify arbitrary sub-page text selections, nor do they support directives for the browser to fetch annotations from remote stores to overlay against those selections.  Thus, until such a time as we have these capabilities, linking to annotations requires an intermediary service, such as hypothes.is, to receive the click request and then attempt to fulfill it by juxtaposing the annotation together with the context to which it refers.
 
-## Getting the link 
+## Getting the link to an annotation or a reply
 
 All annotations will have a share icon visible on hover in the detail view after they are created. Hovering over the share icon specifically will expose a link which can be pasted into any communication (hypertext anchor, tweet, post, etc).  This link should be as short as possible (e.g. https://hpt.is/a/Ju7fYlNd9s).
 
-## Highlighting
+## Linking to a selection
 
 Grabbing a link to a text selection that has no annotation body, is a special case of linking to an annotation. This is a highlight--i.e. an annotation with a selector and no body. Since users may want to do this frequently, a special button could possibly be introduced (the right button on the picture): 
 
