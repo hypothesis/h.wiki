@@ -10,7 +10,7 @@ All annotations will have a share icon visible on hover in the detail view after
 
 ## Highlighting
 
-Grabbing a link to a text selection that has no annotation body, is a special case of linking to an annotation.  Since users may want to do this frequently, a special button could possibly be introduced (the right button on the picture): 
+Grabbing a link to a text selection that has no annotation body, is a special case of linking to an annotation. This is a highlight--i.e. an annotation with a selector and no body. Since users may want to do this frequently, a special button could possibly be introduced (the right button on the picture): 
 
 !['Link to Selection' button](http://www.hcs.harvard.edu/~ibtp/h/link_to_annotation.png)
 
