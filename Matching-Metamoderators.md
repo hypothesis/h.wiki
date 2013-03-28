@@ -36,4 +36,4 @@ Over time, the algorithm should get better.  How do we design for this and perfo
 ### Perhaps we can occasionally ask multiple people to metamoderate the same contribution, and compare the results, to adjust our algorithms, and as a final check on whether we're doing a good job.  
 If one person is continually an outlier, in many different contexts, then perhaps they slipped by our first order screen somehow (not that outliers specifically are bad, but against many iterations/contexts, probably so).
 
-Many crowd-tasks use triple-checking to improve quality of the outcome, and to automatically generate useful feedback to each moderator.  
+Many crowd-tasks processes use triple-checking to improve quality of the outcome, and to automatically generate useful feedback to each moderator.  Note that someone who has done 10,000 metamods will have a very different approach to it than someone who has done 100, and they should have different textures to any brief summary of their capacity to metamod and their expected consistency across mod tasks.  
