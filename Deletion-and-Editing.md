@@ -23,15 +23,15 @@ Finally, annotations which are spam or vandalism should be **hidden** - they sho
 ### Editing
 An annotation should be able to be modified without restriction. The option to do this will be in the same location as the delete function. A text entry box should appear allowing full editing, and on confirmation, the new text should appear.  Edited annotations will include an "Edited on (date/time)” stamp, as well as a link to the original text.
 
-### Flag for Deletion
+### Flag for Hiding
 This is based on the principle that some annotations are so bad, they shouldn't exist (spam, obnoxious trolling). Ideally, the rep system would take care of this by sending those annotations straight to the bottom. 
 
 However, on some pages, there will only be a few annotations. So even if the bad annotations are sent to the bottom, they'd still be visible, resulting in "[broken windows](http://en.wikipedia.org/wiki/Broken_windows_theory)". Also, users may not want to invest the effort in replying with a conventional reply to something that is clearly junk (blatant spam). 
 
 One countermeasure is that annotations that have gotten a certain amount of negative feedback could be automatically collapsed, and only visible when deliberately uncollapsed. 
 
-Also, if another user with sufficiently high reputation (i.e. an administrator) wants to delete an annotation, they would **flag** it for deletion, and provide a rationale.   
+Also, if another user with sufficiently high reputation (i.e. an administrator) wants to hide an annotation, they would **flag** it for deletion or hiding, and provide a rationale.   
 
-A Flag for Deletion option would be available within the list of miscellaneous options at extreme right, within the group of controls available on hover.
+A Flag for Deletion option would be available within the list of miscellaneous options at extreme right, within the group of controls available on hover.  
 
 One can imagine different reputation levels might have different privileges. Flags by some might result in deletion immediately, others might require a quick concurring metamoderation. If the annotation had already been replied to, the rationale would be displayed instead. (Similar to the behaviour described in Delete above)
