@@ -2,9 +2,11 @@ Annotations should be able to be modified and deleted after they’re created.  
 
 Though we imagine many potential subsequent refinements to these two features, starting simply seems prudent.
 
-### Deletion
+### Hiding, Deletion, and Blanking
 
-Annotations should be able to be deleted outright by their authors.
+Annotations should be able to be **blanked**, if they are no longer relevant, without the history being deleted.
+
+They should also be able to be **deleted** outright by their authors, at least from repositories that respect "delete" updates.  (some archives may still keep those earlier revisions.)
 
 A delete control would probably be available within the sidebar, at the location of the specific annotation... perhaps grouped among the others that appear at upper right on hover.
 
@@ -15,6 +17,8 @@ In effect, the annotation data structure itself would remain, but the original b
 Here is a little [external discussion](http://informationarchitects.net/blog/twitterror/) about this phenomenon w/ respect to twitter.  (Thanks to Laurian for this).
 
 No further direct annotations of the deleted annotation would be permitted. 
+
+Finally, annotations which are spam or vandalism should be **hidden** - they should not appear at all unless someone toggles on a pref to view them. 
 
 ### Editing
 An annotation should be able to be modified without restriction. The option to do this will be in the same location as the delete function. A text entry box should appear allowing full editing, and on confirmation, the new text should appear.  Edited annotations will include an "Edited on (date/time)” stamp, as well as a link to the original text.
