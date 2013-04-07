@@ -186,7 +186,7 @@ by the URL (https://peerj.com/articles/53/) and get back the full set of
 URIs (https://peerj.com/articles/53/, https://peerj.com/articles/53.pdf, 
 doi:10.7717/peerj.53) and then use that full set when querying for annotations.
 
-I have created a single issue to track progress for this issue, which may need
+I have created #360 to track progress for this issue, which may need
 to be broken out into multiple issues later. 
 
 Publisher Best Practices
