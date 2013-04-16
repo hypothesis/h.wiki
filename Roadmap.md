@@ -37,15 +37,15 @@
 - Live updating of annotations, without requiring a reload/refresh of page. If new annotations are created somewhere else, the interface automatically updates.
 - Offline annotations
 
-### Group release
+### Group features
 -	Group administrator
 -	Ability to select visibility of groups when annotating ([mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
 
-### Accessibility release
+### Accessibility features
 - Review markup to ensure accessibility via screenreaders, etc.
 - Increased text size support for reduced vision
 
-### Advanced editing release
+### Advanced editing features
 * Annotations of annotations
 * Annotations without selectors (top-level annotations)
 * WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
@@ -54,21 +54,21 @@
 * Tagging
 * Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
 
-###  Moderation release
+###  Moderation features
 -	Flags ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 -	Two factor auth
 -	Upvotes / downvotes
 
-###  Meta-moderation release
+###  Meta-moderation features
 -	Meta-moderation matching ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
 -	Meta-moderation activity stream ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 
-###  Social release
+###  Social features
 - Following
 - Stored searches
 
-###  Embedded release
+###  Embedded features
 -	Features targeted at supporting the embedding of h. 
 
-###  Mobile release
+###  Mobile features
 - Features targeting mobile functionality
