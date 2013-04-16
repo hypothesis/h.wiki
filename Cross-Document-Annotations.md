@@ -104,7 +104,7 @@ and POST it to the annotator-store alongside the annotation information:
         "name": "Keith M. Herkert"
       },
       {
-        "name": "Timothy K. O‚ÄôConnor"
+        "name": "Timothy K. O'Connor"
       },
       {
         "name": "Jessica L. Green"
