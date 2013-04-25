@@ -1,8 +1,7 @@
 Cross Format Annotations
 ========================
 
-In his [presentation](http://iannotate.org/13/1_Mac_Stenning_Annotator.pdf) at [iAnnotate 2013](http://iannotate.org) Nick Stenning identified the annotation of documents, independent of formats, as one of the "Hilbert Problems" of annotation on the Web. [Fuzzy anchoring](https://github.com/hypothesis/h/wiki/fuzzy-anchoring) is a big step in the direction of allowing  annotation targets to be independent of the  DOM. This means that if we know a resource r1 is the same (more on sameness later) as a resource r2, then all the annotations for r1 are  also about r2, and now they can now be displayed (yay). When a user is  viewing annotations for r1 they should ideally also see annotations 
-that have been made of r2. 
+In his [presentation](http://iannotate.org/13/1_Mac_Stenning_Annotator.pdf) at [iAnnotate 2013](http://iannotate.org) Nick Stenning identified the annotation of documents, independent of formats, as one of the "Hilbert Problems" of annotation on the Web. [Fuzzy anchoring](https://github.com/hypothesis/h/wiki/fuzzy-anchoring) is a big step in the direction of allowing  annotation targets to be independent of the  DOM. This means that if we know a resource r1 is the same (more on sameness later) as a resource r2, then all the annotations for r1 are also relevant for r2, and vice-versa. Practically speaking, when a user is viewing annotations of r1 they would also be interested in seeing annotations of r2.
 
 For example when a user annotates 
 
