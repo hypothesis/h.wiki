@@ -1,5 +1,5 @@
-Cross Document Annotations
-==========================
+Cross Representation Annotations
+================================
 
 Fuzzy annotations now allow annotation targets to be independent of the 
 DOM. This means that if we know a resource r1 is the same (more on 
