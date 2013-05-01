@@ -42,7 +42,7 @@ Here is a [spreadsheet that includes **three tabs**][54] with examples of each o
 *   [ Using CSS Selectors as Fragment Identifiers ][61] (St. Laurent) 
 *   [ Fragment Identifiers for Plain Text Files ][62] (Wilde and Baschnagel) 
 *   [ NY Times Emphasis Project ][53] (Donohoe) 
-*   [ Robust Web Content Extraction ][63] (Kowalkiewicz, et al) 
+*   [ Robust Web Content Extraction ][72] (Kowalkiewicz, et al) 
 *   [ Content Permanence via Versioning and Fingerprinting ][63] (Simonson, et al) 
 *   [ A Content-based Approach for Discovering Missing Anchor Text for Web Search ][64] (Yi and Allan) 
 *   [ The Heart of Connection - Hypermedia Unified by Transclusion ][65] (Nelson) 
@@ -116,12 +116,13 @@ Here is a [spreadsheet that includes **three tabs**][54] with examples of each o
  [60]: http://keepstream.com/fakebaldur/a-debate-on-epub3-canonical-fragment-identifiers
  [61]: http://simonstl.com/articles/cssFragID.html
  [62]: http://dret.net/netdret/docs/wilde-ht2005-textfrag.pdf
- [63]: http://www.ra.ethz.ch/CDstore/www2006/devel-www2006.ecs.soton.ac.uk/programme/files/pdf/p91.pdf
- [64]: ftp://ftp.cse.buffalo.edu/users/azhang/disc/disc01/cd1/out/papers/hypertext/p226-simonson.pdf
+ [63]: ftp://ftp.cse.buffalo.edu/users/azhang/disc/disc01/cd1/out/papers/hypertext/p226-simonson.pdf
+ [64]: http://maroo.cs.umass.edu/pub/web/getpdf.php?id=907
  [65]: http://dl.acm.org/citation.cfm?id=208353
  [66]: http://lists.w3.org/Archives/Public/www-talk/2001NovDec/0090.html
  [67]: http://apotheca.hpl.hp.com/ftp/pub/compaq/SRC/publications/broder/positano-final-wpnums.pdf
  [68]: http://ilpubs.stanford.edu:8090/112/1/1995-43.pdf
  [69]: http://research.microsoft.com/en-us/downloads/4e0d0535-ff4c-4259-99fa-ab34f3f57d67/default.aspx
  [70]: http://web.archive.org/web/20090308021122/http://research.microsoft.com/en-us/projects/PageTurner/similarity.htm
- [71]: http://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2005-06-27/Animation_contest  
+ [71]: http://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2005-06-27/Animation_contest
+ [72]: http://www.ra.ethz.ch/CDstore/www2006/devel-www2006.ecs.soton.ac.uk/programme/files/pdf/p91.pdf
