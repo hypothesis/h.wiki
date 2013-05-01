@@ -8,7 +8,7 @@ A related, but different problem is that often documents exist in multiple forma
 
 ## Approaches
 
-Over the years there have been a range of suggested solutions to some or all of these problems, ranging from XPointer (XPath) to the [NY Times’ Emphasis project.][53] (We’ve included a reading list at the end) Also, importantly, some have proposed strategies for how to combine solutions with a confidence metric for whether the anchor is still valid, depending on minor or major changes in the underlying document, and how to fail gracefully if the anchor can no longer be reliably matched.
+Over the years there have been a range of suggested solutions to some or all of these problems, including [Purple Numbers][73], XPath and XPointer, the [NY Times’ Emphasis project][53], and many, many more (we’ve included a reading list at the end). Also, importantly, some have proposed strategies for how to combine solutions with a confidence metric for whether the anchor is still valid, depending on minor or major changes in the underlying document, and how to fail gracefully if the anchor can no longer be reliably matched.
 
 We acknowledge the wide range of previous work in this field over the past decades, and we can imagine using a variety of existing strategies in combination to provide a robust solution to these problems. We can also envision generalized approaches that try to solve intra- and inter-document challenges simultaneously (for instance by using content hashes). Proposers are free to tackle any of the above, either singly, or in combination.
 
@@ -53,6 +53,7 @@ Here is a [spreadsheet that includes **three tabs**][54] with examples of each o
 *   [ Shingleprinting code for estimating document similarity ][69] 
 *   [ Finding Similar Things Quickly ][70] (Manasse) 
 *   [ Heavy Metal Umlaut animation contest ][71] (Baio)
+*   [ Purple Numbers ][73] (Engelbart)
 
  []: http://hypothes.is
  [2]: http://hypothes.is/index.html
@@ -126,3 +127,4 @@ Here is a [spreadsheet that includes **three tabs**][54] with examples of each o
  [70]: http://web.archive.org/web/20090308021122/http://research.microsoft.com/en-us/projects/PageTurner/similarity.htm
  [71]: http://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2005-06-27/Animation_contest
  [72]: http://www.ra.ethz.ch/CDstore/www2006/devel-www2006.ecs.soton.ac.uk/programme/files/pdf/p91.pdf
+ [73]: https://en.wikipedia.org/wiki/Purple_Numbers
