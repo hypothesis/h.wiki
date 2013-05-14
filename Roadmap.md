@@ -72,3 +72,6 @@
 
 ###  Mobile features
 - Features targeting mobile functionality
+
+###  Archiving features
+- Integrate w/ the Internet Archive to archive a web page anytime it's annotated.
