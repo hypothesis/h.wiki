@@ -6,24 +6,23 @@ This wiki is the main source of documentation for developers interested in using
 
 [How to install hypothes.is locally](wiki/installation).
 
-### Progress
-#### Roadmap
+### Roadmap
 
 The project maintains a high level [roadmap](wiki/roadmap) of future versions, subject to ongoing revision.
 
-## Mockups
+### Mockups
 
 [Mockups of key functionality](wiki/mockup-index) we have built or are intending to build.
 
-## Integration
+### Integration
 
 [Integrations](wiki/integration) with other software and services.
 
-## Issues
+### Issues
 
 We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and try to bucket them as ["cake" (easy)](https://github.com/hypothesis/h/issues?labels=cake&milestone=&page=1&state=open), ["steak" (meaty)](https://github.com/hypothesis/h/issues?labels=steak&milestone=&page=1&state=open) and ["snake" (thorny)](https://github.com/hypothesis/h/issues?labels=snake&milestone=&page=1&state=open).
 
-### Large Problems
+### Work Areas
 
 * [Matching metamoderators](wiki/matching-metamoderators)
 * [Robust anchoring](wiki/robust-anchors) and [Fuzzy anchoring](wiki/fuzzy-anchoring)
