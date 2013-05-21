@@ -1,6 +1,20 @@
+Hypothesis lets you annotate the Web. So if it has a URL, and you can see it in your browser, Hypothesis will let you annotate it. But some things work even better if Hypothesis knows just a little bit more about what you are annotating. 
 
-Related
--------
+For example, imagine you are annotating the second page of a [New York Times](http://nytimes.com] article.  You probably want to see your annotation when you look at the article as a single page, right? Or perhaps you've annotated the HTML for a [PLOS One](http://www.plosone.org/) article. Wouldn't you like to see those annotations when you are looking at the PDF for that article? If annotations were *only* associated with the URL you happened to be looking at in your browser then the scenarios above would not work, because they all have different URLs.
+
+Fortunately, there are some simple, widely adopted techniques publishers can use to make their content work well in these annotation scenarios. If you are a Web publisher and would like your website to work well with Hypothesis the instructions below. These aren't just best practices for Hypothesis, they are supported by major search engines like Google and Bing, as well as scholarship tools like Mendeley and Zotero. So you won't be just getting your site's content to work well with Hypothesis--you will be making it fit into the Web better. 
+
+Canonical Links 
+---------------
+
+Alternate Links
+---------------
+
+Structured Metadata
+-------------------
+
+Related Material
+----------------
 
 * Google Scholar - [Inclusion Guidelines for Webmasters](http://www.google.com/intl/en/scholar/inclusion.html#indexing)
 * Mendeley - [Information for Publishers](http://www.mendeley.com/import/information-for-publishers/)
