@@ -16,7 +16,8 @@ The project maintains a high level [roadmap](wiki/roadmap) of future versions, s
 
 ### Integration
 
-[Integrations](wiki/integration) with other software and services.
+* [Integrations](wiki/integration) with other software and services.
+* [Publisher Best Practices](wiki/publishers)
 
 ### Issues
 
