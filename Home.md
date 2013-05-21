@@ -7,7 +7,7 @@ This wiki is the main source of documentation for developers interested in using
 [How to install hypothes.is locally](wiki/installation).
 
 ### Progress
-## Roadmap
+#### Roadmap
 
 The project maintains a high level [roadmap](wiki/roadmap) of future versions, subject to ongoing revision.
 
