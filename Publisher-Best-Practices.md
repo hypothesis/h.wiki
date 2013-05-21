@@ -1,4 +1,4 @@
-Hypothesis lets you annotate the Web. So if it has a URL, and you can see it in your browser, Hypothesis will let you annotate it. But some things work even better if Hypothesis knows just a little bit more about what you are annotating. 
+Hypothesis lets you annotate the Web. So if something has a URL, and you can see it in your browser, Hypothesis will let you annotate it. But some things work even better if Hypothesis knows just a little bit more about what you are annotating. 
 
 For example, imagine you are annotating the second page of a [New York Times](http://nytimes.com) article.  You probably want to see your annotation when you are looking at the article later as a single page, right? Or perhaps you've annotated the HTML for a [PLOS One](http://www.plosone.org/) article. Wouldn't you like to see those annotations when you are looking at the PDF version of that article? If annotations were *only* associated with the URL you happened to be looking at in your browser then the scenarios above would not work, because they all have different URLs.
 
