@@ -35,7 +35,7 @@ Structured Metadata
 <meta name="citation_doi" content="10.1371/journal.pone.0000001"/>
 <meta name="citation_date" content="2006/12/20"/>
 <meta name="citation_pdf_url" content="http://dx.plos.org/10.1371/journal.pone.0000001.pdf" />
-<meta name="citation_issn" content="1932-6203"/
+<meta name="citation_issn" content="1932-6203"/>
 <meta name="citation_issue" content="1"/>
 <meta name="citation_volume" content="1"/>
 </head>
