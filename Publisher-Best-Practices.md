@@ -16,8 +16,31 @@ To simplify the job of Web crawlers, and to give publishers more control over ho
 Alternate Links
 ---------------
 
+```html
+<link rel="alternate" type="application/pdf" href="http://peerj.com/articles/1.pdf">
+```
+
 Structured Metadata
 -------------------
+
+```html
+<head>
+<meta name="citation_publisher" content="Public Library of Science"/>
+<meta name="citation_title" content="Neural Substrate of Cold-Seeking Behavior in Endotoxin Shock"/>
+<meta name="citation_journal_title" content="PLOS ONE" />
+<meta name="citation_author" content="Maria C Almeida"/>
+<meta name="citation_author" content="Alexandre A Steiner"/>
+<meta name="citation_author" content="Luiz G S Branco"/>
+<meta name="citation_author" content="Andrej A Romanovsky"/>
+<meta name="citation_doi" content="10.1371/journal.pone.0000001"/>
+<meta name="citation_date" content="2006/12/20"/>
+<meta name="citation_pdf_url" content="http://dx.plos.org/10.1371/journal.pone.0000001.pdf" />
+<meta name="citation_issn" content="1932-6203"/
+<meta name="citation_issue" content="1"/>
+<meta name="citation_volume" content="1"/>
+</head>
+```
+
 
 Related Material
 ----------------
