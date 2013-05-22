@@ -7,6 +7,12 @@ Fortunately, there are some simple, widely adopted techniques publishers can use
 Canonical Links 
 ---------------
 
+To simplify the job of Web crawlers, and to give publishers more control over how their content shows up in search results the major search engines support <em>canonical links</em>. 
+
+```html
+<link rel="canonical" href="http://www.nytimes.com/2013/05/21/opinion/brooks-what-our-words-tell-us.html">
+```
+
 Alternate Links
 ---------------
 
