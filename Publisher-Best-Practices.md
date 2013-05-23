@@ -1,4 +1,4 @@
-Hypothesis lets you annotate the Web. So if something has a URL, and you can see it in your browser, Hypothesis will let you annotate it. But some things work even better if we knows just a little bit more about what you are annotating. 
+Hypothesis lets you annotate the Web. So if something has a URL, and you can see it in your browser, Hypothesis will let you annotate it. But some things work even better if we know just a little bit more about what you are annotating. 
 
 For example, imagine you are annotating the second page of a [New York Times](http://nytimes.com) article.  You probably want to see your annotation when you are looking at the article later as a single page, right? Or perhaps you've annotated the HTML for a [PLOS One](http://www.plosone.org/) article. Wouldn't you like to see those annotations when you are looking at the PDF version of the same article? If annotations were *only* associated with the URL you happened to be looking at in your browser then the scenarios above would not work, because the documents being annotated all have different URLs.
 
@@ -7,14 +7,24 @@ Fortunately, there are some simple, widely adopted techniques publishers can use
 Canonical Links 
 ---------------
 
-To simplify the job of Web crawlers, and to give publishers more control over how their content shows up in search results the major search engines support <em>canonical links</em>. 
+To simplify the job of Web crawlers, and to give publishers more control over how their content shows up in search results, the major search engines support <em>canonical links</em>. Google [introduced](http://support.google.com/webmasters/bin/answer.py?hl=en&answer=139394) the canonical link, standardized it as  [RFC 6596](http://tools.ietf.org/html/rfc6596), and now it is used widely on the Web to indicate the preferred version of a Web resource. This can be handy for Search Engine Optimization when the number of links to a page significantly changes its rank in search results, and where there is a preferred URL for a resource, which you want search results to link to. 
+
+As an example take a look at the HTML for page 2 of [this](http://arstechnica.com/information-technology/2013/05/native-level-performance-on-the-web-a-brief-examination-of-asm-js/2]) ArsTechnica article. Do you see how it contains this `<link>` element?
 
 ```html
-<link rel="canonical" href="http://www.nytimes.com/2013/05/21/opinion/brooks-what-our-words-tell-us.html">
+<head>
+...
+<link rel="canonical" href="http://arstechnica.com/information-technology/2013/05/native-level-performance-on-the-web-a-brief-examination-of-asm-js/" />
+...
+</head>
 ```
+
+So canonical links are good for SEO, but they're also good for Hypothesis, since they allow us to cluster your annotations, and let you see them appropriately based on whatever view of the resource you happen to be looking at in your browser.
 
 Alternate Links
 ---------------
+
+Alternate links are defined part of [HTML](http://www.w3.org/TR/html5/links.html#rel-alternate), and allow you to indicate when a Web resource is available in another representation at another URL. Alternate links have been used for years by the blogging community to indicate when there is an RSS or Atom feed associated with a Website. They are also useful in situations where you would like to let clients know that a PDF view of a Web page is available, as in the HTML for [this PeerJ article](http://peerj.com/articles/1) which 
 
 ```html
 <link rel="alternate" type="application/pdf" href="http://peerj.com/articles/1.pdf">
