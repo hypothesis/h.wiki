@@ -24,11 +24,13 @@ So canonical links are good for SEO, but they're also good for Hypothesis, since
 Alternate Links
 ---------------
 
-Alternate links are defined part of [HTML](http://www.w3.org/TR/html5/links.html#rel-alternate), and allow you to indicate when a Web resource is available in another representation at another URL. Alternate links have been used for years by the blogging community to indicate when there is an RSS or Atom feed associated with a Website. They are also useful in situations where you would like to let clients know that a PDF view of a Web page is available, as in the HTML for [this PeerJ article](http://peerj.com/articles/1) which 
+Alternate links are defined part of [HTML](http://www.w3.org/TR/html5/links.html#rel-alternate), and allow you to indicate when a Web resource is available in another representation at another URL. Alternate links have been used for years by the blogging community to indicate when there is an RSS or Atom feed associated with a Website. They are also useful in situations where you would like to let clients know that a PDF view of a Web page is available, as in the HTML for [this PeerJ article](http://peerj.com/articles/1) which contains this link.
 
 ```html
 <link rel="alternate" type="application/pdf" href="http://peerj.com/articles/1.pdf">
 ```
+
+Alternate links are hints to the client about related resources they might be interested, and are generally a good thing. They are especially important to Hypothesis, since if we know that a HTML and PDF representation are for the same thing, we can show you annotations of one in the context of the other.
 
 Structured Metadata
 -------------------
