@@ -7,7 +7,7 @@ Fortunately, there are some simple, widely adopted techniques publishers can use
 Canonical Links 
 ---------------
 
-To simplify the job of Web crawlers, and to give publishers more control over how their content shows up in search results, the major search engines support <em>canonical links</em>. Google [introduced](http://support.google.com/webmasters/bin/answer.py?hl=en&answer=139394) the canonical link, standardized it as  [RFC 6596](http://tools.ietf.org/html/rfc6596), and now it is used widely on the Web to indicate the preferred version of a Web resource. This can be handy for Search Engine Optimization when the number of links to a page significantly changes its rank in search results, and where there is a preferred URL for a resource, which you want search results to link to. 
+To simplify the job of Web crawlers, and to give publishers more control over how their content shows up in search results, the major search engines support <em>canonical links</em>. Google [introduced](http://support.google.com/webmasters/bin/answer.py?hl=en&answer=139394) the canonical link, standardized it as  [RFC 6596](http://tools.ietf.org/html/rfc6596), and now it is used widely on the Web to indicate the preferred version of a Web resource. This can be handy for Search Engine Optimization when the number of links to a page significantly changes its rank in search results, and where there is a preferred URL for a resource that you would like search results to link to. 
 
 As an example take a look at the HTML for page 2 of [this](http://arstechnica.com/information-technology/2013/05/native-level-performance-on-the-web-a-brief-examination-of-asm-js/2]) ArsTechnica article. Do you see how it contains this `<link>` element?
 
@@ -19,24 +19,36 @@ As an example take a look at the HTML for page 2 of [this](http://arstechnica.co
 </head>
 ```
 
-So canonical links are good for SEO, but they're also good for Hypothesis, since they allow us to cluster your annotations, and let you see them appropriately based on whatever view of the resource you happen to be looking at in your browser.
+This `<link>` element lets ArsTechnica establish a single URL for the multi-paged article, so when you click on the article in Google search results you will go to it. Also, the relevancy ranking (or Google Juice) for the article reflects the total number of inbound links to the article. Canonical links are good for SEO, but they're also good for Hypothesis, since they allow us to cluster your annotations around a single URL, and let you see them appropriately based on whatever view of the resource you happen to be looking at in your browser. Please consider adding canonical links to your pages if it's possible for there to be more than one URL for your resources.
 
 Alternate Links
 ---------------
 
-Alternate links are defined part of [HTML](http://www.w3.org/TR/html5/links.html#rel-alternate), and allow you to indicate when a Web resource is available in another representation at another URL. Alternate links have been used for years by the blogging community to indicate when there is an RSS or Atom feed associated with a Website. They are also useful in situations where you would like to let clients know that a PDF view of a Web page is available, as in the HTML for [this PeerJ article](http://peerj.com/articles/1) which contains this link.
+Alternate links are defined part of [HTML](http://www.w3.org/TR/html5/links.html#rel-alternate), and allow you to indicate when a Web resource is available in another representation, at another URL. Alternate links have been used for years by the blogging community for auto-discovery of syndicated feeds (RSS or Atom) associated with a Website. They are also useful in situations where you would like to let clients know that a PDF view of a Web page is available, as in the HTML for [this PeerJ article](http://peerj.com/articles/1) which contains this link.
 
 ```html
 <link rel="alternate" type="application/pdf" href="http://peerj.com/articles/1.pdf">
 ```
 
-Alternate links are hints to the client about related resources they might be interested, and are generally a good thing. They are especially important to Hypothesis, since if we know that a HTML and PDF representation are for the same thing, we can show you annotations of one in the context of the other.
+Alternate links are hints to the client about closely related resources they might be interested in, and are generally a good thing. They are especially important to Hypothesis, since if we allow you to annotate HTML and PDF documents, and its useful to be able to show you annotations of both when you are looking at either one.
 
 Structured Metadata
 -------------------
 
+As a result of the rapid expansion of the Web, there are many ways to share structured metadata in your Web pages. Patterns for structured data can reflect the requirements of an application, the needs of a particular community, and sometimes the generalized of the Web at large. When you annotate a page, Hypothesis looks for metadata that it can use to help identify the resource that you are annotating. This metadata is useful for understanding the types of resources that are being annotated, and for presenting these annotations later. Because of the use of annotation in scholarship and research, Hypothesis' support for metadata is initially based what Mendeley and Google Scholar provide:
+
+* Highwire Press
+* Eprints
+* PRISM
+* Dublin Core
+* Facebook's OpenGraph Protocol
+* Twitter Cards
+
+As an example here is some Highwire Press metadata that is included in [this article](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0000001) from (PLOS ONE](http://www.plosone.org/):
+
 ```html
 <head>
+...
 <meta name="citation_publisher" content="Public Library of Science"/>
 <meta name="citation_title" content="Neural Substrate of Cold-Seeking Behavior in Endotoxin Shock"/>
 <meta name="citation_journal_title" content="PLOS ONE" />
@@ -50,9 +62,11 @@ Structured Metadata
 <meta name="citation_issn" content="1932-6203"/>
 <meta name="citation_issue" content="1"/>
 <meta name="citation_volume" content="1"/>
+...
 </head>
 ```
 
+Publishing metadata about your content is a useful thing to do. We encourage you to publish what makes sense in your context, and to let us know if there are types of metadata that would
 
 Related Material
 ----------------
