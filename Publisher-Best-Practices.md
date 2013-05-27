@@ -24,7 +24,7 @@ This `<link>` element lets ArsTechnica establish a single URL for the multi-page
 Alternate Links
 ---------------
 
-Alternate links are defined part of [HTML](http://www.w3.org/TR/html5/links.html#rel-alternate), and allow you to indicate when a Web resource is available in another representation, at another URL. Alternate links have been used for years by the blogging community for auto-discovery of syndicated feeds (RSS or Atom) associated with a Website. They are also useful in situations where you would like to let clients know that a PDF view of a Web page is available, as in the HTML for [this PeerJ article](http://peerj.com/articles/1) which contains this link.
+Alternate links are a defined part of [HTML](http://www.w3.org/TR/html5/links.html#rel-alternate), and allow you to indicate when a Web resource is available in another representation, at another URL. Alternate links have been used for years by the blogging community for auto-discovery of syndicated feeds (RSS or Atom) associated with a Website. They are also useful in situations where you would like to let clients know that a PDF view of a Web page is available, as in the HTML for [this PeerJ article](http://peerj.com/articles/1) which contains this link.
 
 ```html
 <link rel="alternate" type="application/pdf" href="http://peerj.com/articles/1.pdf">
