@@ -30,12 +30,12 @@ Alternate links are defined part of [HTML](http://www.w3.org/TR/html5/links.html
 <link rel="alternate" type="application/pdf" href="http://peerj.com/articles/1.pdf">
 ```
 
-Alternate links are hints to the client about closely related resources they might be interested in, and are generally a good thing. They are especially important to Hypothesis, since if we allow you to annotate HTML and PDF documents, and its useful to be able to show you annotations of both when you are looking at either one.
+Alternate links are hints to a Web client about closely related resources that might be of interest, and are generally a good thing. They are especially important to Hypothesis, since we allow you to annotate documents in multiple formats (e.g. HTML and PDF), and it is useful to show all annotations for a document independent of its serialization.
 
 Structured Metadata
 -------------------
 
-As a result of the rapid expansion of the Web, there are many ways to share structured metadata in your Web pages. Patterns for structured data can reflect the requirements of an application, the needs of a particular community, and sometimes the generalized of the Web at large. When you annotate a page, Hypothesis looks for metadata that it can use to help identify the resource that you are annotating. This metadata is useful for understanding the types of resources that are being annotated, and for presenting these annotations later. Because of the use of annotation in scholarship and research, Hypothesis' support for metadata is initially based what Mendeley and Google Scholar provide:
+As a result of the rapid expansion of the Web, there are many ways to share structured metadata in your Web pages. Patterns for structured data often reflect the requirements of an application, the needs of a particular community, and sometimes the generalized of the Web at large. When you annotate a page, Hypothesis looks for this metadata to help identify the resource that you are annotating. This metadata is useful for understanding the types of resources that are being annotated, and for presenting these annotations later. Because of the important role that annotation plays in scholarship and research, Hypothesis' initial support for metadata is based what Mendeley and Google Scholar provide. But we are always looking for new types of metadata to support. Hypothesis currently supports:
 
 * Highwire Press
 * Eprints
@@ -66,7 +66,7 @@ As an example here is some Highwire Press metadata that is included in [this art
 </head>
 ```
 
-Publishing metadata about your content is a useful thing to do. We encourage you to publish what makes sense in your context, and to let us know if there are types of metadata that would
+Publishing metadata about your content is a useful thing to do. We encourage you to publish what makes sense in your context, and to [let us know](https://github.com/hypothesis/h/issues) if there are types of metadata that would like us to support.
 
 Related Material
 ----------------
