@@ -35,7 +35,7 @@ Alternate links are hints to a Web client about closely related resources that m
 Structured Metadata
 -------------------
 
-As a result of the rapid expansion of the Web, there are many ways to share structured metadata in your Web pages. Patterns for structured data often reflect the requirements of an application, the needs of a particular community, and sometimes the generalized of the Web at large. When you annotate a page, Hypothesis looks for this metadata to help identify the resource that you are annotating. This metadata is useful for understanding the types of resources that are being annotated, and for presenting these annotations later. Because of the important role that annotation plays in scholarship and research, Hypothesis' initial support for metadata is based what Mendeley and Google Scholar provide. But we are always looking for new types of metadata to support. Hypothesis currently supports:
+As a result of the rapid expansion of the Web, there are many ways to share structured metadata in your Web pages. Patterns for structured data often reflect the requirements of an application, the needs of a particular community, and sometimes the generalized nature of the Web at large. When you annotate a page, Hypothesis looks for this metadata to help identify the resource that you are annotating. This metadata is useful for understanding the types of resources that are being annotated, and for presenting these annotations later. Because of the important role that annotation plays in scholarship and research, Hypothesis' initial support for metadata is based what Mendeley and Google Scholar provide. But we are always looking for new types of metadata to support. Hypothesis currently supports:
 
 * Highwire Press
 * Eprints
