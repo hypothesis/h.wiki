@@ -30,6 +30,7 @@ We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and
 * [Linking to annotations](wiki/linking-to-an-annotation)
 * [Cross format annotations](wiki/cross-format-annotations)
 * [Reputation System Design Doc] (wiki/reputation-design-doc)
+* [Reputation System How To] (wiki/reputation-how-to)
 
 ### Discuss / Listen / Lurk / Contact
 
