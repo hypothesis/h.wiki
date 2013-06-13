@@ -1,4 +1,4 @@
-Goals
+## Goals
 
 * Let high quality be more visible - emerge, thus improving user experience.
 * Stimulate engagement.
