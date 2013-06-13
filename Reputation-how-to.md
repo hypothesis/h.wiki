@@ -1,0 +1,1 @@
+This is a [link](https://docs.google.com/a/ucsc.edu/document/d/1pvS_a3kJyXa2hNoz4PeT_b2fkYMR4Zhr7B5jxadt5aw/edit#heading=h.gj320bhni5iv) to google doc. Google docs at least support some math symbols.
