@@ -4,6 +4,7 @@
 * Stimulate engagement.
 * Reward annotators.
 * Fight abuse. 
+
 # About this document
 
 This document is on the what, not the how.  We do not focus on how precisely the reputation system will work: rather, we focus on what are the main elements of the system, and on its expected inputs and outputs.  Once the general structure is in place, we can then evolve and fine-tune the algorithms on the basis of our understanding, and of data coming from the system.
