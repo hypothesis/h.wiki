@@ -30,7 +30,7 @@ We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and
 * [Linking to annotations](wiki/linking-to-an-annotation)
 * [Cross format annotations](wiki/cross-format-annotations)
 * [Reputation System Design Doc] (wiki/reputation-design-doc)
-* [Reputation System How To] (wiki/reputation-how-to)
+* [Reputation System How To](https://docs.google.com/a/ucsc.edu/document/d/1pvS_a3kJyXa2hNoz4PeT_b2fkYMR4Zhr7B5jxadt5aw/edit#heading=h.gj320bhni5iv)
 
 ### Discuss / Listen / Lurk / Contact
 
