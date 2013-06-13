@@ -20,7 +20,7 @@ External annotations, which annotate an external document (typically a web page)
 * URL of the page they annotate
 * Text context of the page, as an anchor to specify the location.
 * Internal annotations, which annotate another annotation.  These contain:
-* * An identifier (or URL) of the annotation they annotate
+  * An identifier (or URL) of the annotation they annotate
 
         Either a flag indicating that these are replies or comments to the whole annotation, and thus, are anchored to the whole of it and can be displayed at the end, or again a text context for anchoring to an internal part of the annotation.
 
