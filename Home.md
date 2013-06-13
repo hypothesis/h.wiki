@@ -29,6 +29,7 @@ We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and
 * [Robust anchoring](wiki/robust-anchors) and [Fuzzy anchoring](wiki/fuzzy-anchoring)
 * [Linking to annotations](wiki/linking-to-an-annotation)
 * [Cross format annotations](wiki/cross-format-annotations)
+* [Reputation System Design Doc] (wiki/reputation-design-doc)
 
 ### Discuss / Listen / Lurk / Contact
 
