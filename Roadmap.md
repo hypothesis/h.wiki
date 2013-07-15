@@ -22,7 +22,7 @@
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 * New alpha page (done)
 
-### MVP release - CURRENT / IN DEVELOPMENT
+### MVP release 
 - Feature 1 ([issue](https://github.com/hypothesis/h/issues/43), [wiki]
 
 ###  Personal research release 
