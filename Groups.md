@@ -71,30 +71,31 @@ _Can groups be hosted externally in private stores? Should there be a path? (Suc
 ## Mockups
 **Creating a Group:**
 
-![Select My Groups from username menu.](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1KqxSaxoZQ6fB-quSY0xUSn1MWoBqRloNRXYD)
+![Select My Groups from username menu.](https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1KqxSaxoZQ6fB-quSY0xUSn1MWoBqRloNRXYD)
+
 Notes: User Selects My Groups from the Username menu and is taken to the My Groups page. 
 
 **My Groups:**
 
-![My groups.](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1V7NjuZkgPa5Fy8B82MNaWK5g2_R4nTyWxxw9)
+![My groups.](https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1V7NjuZkgPa5Fy8B82MNaWK5g2_R4nTyWxxw9)
 
 Notes: the “My Groups” page allows people to manage, edit, leave, and create groups. To create a group our user will click “Create Group.”
 
 **Group Creation:**
 
-![Group Creation](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1tqTteK18-Ie6VA3nVjTwYvkOm_AIiqnYiaac)
+![Group Creation](https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1tqTteK18-Ie6VA3nVjTwYvkOm_AIiqnYiaac)
 
 Notes: Groups can be created in the sidebar as well as in the main site. The group creation page is very similar to the group editing page. Here admins set the parameters of the group: private vs. public, etc.
 
 **Groups In Annotations:**
 
-![Groups on annotation card.](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1hhkDu860c6jPDb_9UHebAWJIsbRLNXA4XGTr)
+![Groups on annotation card.](https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1hhkDu860c6jPDb_9UHebAWJIsbRLNXA4XGTr)
 
 Notes: The group is indicated on the annotation card. Clicking on the group name takes you the the group profile page.
 
 **Group Profiles:**
 
-![Group Profiles](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1N9UvbkH2XwK_CbXi-jxuA9U0zq2h2Oq8j54P)
+![Group Profiles](https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1N9UvbkH2XwK_CbXi-jxuA9U0zq2h2Oq8j54P)
 
 Notes: Clicking on the group name in an annotation for example activates a slide-over with group description, joining information, members, and group stream.
 
