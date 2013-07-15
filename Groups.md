@@ -6,17 +6,17 @@ _Note: Items labeled with “(V2)” are meant for version 2 of groups, and not 
 
 **Where groups will be exposed:**
 * Admin interface (this may be only avail. on the site for now?)
-+ Create Group
-** Members
-** Gaining members:
-*** Invite new members
-**** Admins send invitations to those they want in the group.
-**** Members accept invitations
-* * * (V2) Subscription. (Joining groups)
-* * * * Like Reddit, members can subscribe or request to join a group from the group page.
-* * * * In some groups, they require the approval of an administrator. 
-* * Making a member an administrator
-* * Banning a member. 
+    * Create Group
+    * Members
+    * Gaining members:
+        * Invite new members
+            * Admins send invitations to those they want in the group.
+            * Members accept invitations
+        * (V2) Subscription. (Joining groups)
+            * Like Reddit, members can subscribe or request to join a group from the group page.
+* In some groups, they require the approval of an administrator. 
+* Making a member an administrator
+* Banning a member. 
 * * Edit group settings (change public/private)
 * * Edit Group profile
 * * Delete a group???
