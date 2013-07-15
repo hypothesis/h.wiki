@@ -22,7 +22,10 @@
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 * New alpha page (done)
 
-###  Personal research release - A - CURRENT / IN DEVELOPMENT
+### MVP release - CURRENT / IN DEVELOPMENT
+- Feature 1 ([issue](https://github.com/hypothesis/h/issues/43), [wiki]
+
+###  Personal research release 
 - Selectable store of annotations in extension
 * PDF support ([wiki](PDF))
 - collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
