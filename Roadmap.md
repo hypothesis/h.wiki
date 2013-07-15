@@ -21,6 +21,17 @@
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 * New alpha page (done)
+- Kill slide-over (issue 466)
+- Improve Auth/login/Reg process
+- Fix broken navigation arrows (issue 435)
+- Delete private annotation bug “Sorry something went wrong with the annotation store”.  (issue 472)
+- Expose all features in annotation menu (reply/edit/delete) if space available.  i.e. kill “more” unless space needed.  (issue 476)
+- Alpha page should be instruction page. 
+- Edit button should say “Save” not “Edit” (issue 478)
+- 404 bug when user exposes link to a private annotation. (issue 477)
+- Two annotation bug (issue 328)
+
+
 
 ### MVP release 
 - Simple new user tour / help tips (issue 469)
