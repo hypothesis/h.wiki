@@ -34,20 +34,18 @@
 
 ### MVP release 
 - Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
-- Installing extension should launch user tour.
-- Basic Tagging
-- Control Bar (to support new features like always on highlights, etc)
-- Always-on Highlights
-- Search / Filters 
+- [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing)
+- [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (to support new features like always on highlights, etc)
+- [Always-on Highlights](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)
+- [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) 
 - User streams
 - Python store wrapper improvements / completion 
-- Highlighting Mode for researchers v1
-- This should work w/ search / filters to allow a view of all the highlights on a page.
-- Unattached/unanchored annotations
+- [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing)
+- [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing)
 - Notifications of new annotations - click to load (simplified realtime)
 - Architecture / infrastructure work
     - Interframe communication
-        - Being able to target an iFrame for use with ePubjs and others. 
+        - Being able to target an iFrame for use with [Epub.js](https://github.com/fchasen/epub.js) and others. 
         - Listening mode 
     - Exception handling (rollbar, etc)
     - Unit/functional testing 
@@ -56,15 +54,15 @@
 
 ###  Personal research release 
 - Selectable store of annotations in extension
-* PDF support ([wiki](PDF))
+- PDF support ([wiki](PDF))
 - collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
-* My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
-* Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
-* FF extension (see Chrome extension above)
-* Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
-* User documentation (need to do user testing before I can write this properly. -Jehan)
-* Highlighting
-* Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
+- My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
+- Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
+- FF extension (see Chrome extension above)
+- Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
+- User documentation (need to do user testing before I can write this properly. -Jehan)
+- Highlighting
+- Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
 
 ### Live & offline release
 - Live updating of annotations, without requiring a reload/refresh of page. If new annotations are created somewhere else, the interface automatically updates.
@@ -79,13 +77,13 @@
 - Increased text size support for reduced vision
 
 ### Advanced editing features
-* Annotations of annotations
-* Annotations without selectors (top-level annotations)
-* WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
-* Annotations that suggest changes to the source
-* Search
-* Tagging
-* Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
+- Annotations of annotations
+- Annotations without selectors (top-level annotations)
+- WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
+- Annotations that suggest changes to the source
+- Search
+- Tagging
+- Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
 
 ###  Moderation features
 -	Flags ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
