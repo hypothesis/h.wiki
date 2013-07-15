@@ -33,7 +33,7 @@ _Note: Items labeled with “(V2)” are meant for version 2 of groups, and not 
 * Stream
     * Stream of annotations on various documents by group members
 
-* Types of groups (permissions models):
+**Types of groups (permissions models):**
     * Public groups.
     * Private groups.
         * Users can’t make posts to the group public.
@@ -48,25 +48,24 @@ _Note: Items labeled with “(V2)” are meant for version 2 of groups, and not 
         * Users decide what get’s made public (private annotation is default).
     * (V2) Sub-Groups:
         * Sub-groups are groups within groups. 
-        * For example, Bob's TDO group could have multiple sub-groups all across the campuses using the group.
-Annotations made by a section at Berkeley would be visible higher up the group tree. The top-level group would be able to see all annotations. 
+        * For example, Bob's TDO group could have multiple sub-groups all across the campuses using the group. Annotations made by a section at Berkeley would be visible higher up the group tree. The top-level group would be able to see all annotations. 
 
-Key features:
-Social Views
-(V2) Group Admin (deleting members, moderating annotations, group stats, more...)
-(V2) Modes
-(V2) Clustering:
-Admins can add (curate) public annotations to groups if the are relevant. 
-For example: Bob wants to have a Professors group where each of the profs teaching the book handpick the "best" annotations from their class.
+**Key features:**
+* Social Views
+* (V2) Group Admin (deleting members, moderating annotations, group stats, more...)
+* (V2) Modes
+* (V2) Clustering:
+    * Admins can add (curate) public annotations to groups if the are relevant. 
+    * For example: Bob wants to have a Professors group where each of the profs teaching the book handpick the "best" annotations from their class.
 
-Questions: 
-Does deleting a group delete the annotations made by that group?
-Can admins impose their own rules/kick out members? 
-Can admins delete an annotation or only remove the group affiliation from it?
-What is core group functionality? What is version 2 group functionality?
-How do we set the interface into “group” mode?  What exactly does that mean?
-Can you submit an annotation to multiple groups at once (not at first? later?)
-Can groups be hosted externally in private stores? Should there be a path? (Such h/group or google/group)
+**Questions:** 
+_Does deleting a group delete the annotations made by that group?_
+_Can admins impose their own rules/kick out members?_
+_Can admins delete an annotation or only remove the group affiliation from it?_
+_What is core group functionality? What is version 2 group functionality?_
+_How do we set the interface into “group” mode?  What exactly does that mean?_
+_Can you submit an annotation to multiple groups at once? (not at first? later?)_
+_Can groups be hosted externally in private stores? Should there be a path? (Such h/group or google/group)_
 
 
 Mockups
