@@ -15,26 +15,25 @@
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 - Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
-* Improve documentation
+- Improve documentation
 - Personal annotations ([wiki](visibility), [mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html) This mockup depicts a superset of the behavior. For this release, it will not have the group selection)
 - Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
-* New alpha page (done)
-- Kill slide-over (issue 466)
+- New alpha page 
+- Kill slide-over ([issue 466](https://github.com/hypothesis/h/issues/466))
 - Improve Auth/login/Reg process
-- Fix broken navigation arrows (issue 435)
-- Delete private annotation bug “Sorry something went wrong with the annotation store”.  (issue 472)
-- Expose all features in annotation menu (reply/edit/delete) if space available.  i.e. kill “more” unless space needed.  (issue 476)
-- Alpha page should be instruction page. 
-- Edit button should say “Save” not “Edit” (issue 478)
-- 404 bug when user exposes link to a private annotation. (issue 477)
-- Two annotation bug (issue 328)
+- Fix broken navigation arrows ([issue 435](https://github.com/hypothesis/h/issues/435))
+- Delete private annotation bug “Sorry something went wrong with the annotation store”.  ([issue 472](https://github.com/hypothesis/h/issues/472))
+- Expose all features in annotation menu (reply/edit/delete) if space available. ([issue 476](https://github.com/hypothesis/h/issues/476)) 
+- Edit button should say “Save” not “Edit” ([issue 478](https://github.com/hypothesis/h/issues/478))
+- 404 bug when user exposes link to a private annotation. ([issue 477](https://github.com/hypothesis/h/issues/477))
+- Two annotation bug ([issue 328](https://github.com/hypothesis/h/issues/328))
 
 
 
 ### MVP release 
-- Simple new user tour / help tips (issue 469)
+- Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
 - Installing extension should launch user tour.
 - Basic Tagging
 - Control Bar (to support new features like always on highlights, etc)
