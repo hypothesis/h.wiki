@@ -2,7 +2,7 @@
 
 **Rationale:** One of the most requested features.
 
-_Note: Items labeled with “(V2)” are meant for version 2 of groups, and not required for minimum functionality. _
+_Note: Items labeled with “(V2)” are meant for version 2 of groups, and not required for minimum functionality._
 
 **Where groups will be exposed:**
 * Admin interface (this may be only avail. on the site for now?)
@@ -14,41 +14,41 @@ _Note: Items labeled with “(V2)” are meant for version 2 of groups, and not 
             * Members accept invitations
         * (V2) Subscription. (Joining groups)
             * Like Reddit, members can subscribe or request to join a group from the group page.
-* In some groups, they require the approval of an administrator. 
-* Making a member an administrator
-* Banning a member. 
-* * Edit group settings (change public/private)
-* * Edit Group profile
-* * Delete a group???
-* * (V2) Create a custom group ontology for tagging.
+            * In some groups, they require the approval of an administrator. 
+    * Making a member an administrator
+    * Banning a member. 
+    * Edit group settings (change public/private)
+    * Edit Group profile
+    * Delete a group???
+    * (V2) Create a custom group ontology for tagging.
 * Creating/editing annotation 
-* * Designating / changing groups
+    * Designating / changing groups
 * View annotations
-* * See the group
+    * See the group
 * Search
-* * Search by group
+    * Search by group
 * Group Profile
-* * See members?  Up to how many people?  1000s?
-* * See recent annotations.
+    * See members?  Up to how many people?  1000s?
+    * See recent annotations.
 * Stream
-* * Stream of annotations on various documents by group members
+    * Stream of annotations on various documents by group members
 
-Types of groups (permissions models):
-Public groups.
-Private groups.
-Users can’t make posts to the group public.
-Post are visible only inside the group.
-(V2) Moderated Public Groups.
-Admins decide what get’s made public.
-I.E. Posts must be approved by a moderator.
-Workflow:
-A post can be sent back by a moderator with comments for revision.
-If it is approved, it is made public and posted to the group.
-If it is not approved, group affiliation is removed, but the user can still make it a public annotation.
-Users decide what get’s made public (private annotation is default).
-(V2) Sub-Groups:
-Sub-groups are groups within groups. 
-For example, Bob's TDO group could have multiple sub-groups all across the campuses using the group.
+* Types of groups (permissions models):
+    * Public groups.
+    * Private groups.
+        * Users can’t make posts to the group public.
+        * Post are visible only inside the group.
+    * (V2) Moderated Public Groups.
+        * Admins decide what get’s made public.
+           *I.E. Posts must be approved by a moderator.
+               * Workflow:
+                   * A post can be sent back by a moderator with comments for revision.
+                   * If it is approved, it is made public and posted to the group.
+                   * If it is not approved, group affiliation is removed, but the user can still make it a public annotation.
+        * Users decide what get’s made public (private annotation is default).
+    * (V2) Sub-Groups:
+        * Sub-groups are groups within groups. 
+        * For example, Bob's TDO group could have multiple sub-groups all across the campuses using the group.
 Annotations made by a section at Berkeley would be visible higher up the group tree. The top-level group would be able to see all annotations. 
 
 Key features:
