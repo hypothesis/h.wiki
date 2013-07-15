@@ -70,32 +70,45 @@ _Can groups be hosted externally in private stores? Should there be a path? (Suc
 
 ## Mockups
 **Creating a Group:**
+
 ![Select My Groups from username menu.](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1KqxSaxoZQ6fB-quSY0xUSn1MWoBqRloNRXYD)
 Notes: User Selects My Groups from the Username menu and is taken to the My Groups page. 
 
 **My Groups:**
+
 ![My groups.](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1V7NjuZkgPa5Fy8B82MNaWK5g2_R4nTyWxxw9)
+
 Notes: the “My Groups” page allows people to manage, edit, leave, and create groups. To create a group our user will click “Create Group.”
 
 **Group Creation:**
+
 ![Group Creation](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1tqTteK18-Ie6VA3nVjTwYvkOm_AIiqnYiaac)
+
 Notes: Groups can be created in the sidebar as well as in the main site. The group creation page is very similar to the group editing page. Here admins set the parameters of the group: private vs. public, etc.
 
 **Groups In Annotations:**
+
 ![Groups on annotation card.](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1hhkDu860c6jPDb_9UHebAWJIsbRLNXA4XGTr)
+
 Notes: The group is indicated on the annotation card. Clicking on the group name takes you the the group profile page.
 
 **Group Profiles:**
+
 ![Group Profiles](filesystem:https://docs.google.com/persistent/docs/documents/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/image/1N9UvbkH2XwK_CbXi-jxuA9U0zq2h2Oq8j54P)
+
 Notes: Clicking on the group name in an annotation for example activates a slide-over with group description, joining information, members, and group stream.
 
 
 **Social Views:**
+
 ![Social View](https://lh4.googleusercontent.com/0QQpHT6-fuS-1LMI1Q3w5p8zl3JSewiZasvH1yoiT-91jbZia8DeJDcLFtAEHD5ipn9udzIYudKyZ4iXdNToSQh9E03880I2EUC6NeVkgyZN1Owf2cRmrkje)
+
 Notes: This drop down menu does a couple of things. Currently, it is in “All” mode. All annotations made will be public and viewable to all. Additionally, annotations shown in the interface are public as well. If one were to select “h/books,” the annotations displayed in the sidebar would be from h/books and new annotations made while in that mode would be posted to h/books. 
 
 **New annotations with modes:**
+
 ![New annotations with modes](https://lh4.googleusercontent.com/N58iUFCJLFc-uE6frtJpaVYGTH1WMGASmo1MpjveyhTdPKyjbTW-WCrim7Hw6Fo-RjXW7_XxpunSubSgO0TPtEQrFeuHPQfSFL-wBX-X0kmEyau3kypAFi1_kA)
+
 Notes: The mode changes what new annotations default to in terms of visibility. Whether annotations made to the group h/ux also show up in public/all depends on the group’s settings.
 
 **Group Management:**
