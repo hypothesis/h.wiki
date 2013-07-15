@@ -23,7 +23,26 @@
 * New alpha page (done)
 
 ### MVP release 
-- Feature 1 ([issue](https://github.com/hypothesis/h/issues/43), [wiki]
+- Simple new user tour / help tips (issue 469)
+- Installing extension should launch user tour.
+- Basic Tagging
+- Control Bar (to support new features like always on highlights, etc)
+- Always-on Highlights
+- Search / Filters 
+- User streams
+- Python store wrapper improvements / completion 
+- Highlighting Mode for researchers v1
+- This should work w/ search / filters to allow a view of all the highlights on a page.
+- Unattached/unanchored annotations
+- Notifications of new annotations - click to load (simplified realtime)
+- Architecture / infrastructure work
+    - Interframe communication
+        - Being able to target an iFrame for use with ePubjs and others. 
+        - Listening mode 
+    - Exception handling (rollbar, etc)
+    - Unit/functional testing 
+    - Auth out of the sidebar see the app.net hackathon branch.
+
 
 ###  Personal research release 
 - Selectable store of annotations in extension
