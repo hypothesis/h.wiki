@@ -6,7 +6,7 @@ _Note: Items labeled with “(V2)” are meant for version 2 of groups, and not 
 
 **Where groups will be exposed:**
 * Admin interface (this may be only avail. on the site for now?)
-** Create Group
++ Create Group
 ** Members
 ** Gaining members:
 *** Invite new members
