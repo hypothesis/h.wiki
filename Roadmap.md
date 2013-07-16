@@ -13,12 +13,12 @@
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
 - Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
-- Improve documentation
-- Personal annotations ([wiki](visibility), [mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html) This mockup depicts a superset of the behavior. For this release, it will not have the group selection)
-- Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
-- Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
-- Fuzzy Anchoring ([wiki](fuzzy-anchoring))
-- New alpha page 
+- Improve documentation (done)
+- Personal annotations ([wiki](visibility), [mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html) This mockup depicts a superset of the behavior. For this release, it will not have the group selection) (done)
+- Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) (done)
+- Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html)) (done)
+- Fuzzy Anchoring ([wiki](fuzzy-anchoring)) (done)
+- New alpha page (done)
 - Kill slide-over ([issue 466](https://github.com/hypothesis/h/issues/466)) (done)
 - Improve Auth/login/Reg process (done)
 - Fix broken navigation arrows ([issue 435](https://github.com/hypothesis/h/issues/435)) (done)
