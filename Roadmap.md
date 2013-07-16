@@ -71,7 +71,7 @@
 - Research frameworks that may help with logging data to assist in feedback systems.
 - Profiles
 - RSS 
-- Upvote / downvote moderation
+- Upvote / downvote moderation & meta-moderation ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - Website (features around hypothes.is website)
 - Reference external ontologies
 - Author identification. 
@@ -88,7 +88,7 @@
     - pdf.js
     - epub.js
     - readium.js
-- Wiki-style annotations
+- Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
 - Print-friendly view of (my) annotations on a page.
 - Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
 - Experiment w/ sticky-note style UI in certain circumstances?
@@ -108,13 +108,6 @@
 - Annotations without selectors (top-level annotations)
 - WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
 - Annotations that suggest changes to the source
-- Search
-- Tagging
-- Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
-
-###  Meta-moderation features
--	Meta-moderation matching ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
--	Meta-moderation activity stream ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 
 ###  Mobile features
 - Features targeting mobile functionality
