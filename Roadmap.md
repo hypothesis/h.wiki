@@ -1,5 +1,3 @@
-## Roadmap of releases
-
 ### Unified DB release Done
 -	Unify live and reserved username db
 
@@ -52,17 +50,54 @@
     - Auth out of the sidebar see the app.net hackathon branch.
 
 
-###  Personal research release 
+### Post MVP release 
 - Selectable store of annotations in extension
 - PDF support ([wiki](PDF))
-- collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
+- Collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
 - My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 - Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
-- FF extension (see Chrome extension above)
 - Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
 - User documentation (need to do user testing before I can write this properly. -Jehan)
-- Highlighting
 - Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
+- Simple anti-spam controls
+- [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495)) 
+- [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
+- Direct linking V2 
+- Link-only view (i.e. others can see an annotation only if they have the link).
+- Alerts / notifications (via email-- replies, follows, new annotations, etc.)
+- Following & other social features
+- Login with Twitter and Oauth
+- Feedback system
+- Research frameworks that may help with logging data to assist in feedback systems.
+- Profiles
+- RSS 
+- Upvote / downvote moderation
+- Website (features around hypothes.is website)
+- Reference external ontologies
+- Author identification. 
+- Realtime updating
+- Clickable Hashtags
+- Hypothesis.js packaging
+- Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights 
+- Heatmap V2 (doc overview)
+- Quotation autocomplete
+- Approach to associating an author of a document w/ an annotation account
+    - “Resolve” capability by document authors
+- FF extension
+- Readers packed w/ extension
+    - pdf.js
+    - epub.js
+    - readium.js
+- Wiki-style annotations
+- Print-friendly view of (my) annotations on a page.
+- Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
+- Experiment w/ sticky-note style UI in certain circumstances?
+- Heatmap vs. Document Map option. 
+- Allow the ability to scroll the sidebar and have it navigate the page. 
+- “Click for more” - collapsing replies above or below a certain point to focus in a particular area.  
+- Lock sidebar out (“pin” it).  Squeeze DOM.  This could be located in the Control Bar. ([issue 491](https://github.com/hypothesis/h/issues/491))
+- Logging out in one tab doesn’t log out of all tabs. ([issue 475](https://github.com/hypothesis/h/issues/475))
+
 
 ### Live & offline release
 - Live updating of annotations, without requiring a reload/refresh of page. If new annotations are created somewhere else, the interface automatically updates.
