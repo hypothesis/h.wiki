@@ -50,20 +50,19 @@
     - Auth out of the sidebar see the app.net hackathon branch.
 
 
-### Post MVP release 
-- Selectable store of annotations in extension
+### Post MVP Features 
+- [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495)) 
+- [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
+- Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - PDF support ([wiki](PDF))
-- Collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
+- Website (features around hypothes.is website)
 - My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 - Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
 - Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
-- User documentation (need to do user testing before I can write this properly. -Jehan)
+- User documentation
 - Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
-- Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
-- [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495)) 
-- [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
 - Direct linking V2 
-- Link-only view (i.e. others can see an annotation only if they have the link).
+- Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
 - Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
 - Following & other social features
 - Login with Twitter and Oauth
@@ -72,7 +71,6 @@
 - Profiles
 - RSS 
 - Upvote / downvote moderation & meta-moderation ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
-- Website (features around hypothes.is website)
 - Reference external ontologies
 - Author identification. 
 - Realtime updating
@@ -89,8 +87,6 @@
     - epub.js
     - readium.js
 - Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
-- Print-friendly view of (my) annotations on a page.
-- Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
 - Experiment w/ sticky-note style UI in certain circumstances?
 - Heatmap vs. Document Map option. 
 - Allow the ability to scroll the sidebar and have it navigate the page. 
@@ -98,6 +94,8 @@
 - Lock sidebar out (“pin” it).  Squeeze DOM.  This could be located in the Control Bar. ([issue 491](https://github.com/hypothesis/h/issues/491))
 - Logging out in one tab doesn’t log out of all tabs. ([issue 475](https://github.com/hypothesis/h/issues/475))
 - Offline annotations
+- Selectable store of annotations in extension
+- Collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
 
 ### Accessibility features
 - Review markup to ensure accessibility via screenreaders, etc.
