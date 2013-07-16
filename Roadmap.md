@@ -53,7 +53,7 @@
 - [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495)) 
 - [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
 - Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
-- PDF support ([wiki](PDF) FF fix [issue 430](https://github.com/hypothesis/h/issues/430) + Chrome support)
+- PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
 - Website (features around hypothes.is website)
 - My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
 - Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
