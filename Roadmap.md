@@ -79,10 +79,8 @@
 - Heatmap V2 (doc overview)
 - Quotation autocomplete
 - FF extension
-- Readers packed w/ extension
-    - pdf.js
-    - epub.js
-    - readium.js
+- Readers packed w/ extension (pdf.js, epub.js, readium.js)
+- Wordpress Plugin
 - Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
 - Experiment w/ sticky-note style UI in certain circumstances?
 - Heatmap vs. Document Map option. 
