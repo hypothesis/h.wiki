@@ -59,12 +59,12 @@
 - Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
 - User documentation (need to do user testing before I can write this properly. -Jehan)
 - Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
-- Simple anti-spam controls
+- Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495)) 
 - [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
 - Direct linking V2 
 - Link-only view (i.e. others can see an annotation only if they have the link).
-- Alerts / notifications (via email-- replies, follows, new annotations, etc.)
+- Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
 - Following & other social features
 - Login with Twitter and Oauth
 - Feedback system
@@ -97,15 +97,7 @@
 - “Click for more” - collapsing replies above or below a certain point to focus in a particular area.  
 - Lock sidebar out (“pin” it).  Squeeze DOM.  This could be located in the Control Bar. ([issue 491](https://github.com/hypothesis/h/issues/491))
 - Logging out in one tab doesn’t log out of all tabs. ([issue 475](https://github.com/hypothesis/h/issues/475))
-
-
-### Live & offline release
-- Live updating of annotations, without requiring a reload/refresh of page. If new annotations are created somewhere else, the interface automatically updates.
 - Offline annotations
-
-### Group features
--	Group administrator
--	Ability to select visibility of groups when annotating ([mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
 
 ### Accessibility features
 - Review markup to ensure accessibility via screenreaders, etc.
@@ -120,21 +112,9 @@
 - Tagging
 - Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
 
-###  Moderation features
--	Flags ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
--	Two factor auth
--	Upvotes / downvotes
-
 ###  Meta-moderation features
 -	Meta-moderation matching ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators))
 -	Meta-moderation activity stream ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
-
-###  Social features
-- Following
-- Stored searches
-
-###  Embedded features
--	Features targeted at supporting the embedding of h. 
 
 ###  Mobile features
 - Features targeting mobile functionality
