@@ -19,13 +19,12 @@
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 - New alpha page 
-- Kill slide-over ([issue 466](https://github.com/hypothesis/h/issues/466))
-- Improve Auth/login/Reg process
-- Fix broken navigation arrows ([issue 435](https://github.com/hypothesis/h/issues/435))
-- Delete private annotation bug “Sorry something went wrong with the annotation store”.  ([issue 472](https://github.com/hypothesis/h/issues/472))
-- Expose all features in annotation menu (reply/edit/delete) if space available. ([issue 476](https://github.com/hypothesis/h/issues/476)) 
-- Edit button should say “Save” not “Edit” ([issue 478](https://github.com/hypothesis/h/issues/478))
-- 404 bug when user exposes link to a private annotation. ([issue 477](https://github.com/hypothesis/h/issues/477))
+- Kill slide-over ([issue 466](https://github.com/hypothesis/h/issues/466)) (done)
+- Improve Auth/login/Reg process (done)
+- Fix broken navigation arrows ([issue 435](https://github.com/hypothesis/h/issues/435)) (done)
+- Delete private annotation bug “Sorry something went wrong with the annotation store”.  ([issue 472](https://github.com/hypothesis/h/issues/472)) (done)
+- Expose all features in annotation menu (reply/edit/delete) if space available. ([issue 476](https://github.com/hypothesis/h/issues/476)) (done)
+- Edit button should say “Save” not “Edit” ([issue 478](https://github.com/hypothesis/h/issues/478)) (done)
 - Two annotation bug ([issue 328](https://github.com/hypothesis/h/issues/328))
 
 
@@ -37,7 +36,7 @@
 - [Always-on Highlights](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)
 - [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) 
 - User streams
-- Python store wrapper improvements / completion 
+ 
 - [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing)
 - [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing)
 - Notifications of new annotations - click to load (simplified realtime)
@@ -47,6 +46,7 @@
         - Listening mode 
     - Exception handling (rollbar, etc)
     - Unit/functional testing 
+    - Python store wrapper improvements / completion
     - Auth out of the sidebar see the app.net hackathon branch.
 
 
@@ -69,6 +69,7 @@
 - Feedback system
 - Profiles
 - RSS for streams
+- Style 404 page ([issue 480](https://github.com/hypothesis/h/issues/480))
 - Upvote / downvote moderation & meta-moderation ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - Tagging V2: reference external ontologies
 - Author identification. 
