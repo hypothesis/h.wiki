@@ -67,11 +67,10 @@
 - Following & other social features
 - Login with Twitter and Oauth
 - Feedback system
-- Research frameworks that may help with logging data to assist in feedback systems.
 - Profiles
-- RSS 
+- RSS for streams
 - Upvote / downvote moderation & meta-moderation ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
-- Reference external ontologies
+- Tagging V2: reference external ontologies
 - Author identification. 
 - Realtime updating
 - Clickable Hashtags
@@ -79,8 +78,6 @@
 - Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights 
 - Heatmap V2 (doc overview)
 - Quotation autocomplete
-- Approach to associating an author of a document w/ an annotation account
-    - “Resolve” capability by document authors
 - FF extension
 - Readers packed w/ extension
     - pdf.js
