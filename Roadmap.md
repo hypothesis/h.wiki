@@ -36,7 +36,6 @@
 - [Always-on Highlights](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)
 - [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) 
 - User streams
- 
 - [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing)
 - [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing)
 - Notifications of new annotations - click to load (simplified realtime)
