@@ -21,6 +21,7 @@
 - Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html)) (done)
 - Fuzzy Anchoring ([wiki](fuzzy-anchoring)) (done)
 - New alpha page (done)
+- User streams (done)
 - Kill slide-over ([issue 466](https://github.com/hypothesis/h/issues/466)) (done)
 - Improve Auth/login/Reg process (done)
 - Fix broken navigation arrows ([issue 435](https://github.com/hypothesis/h/issues/435)) (done)
@@ -37,7 +38,6 @@
 - [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (to support new features like always on highlights, etc)
 - [Always-on Highlights](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)
 - [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) 
-- User streams
 - [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing)
 - [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing)
 - Notifications of new annotations - click to load (simplified realtime)
