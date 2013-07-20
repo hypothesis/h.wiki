@@ -9,7 +9,7 @@ You should be able to find the tests in the tests directory in your repository. 
 Unit Tests
 ----------
 
-pytest allows you to write unit tests as a very simple function, or using [xUnit](https://en.wikipedia.org/wiki/XUnit) style. Here is an example of a test function that ensures that the h module can be loaded:
+pytest allows you to write unit tests as a very simple function, or using [xUnit](https://en.wikipedia.org/wiki/XUnit) style. Here is an example of a simple test function that ensures that the h module can be loaded:
 
 ```python
 def test_loaded():
