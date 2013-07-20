@@ -35,7 +35,7 @@ class UserTest(AppTestCase):
         assert u1.password == 'test'
 ```
 
-Do you see how `UserTest` extends `AppTestCase` instead of `unittest.TestCase`? This allows us to create and connect to a test database that is cleaned up for each test. If you need to access the database itself the `sqlalchemy.orm.session.Session` is available via the `db` property on the TestCase. 
+Do you see how `UserTest` extends `AppTestCase` instead of `unittest.TestCase`? This will automatically create and teardown a test database for each test. As you can see in UserTest, if you need to access the database itself during your test the `sqlalchemy.orm.session.Session` is available via the `db` property on the TestCase. 
 
 One other thing to note in both the function and class based approaches is you can use assert statements in your tests. pytest will [make sure](http://pytest.org/latest/assert.html#assert-with-the-assert-statement) to print something useful if your test fails for some reason.
 
