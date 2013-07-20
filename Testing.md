@@ -2,11 +2,9 @@ Fortunately the two big components of h ([annotator](https://github.com/okfn/ann
 
 To support development of h we have some [functional] and [unit tests] as well. When hacking on h we strongly encourage that you design your code so that it can be tested as a unit, and that your pull requests for new functionality include some kind of tests. 
 
-You should be able to find the tests in the tests directory in your repository. The tests are run with make:
+You should be able to find the tests in the tests directory in your repository. We are using [pytest](http://pytest.org/latest/) to discover and run them. To make it easy to run both sets of tests in your development environment you just need to:
 
     make test
-
-This will run both the functional and unit tests using [pytest](http://pytest.org/latest/).
 
 Unit Tests
 ----------
