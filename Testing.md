@@ -9,7 +9,7 @@ You should be able to find the tests in the tests directory in your repository. 
 Unit Tests
 ----------
 
-pytest allows you to write unit tests as a very simple function, or using [xUnit](https://en.wikipedia.org/wiki/XUnit) style. Here is an example of a simple test function that ensures that the h module can be loaded:
+pytest allows you to write unit tests as a very simple function, or using [xUnit](https://en.wikipedia.org/wiki/XUnit) style. Here is an example of a simple test that can be found in tests/unit/load.py, that ensures that the h module can be loaded:
 
 ```python
 def test_loaded():
@@ -35,11 +35,15 @@ class UserTest(AppTestCase):
         assert u1.password == 'test'
 ```
 
-Do you see how `UserTest` extends `AppTestCase` instead of `unittest.TestCase`? This will automatically create and teardown a test database for each test. As you can see in UserTest, if you need to access the database itself during your test the `sqlalchemy.orm.session.Session` is available via the `db` property on the TestCase. 
+Note that `UserTest` extends `AppTestCase` instead of `unittest.TestCase`. This will automatically create and teardown a test database for each test. As you can see in UserTest, if you need to access the database itself during your test the `sqlalchemy.orm.session.Session` is available via the `db` property on the TestCase. 
 
 One other thing to note in both the function and class based approaches is you can use assert statements in your tests. pytest will [make sure](http://pytest.org/latest/assert.html#assert-with-the-assert-statement) to print something useful if your test fails for some reason.
 
 Functional Tests
 ----------------
 
+Unlike unit tests functional tests test an actual running instance of h, rather than some sub-component of h. We use [Selenium's webdriver for Python](https://selenium.googlecode.com/svn/trunk/docs/api/py/index.html) to handle starting up a browser, and controlling it from test code. When you run `make test` the Makefile will handle starting up a test instance of h, which the test browser can find.
 
+If you want you can write the webdriver code yourself, based on an existing test. However you might find it easier to start out by using [Selenium IDE](http://docs.seleniumhq.org/projects/ide/) to record a session and save it as a Python webdriver script. Selenium IDE does the tedious work of figuring out CSS selectors for the elements on the page that your test needs to interact with (forms to fill in, buttons to click, etc).
+
+**to be continued ...**
