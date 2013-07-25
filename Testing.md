@@ -94,7 +94,7 @@ with the rest of our tests. First import `SeleniumTestCase` and modify the
 except for `test_credentials` unless you notice they are used. This should leave
 you with something like:
 
-```
+```python
 from selenium import webdriver
 import unittest, time, re
 
@@ -116,6 +116,7 @@ class TestCredentials(SeleniumTestCase):
         driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").send_keys("test")
         driver.find_element_by_name("sign_up").click()
         self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
+
 ```
 
 Selenium IDE is DOM based, and unfortunately doesn't record when you've left one
@@ -126,7 +127,7 @@ that you can put around your interactions that are in the Annotator iframe. The
 context manager will handle changing the context to the iframe, and then back
 again. Here's the modified script.
 
-```
+```python
 from selenium import webdriver
 import unittest, time, re
 
@@ -151,6 +152,7 @@ class TestCredentials(SeleniumTestCase):
             driver.find_element_by_name("sign_up").click()
 
         self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
+
 ```
 
 At this point you should be able to run your new functional test with a:
