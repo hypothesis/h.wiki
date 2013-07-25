@@ -17,7 +17,8 @@ def test_loaded():
     assert True
 ```
 
-However if your test involves the database at all you will probably want to write a xUnit style test with unittest, so that you don't have to set up the test database yourself. Here's an example of writing a unit test that tests that user passwords are encrypted in the database:
+However if your test involves the database at all you will probably want to
+write an xUnit style test with unittest, so that you don't have to set up the test database yourself. Here's an example of writing a unit test that tests that user passwords are encrypted in the database:
 
 ```python
 from h.models import User
