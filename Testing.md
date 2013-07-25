@@ -42,8 +42,32 @@ One other thing to note in both the function and class based approaches is you c
 Functional Tests
 ----------------
 
-Unlike unit tests functional tests test an actual running instance of h, rather than some sub-component of h. We use [Selenium's webdriver for Python](https://selenium.googlecode.com/svn/trunk/docs/api/py/index.html) to handle starting up a browser, and controlling it from test code. When you run `make test` the Makefile will handle starting up a test instance of h, which the test browser can find.
+Unlike unit tests functional tests will test an actual running instance of h, rather than some sub-component of h. We use [Selenium's webdriver for Python](https://selenium.googlecode.com/svn/trunk/docs/api/py/index.html) to handle starting up a browser, and controlling it from test code. When you run `make test` the Makefile will handle starting up a test instance of h, and then pointing our tests at it.
 
-If you want you can write the webdriver code yourself, based on an existing test. However you might find it easier to start out by using [Selenium IDE](http://docs.seleniumhq.org/projects/ide/) to record a session and save it as a Python webdriver script. Selenium IDE does the tedious work of figuring out CSS selectors for the elements on the page that your test needs to interact with (forms to fill in, buttons to click, etc).
+If you want you can write the webdriver code yourself, using the existing tests in `tests/functional` as an example. However you might find it easier to start out by using [Selenium IDE](http://docs.seleniumhq.org/projects/ide/) to record a session and save it as a Python webdriver script. Selenium IDE handles the somewhat tedious work of figuring out CSS selectors for the forms to fill in, buttons to click, links to follow. 
+
+To get started with Selenium IDE start up Firefox, and install the [plugin](http://docs.seleniumhq.org/projects/ide/). Also start up an instance of h using the test configuration:
+
+    ./run test.ini
+
+Then point your browser at https://localhost:4000, and start Selenium IDE by clicking on the icon at the upper right.
+
+[[images/selenium-01.png]]
+
+[[images/selenium-02.png]]
+
+[[images/selenium-03.png]]
+
+[[images/selenium-04.png]]
+
+[[images/selenium-05.png]]
+
+[[images/selenium-06.png]]
+
+[[images/selenium-07.png]]
+
+[[images/selenium-08.png]]
+
+
 
 **to be continued ...**
