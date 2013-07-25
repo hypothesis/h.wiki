@@ -92,7 +92,7 @@ with the rest of our tests. First import `SeleniumTestCase` and modify the
 `TestCredentials` class so that it extends `SeleniumTestCase` instead of
 `unittest.TestCase`. You can also remove all the methods on `TestCredentials`
 except for `test_credentials` unless you notice they are used. This should leave
-you with something like:
+you with something like,
 
 ```python
 from selenium import webdriver
@@ -125,7 +125,7 @@ to manually tell Selenium that we're clicking around in the Annotator iframe. To
 make this easier `SeleniumTestCase` provides the `Annotator` context manager 
 that you can put around your interactions that are in the Annotator iframe. The
 context manager will handle changing the context to the iframe, and then back
-again. Here's the modified script.
+again. Here's the modified script,
 
 ```python
 from selenium import webdriver
