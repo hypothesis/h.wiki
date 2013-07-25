@@ -54,20 +54,75 @@ Then point your browser at https://localhost:4000, and start Selenium IDE by cli
 
 [[images/selenium-01.png]]
 
+When you click to activate the annotator, you should see that Selenium IDE
+records your click.
+
 [[images/selenium-02.png]]
 
-[[images/selenium-03.png]]
+Most tests will require you to be logged in. It is the responsbility of each
+test to register, which will log in. You can assume that the user database will
+be wiped clean after each test. For consistencies sake it's probably best to use
+username `test`, email `test@example.org` and a password of `test`.
+
 
 [[images/selenium-04.png]]
 
+Once you've logged in you can click around, and Selenium will keep recording
+your actions. It can be handy for tests to verify that specific text is 
+present on the screen. To do that highlight some text as in this contrived
+example where "credentials" is highlighted. Then control click on the highlight
+and you should see a menu where you can select `verifyTextPresent credentials`.
+
 [[images/selenium-05.png]]
 
-[[images/selenium-06.png]]
+Once you are happy with your test you can export it to become part of our
+automated test suite. Select `File` from the Firefox menu, `Export Test Case As`
+then `Python 2 / unittest / WebDriver`.
 
 [[images/selenium-07.png]]
 
+And then save your test to the `tests/functional` directory in your development
+environment with a meaningful name like `tests/functional/test_credentials.py`.
+
 [[images/selenium-08.png]]
 
+At this point you will have some new Python code in
+`tests/functional/test_credentials.py` but we need to modify it slightly to work
+with the rest of our tests. First import `SeleniumTestCase` and modify the
+`TestCredentials` class so that it extends `SeleniumTestCase` instead of
+`unittest.TestCase`. You can also remove all the methods on `TestCredentials`
+except for `test_credentials` unless you notice they are used. This should leave
+you with something like:
 
+```python
+from selenium import webdriver
+import unittest, time, re
+
+from . import SeleniumTestCase
+
+class TestCredentials(SeleniumTestCase):
+    
+    def test_credentials(self):
+        driver = self.driver
+        driver.get(self.base_url + "/")
+        driver.find_element_by_css_selector("div.tri").click()
+        driver.find_element_by_link_text("Sign in").click()
+        driver.find_element_by_link_text("Sign in").click()
+        driver.find_element_by_link_text("Create an account").click()
+        driver.find_element_by_link_text("Create an account").click()
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").clear()
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").send_keys("test")
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").clear()
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").send_keys("test")
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").clear()
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").send_keys("test")
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").clear()
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").send_keys("test")
+        driver.find_element_by_name("sign_up").click()
+        driver.find_element_by_name("sign_up").click()
+        # Warning: verifyTextPresent may require manual changes
+        try: self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
+        except AssertionError as e: self.verificationErrors.append(str(e))
+```
 
 **to be continued ...**
