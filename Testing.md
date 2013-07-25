@@ -118,8 +118,8 @@ class TestCredentials(SeleniumTestCase):
 ```
 
 Selenium IDE is DOM based, and unfortunately doesn't record when you've left one
-frame and gone into another. Since h embeds the Annotator iframe we need to 
-manually tell Selenium that we're clicking around in the Annotator iframe. To
+frame and gone into another. Since h embeds the Annotator as an iframe we need 
+to manually tell Selenium that we're clicking around in the Annotator iframe. To
 make this easier `SeleniumTestCase` provides the `Annotator` context manager 
 that you can put around your interactions that are in the Annotator iframe. The
 context manager will handle changing the context to the iframe, and then back
@@ -137,7 +137,7 @@ class TestCredentials(SeleniumTestCase):
         driver = self.driver
         driver.get(self.base_url + "/")
 
-        with Annotator("/"):
+        with Annotator(driver):
             driver.find_element_by_css_selector("div.tri").click()
             driver.find_element_by_link_text("Sign in").click()
             driver.find_element_by_link_text("Create an account").click()
