@@ -64,8 +64,7 @@ test to register, which will log in. You can assume that the user database will
 be wiped clean after each test. For consistencies sake it's probably best to use
 username `test`, email `test@example.org` and a password of `test`.
 
-
-[[images/selenium-04.png]]
+[[images/selenium-03.png]]
 
 Once you've logged in you can click around, and Selenium will keep recording
 your actions. It can be handy for tests to verify that specific text is 
@@ -73,18 +72,18 @@ present on the screen. To do that highlight some text as in this contrived
 example where "credentials" is highlighted. Then control click on the highlight
 and you should see a menu where you can select `verifyTextPresent credentials`.
 
-[[images/selenium-05.png]]
+[[images/selenium-04.png]]
 
 Once you are happy with your test you can export it to become part of our
 automated test suite. Select `File` from the Firefox menu, `Export Test Case As`
 then `Python 2 / unittest / WebDriver`.
 
-[[images/selenium-07.png]]
+[[images/selenium-05.png]]
 
 And then save your test to the `tests/functional` directory in your development
 environment with a meaningful name like `tests/functional/test_credentials.py`.
 
-[[images/selenium-08.png]]
+[[images/selenium-06.png]]
 
 At this point you will have some new Python code in
 `tests/functional/test_credentials.py` but we need to modify it slightly to work
