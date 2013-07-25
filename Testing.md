@@ -153,7 +153,6 @@ class TestCredentials(SeleniumTestCase):
         self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
 ```
 
-
 At this point you should be able to run your new functional test with a:
 
      make test
