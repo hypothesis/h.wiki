@@ -106,22 +106,52 @@ class TestCredentials(SeleniumTestCase):
         driver.get(self.base_url + "/")
         driver.find_element_by_css_selector("div.tri").click()
         driver.find_element_by_link_text("Sign in").click()
-        driver.find_element_by_link_text("Sign in").click()
-        driver.find_element_by_link_text("Create an account").click()
         driver.find_element_by_link_text("Create an account").click()
         driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").clear()
         driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").send_keys("test")
-        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").clear()
-        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").send_keys("test")
-        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").clear()
-        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").send_keys("test")
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"email\"]").clear()
+        driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"email\"]").send_keys("test@example.org")
         driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").clear()
         driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").send_keys("test")
         driver.find_element_by_name("sign_up").click()
-        driver.find_element_by_name("sign_up").click()
-        # Warning: verifyTextPresent may require manual changes
-        try: self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
-        except AssertionError as e: self.verificationErrors.append(str(e))
+        self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
 ```
 
-**to be continued ...**
+Selenium IDE is DOM based, and unfortunately doesn't record when you've left one
+frame and gone into another. Since h embeds the Annotator iframe we need to 
+manually tell Selenium that we're clicking around in the Annotator iframe. To
+make this easier `SeleniumTestCase` provides the `Annotator` context manager 
+that you can put around your interactions that are in the Annotator iframe. The
+context manager will handle changing the context to the iframe, and then back
+again. Here's the modified script.
+
+```python
+from selenium import webdriver
+import unittest, time, re
+
+from . import SeleniumTestCase, Annotator
+
+class TestCredentials(SeleniumTestCase):
+    
+    def test_credentials(self):
+        driver = self.driver
+        driver.get(self.base_url + "/")
+
+        with Annotator("/"):
+            driver.find_element_by_css_selector("div.tri").click()
+            driver.find_element_by_link_text("Sign in").click()
+            driver.find_element_by_link_text("Create an account").click()
+            driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").clear()
+            driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"username\"]").send_keys("test")
+            driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"email\"]").clear()
+            driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"email\"]").send_keys("test@example.org")
+            driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").clear()
+            driver.find_element_by_css_selector("form[name=\"register\"] > input[name=\"password\"]").send_keys("test")
+            driver.find_element_by_name("sign_up").click()
+
+        self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
+```
+
+At this point you should be able to run your new functional test with a:
+
+     make test
