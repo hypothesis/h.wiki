@@ -94,7 +94,7 @@ with the rest of our tests. First import `SeleniumTestCase` and modify the
 except for `test_credentials` unless you notice they are used. This should leave
 you with something like:
 
-```python
+```
 from selenium import webdriver
 import unittest, time, re
 
@@ -126,7 +126,7 @@ that you can put around your interactions that are in the Annotator iframe. The
 context manager will handle changing the context to the iframe, and then back
 again. Here's the modified script.
 
-```python
+```
 from selenium import webdriver
 import unittest, time, re
 
