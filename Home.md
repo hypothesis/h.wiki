@@ -4,7 +4,8 @@ This wiki is the main source of documentation for developers interested in using
 
 ### Installation
 
-[How to install hypothes.is locally](wiki/installation).
+* [How to install hypothes.is locally](wiki/installation).
+* Notes on automated [testing](wiki/Testing).
 
 ### Roadmap
 
