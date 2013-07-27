@@ -116,6 +116,7 @@ class TestCredentials(SeleniumTestCase):
         driver.find_element_by_css_selector("form[name="register"] > input[name="password"]").send_keys("test")
         driver.find_element_by_name("sign_up").click()
         self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
+
 ```
 
 Selenium IDE is DOM based, and unfortunately doesn't record when you've left one
@@ -124,7 +125,7 @@ to manually tell Selenium that we're clicking around in the Annotator iframe. To
 make this easier `SeleniumTestCase` provides the `Annotator` context manager 
 that you can put around your interactions that are in the Annotator iframe. The
 context manager will handle changing the context to the iframe, and then back
-again. Here's the modified script.
+again. Here's the modified script:
 
 ```python
 from selenium import webdriver
@@ -151,8 +152,8 @@ class TestCredentials(SeleniumTestCase):
             driver.find_element_by_name("sign_up").click()
 
         self.assertRegexpMatches(driver.find_element_by_css_selector("BODY").text, r"^[\s\S]*credentials[\s\S]*$")
-```
 
+```
 
 At this point you should be able to run your new functional test with a:
 
