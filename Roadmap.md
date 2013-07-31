@@ -32,7 +32,7 @@
 
 
 
-### MVP release 
+### MVP release (target: Sep 1, 2013)
 - Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
 - [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing)
 - [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (to support new features like always on highlights, etc)
