@@ -100,3 +100,4 @@
 - Annotations that suggest changes to the source
 - Features targeting mobile functionality
 - Integrate w/ the Internet Archive to archive a web page anytime it's annotated.
+- "Humble" or Follower-only visibility mode
