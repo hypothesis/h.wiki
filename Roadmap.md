@@ -35,12 +35,12 @@
 
 ### MVP release (target: Sep 1, 2013)
 - Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
-- [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) (done)
+- [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) ([issue 514](https://github.com/hypothesis/h/issues/514)) (done)
 - [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (done in alpha)
 - [Always-on Annotations (all annotation highlighted on source page)](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)  ([issue 531](https://github.com/hypothesis/h/issues/531))
-- [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) 
-- [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing)
-- [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing)
+- [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) ([issue 549](https://github.com/hypothesis/h/issues/549))
+- [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing) ([issue 530](https://github.com/hypothesis/h/issues/530))
+- [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing) ([issue 115](https://github.com/hypothesis/h/issues/115))
 - Notifications of new annotations - click to load (simplified version of realtime updating)
 - Architecture / infrastructure work
     - Interframe communication
