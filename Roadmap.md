@@ -79,6 +79,8 @@
 - Author identification. 
 - Realtime updating
 - Clickable Hashtags
+- Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
+- Annotating w/ images
 - Hypothesis.js packaging
 - Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights 
 - Heatmap V2 (doc overview)
