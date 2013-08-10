@@ -41,7 +41,7 @@
 - [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) ([issue 549](https://github.com/hypothesis/h/issues/549))
 - [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing) ([issue 530](https://github.com/hypothesis/h/issues/530))
 - [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing) ([issue 115](https://github.com/hypothesis/h/issues/115))
-- Notifications of new annotations - click to load (simplified version of realtime updating) ([issue 568](https://github.com/hypothesis/h/issues/568))
+- [Notifications of new annotations](https://docs.google.com/a/hypothes.is/document/d/1gD38gLJB7uxf2NZDqbuxUF1gRzHpqLhxkqNf5IVn8As) - click to load (simplified version of realtime updating) ([issue 568](https://github.com/hypothesis/h/issues/568))
 - Architecture / infrastructure work
     - Interframe communication
         - Being able to target an iFrame for use with [Epub.js](https://github.com/fchasen/epub.js) and others. 
