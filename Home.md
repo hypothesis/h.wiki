@@ -1,6 +1,6 @@
 ### Welcome to Hypothes.is - an open-source web annotation platform.
 
-This wiki is the main source of documentation for developers interested in using or contributing to the Hypothes.is Project.  You might also check out the main Hypothes.is website (http://hypothes.is) for more information about the organization, our people and our mission.
+This wiki is the main source of documentation for developers interested in using or contributing to the Hypothes.is Project.  You might also check out the main [Hypothes.is website](http://hypothes.is) for more information about the organization, our people and our mission.
 
 ### Installation
 
@@ -10,6 +10,8 @@ This wiki is the main source of documentation for developers interested in using
 ### Roadmap
 
 The project maintains a high level [roadmap](wiki/roadmap) of future versions, subject to ongoing revision.
+
+Thematic roadmaps: [News](wiki/news), [Law](wiki/law), [Policy](wiki/policy), [Edu](wiki/edu), [Journals](wiki/journals), [Literature](wiki/lit)
 
 ### Mockups
 
