@@ -1,6 +1,3 @@
-## Annotating Policy Workshop, TBD
-_A policy-focused workshop is being planned for early October in DC._
-
 ## Annotating the Law Workshop, Aug 13-14, 2013
 
 ### Agenda
@@ -71,4 +68,8 @@ Participant proposed/led deep dives in breakout groups
 *  Adam Ziegler, Mootus
 *  Fastcase (sending a use case)
 
+
+
+## Annotating Policy Workshop, TBD
+_A policy-focused workshop is being planned for early October in DC._
 
