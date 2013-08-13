@@ -1,4 +1,7 @@
-## Open Annotation + Law Workshop, Aug 13-14, 2013
+## Annotating Policy Workshop, TBD
+_A policy-focused workshop is being planned for early October in DC._
+
+## Annotating the Law Workshop, Aug 13-14, 2013
 
 ### Agenda
 
@@ -10,26 +13,27 @@
 
 **Introduction**
 
- Meeting opening by Berkman & Hypothesis staff
- Terms of engagement
- Roundtable Introductions 
+Meeting opening by Berkman & Hypothesis staff
+Terms of engagement
+Roundtable Introductions 
 
 **Roadmap**
 
- Annotation demo / presentation (Short refresher for those not present day before)
- Hypothesis roadmap & status of related annotation efforts
- Challenges 
+Annotation demo / presentation (Short refresher for those not present day before)
+Hypothesis roadmap & status of related annotation efforts
+Challenges 
 
 **Discussion**
 
- General exploration
- Annotation/citation mechanisms & precedents in the law 
+General exploration
+Annotation/citation mechanisms & precedents in the law 
  - Case law
  - Blue Book
- “Friendly” or related efforts in law/legal scholarship
- Market/product opportunities 
+“Friendly” or related efforts in law/legal scholarship
+Market/product opportunities 
 
 **Breakouts**
+
 Participant proposed/led deep dives in breakout groups
 - Metadata, thesaurus requirements 
 - Legal citation cultures
@@ -60,19 +64,18 @@ Participant proposed/led deep dives in breakout groups
 
 ### Attendees
 
-Berkman: Colin Maclay, Sam Klein, Adam Holland,  Charlie Nesson, Dustin Lewis (H2O)  
-Hypothesis: Dan Whaley, Peter Brantley 
-
-Dan Schultz, Hyperaud.io
-Thom Neale, Sunlight Foundation
-Siri Nilsson, MA Courts Technology Committee
-Jim Harper, DeepBills
- Jim Waldo, Harvard
- David Weinberger, Harvard LIL
- Jamie Folsom, Annotation Studio
- Andrew Magliozzi, KarmaNotes  
- Seth Woodworth, FinalsClub
- Adam Ziegler, Mootus
- Fastcase (sending a use case)
+**Berkman**: Colin Maclay, Sam Klein, Adam Holland,  Charlie Nesson, Dustin Lewis (H2O)  
+**Hypothesis**: Dan Whaley, Peter Brantley 
+*  Dan Schultz, Hyperaud.io
+*  Thom Neale, Sunlight Foundation
+*  Siri Nilsson, MA Courts Technology Committee
+*  Jim Harper, DeepBills
+*  Jim Waldo, Harvard
+*  David Weinberger, Harvard LIL
+*  Jamie Folsom, Annotation Studio
+*  Andrew Magliozzi, KarmaNotes  
+*  Seth Woodworth, FinalsClub
+*  Adam Ziegler, Mootus
+*  Fastcase (sending a use case)
 
 
