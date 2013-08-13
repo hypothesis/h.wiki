@@ -63,7 +63,7 @@
 - Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
 - Export annotations to HTML, text, csv, json? ([issue 394](https://github.com/hypothesis/h/issues/394)) 
 - Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
-- Direct linking V2 
+- Direct linking V2 (Peter Bol req)
 - Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
 - Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
 - Following & other social features
