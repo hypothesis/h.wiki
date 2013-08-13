@@ -62,6 +62,7 @@ Participant proposed/led deep dives in breakout groups
 * Siri Nilsson, MA Courts Technology Committee
 * Jim Harper, DeepBills 
 * Adam Ziegler, Mootus  
+* Nik Reed, Ravel
 * Jamie Folsom, Annotation Studio 
 * Andrew Magliozzi, KarmaNotes 
 * Seth Woodworth, FinalsClub 
