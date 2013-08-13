@@ -56,19 +56,16 @@ Participant proposed/led deep dives in breakout groups
 
 **Berkman**: Colin Maclay, Sam Klein, Adam Holland,  Charlie Nesson, Dustin Lewis (H2O)  
 **Hypothesis**: Dan Whaley, Peter Brantley 
-*  Dan Schultz, Hyperaud.io
-*  Thom Neale, Sunlight Foundation
-*  Siri Nilsson, MA Courts Technology Committee
-*  Jim Harper, DeepBills
-*  Jim Waldo, Harvard
-*  David Weinberger, Harvard LIL
-*  Jamie Folsom, Annotation Studio
-*  Andrew Magliozzi, KarmaNotes  
-*  Seth Woodworth, FinalsClub
-*  Adam Ziegler, Mootus
-*  Fastcase (sending a use case)
-
-
+* David Weinberger, Harvard LIL  
+* Jim Waldo, Harvard - dropping in
+* Thom Neale, Sunlight Foundation  
+* Siri Nilsson, MA Courts Technology Committee
+* Jim Harper, DeepBills 
+* Adam Ziegler, Mootus  
+* Jamie Folsom, Annotation Studio 
+* Andrew Magliozzi, KarmaNotes 
+* Seth Woodworth, FinalsClub 
+* Erik Bauch, OpenReview 
 
 ## Annotating Policy Workshop, TBD
 _A policy-focused workshop is being planned for early October in DC._
