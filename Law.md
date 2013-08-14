@@ -38,7 +38,7 @@ Participant proposed/led deep dives in breakout groups
  
 
 ### Questions for discussion
-* What are specific use cases of annotation in the law (amendments to bills, citizen feedback, case law citation, ??)
+* What are specific use cases of annotation in the law (amendments to bills, citizen feedback, case law citation, ??) +1
 * What are good case studies, showing past annotation practice?
 * Are there opportunities within formal legal processes where open annotation might be adopted-- where equivalent but more traditional techniques are used today?  In courts, between parties, in administrative functions?
 * What are the optimum fora for discussion? Government sites, legal reviews, whitehouse.gov, Representative offices, legislative committees, etc. 
