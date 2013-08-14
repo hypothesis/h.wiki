@@ -37,7 +37,7 @@
 - Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
 - [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) ([issue 514](https://github.com/hypothesis/h/issues/514)) (done)
 - [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (done in alpha)
-- [Always-on Annotations (all annotation highlighted on source page)](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)  ([issue 531](https://github.com/hypothesis/h/issues/531))
+- [Always-on Annotations (all annotation highlighted on source page)](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)  ([issue 531](https://github.com/hypothesis/h/issues/531)) _requested by law-group_
 - [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) ([issue 549](https://github.com/hypothesis/h/issues/549))
 - [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing) ([issue 530](https://github.com/hypothesis/h/issues/530))
 - [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing) ([issue 115](https://github.com/hypothesis/h/issues/115))
@@ -53,21 +53,21 @@
 
 
 ### Post MVP Features 
-- [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495)) 
+- [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495))  _requested 3x by law group_
 - [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
-- Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
+- Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
 - Change email address capability
 - Website (features around hypothes.is website)
-- My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html))
+- My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html)) _req by law group_
 - Views and sorts ([frontend](https://github.com/jtremback/h/tree/view-sort-bar))
 - Export annotations to HTML, text, csv, json? ([issue 394](https://github.com/hypothesis/h/issues/394)) 
 - Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
-- Direct linking V2 (Peter Bol req)
+- Direct linking V2 (Peter Bol req) _req by law group_
 - Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
 - Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
 - Following & other social features
-- Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations))
+- Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - User documentation
 - Login with Twitter and Oauth
 - Feedback system
@@ -100,9 +100,9 @@
 - Collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
 - Review markup to ensure accessibility via screenreaders, etc.
 - Increased text size support for reduced vision
-- Annotations of annotations
+- Annotations of annotations _noted by law group_
 - WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
 - Annotations that suggest changes to the source
 - Features targeting mobile functionality
-- Integrate w/ the Internet Archive to archive a web page anytime it's annotated.
+- Integrate w/ the Internet Archive to archive a web page anytime it's annotated. _req by Perma project_
 - "Humble" or Follower-only visibility mode
