@@ -69,6 +69,7 @@
 - Following & other social features
 - Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - User documentation
+- Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
 - Login with Twitter and Oauth
 - Feedback system
 - Profiles
@@ -79,7 +80,6 @@
 - Author identification. 
 - Realtime updating
 - Clickable Hashtags
-- Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
 - Annotating w/ images
 - Hypothesis.js packaging
 - Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights 
