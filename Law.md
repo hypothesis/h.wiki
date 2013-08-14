@@ -19,16 +19,19 @@ Annotation demo / presentation (Short refresher for those not present day before
 > Annotation/citation mechanisms & precedents in the law 
 >  - Case law
 >  - Blue Book
+>  - Legal workflow 
 > “Friendly” or related efforts in law/legal scholarship
 > Market/product opportunities 
 
 **Breakouts**:
 Participant proposed/led deep dives in breakout groups
-> - Metadata, thesaurus requirements 
-> - Legal citation cultures
+> - Legislation: tracking & visualizing amendments
+> - Workflow: tracking individual/group notes over time
+> - Citations: updating Blue Book standards, improving citations, citing annotations
+> - ?Metadata & thesaurus requirements?
 
 **Group sharing**
-> Posted to this wiki
+> [Posted to this wiki once done]
 
 **Next steps**
 - Who else should we speak with? 
