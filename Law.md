@@ -53,29 +53,29 @@ Participant proposed/led deep dives in breakout groups
 * - EU Directive process 
 
 ### Wish lists
-#### DeepBills (Jim Harper)
+#### [DeepBills](http://www.cato.org/publications/policy-analysis/grading-governments-data-publication-practices) (Jim Harper)
 * Being able to follow paths through legal process
 * Scriptable scaling of annotation (to help interns do their work -- beyond pie)
 * Identifying/encapsulating fuzziness (rather than letting this block it entirely)
 * Addressing the difficulty for third parties to use raw data until they understand context (e.g. learning civic process before grokking how to use USC data)
 
-#### Madison Project - http://keepthewebopen.com/
+#### [Madison Project](http://keepthewebopen.com/) - 
 * How could this be rebased on annotator?  
 * Wants less granular comments (by section, semantic awareness [and can you have comments on whole sections, not just clauses?]) 
 * Wants client/viz libraries that cluster & prioritise 100x of comments around clauses 
 
-#### Ravel (via the Stanford D-school)
+#### [Ravel Law](http://ravellaw.com) (via the Stanford D-school)
 * Search-result interconnections: wants D3-friendly datasets
 * Articulate ways to anonymize, aggregate, and delay release of comments. 
 * Public/crowdsourced ontology for case law. public access, paragraph-specific.   
 
-#### H2O (including case law, building sourcebooks)
+#### [H2O](http://h2o.law.harvard.edu/) (including case law, building sourcebooks)
 * explanatory text / inline annotations
 * separate author's layer from others
 * Granular selection of different layers
 * Fine control of visual style (highlight color, style, shape)
 
-#### Casetext
+#### [Casetext](http://Casetext.com)
 * Uses AngularJS for annotation; jQuery.  How would Annotator fit in?
 * Uses Bootstrap for displays - needs fine control of display format, spacing.
 
@@ -93,12 +93,12 @@ Participant proposed/led deep dives in breakout groups
 * Thom Neale, Sunlight Foundation  
 * Siri Nilsson, MA Courts Technology Committee
 * Jim Harper, DeepBills 
-* Adam Ziegler, Mootus  
+* Adam Ziegler, [Mootus](http://Mootus.com)  
 * Nik Reed, Ravel
-* Jamie Folsom, Annotation Studio 
-* Andrew Magliozzi, KarmaNotes 
-* Seth Woodworth, FinalsClub 
-* Erik Bauch, OpenReview 
+* Jamie Folsom, [Annotation Studio](http://www.annotationstudio.org/tutorial) 
+* Andrew Magliozzi, [KarmaNotes](http://KarmaNotes.com) 
+* Seth Woodworth, [Finals Club](http://finalsclub.org/) 
+* Erik Bauch, [Open Review](http://opnrev.org) 
 
 ## Annotating Policy Workshop, TBD
 _A policy-focused workshop is being planned for early October in DC._
