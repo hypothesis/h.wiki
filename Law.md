@@ -52,6 +52,38 @@ Participant proposed/led deep dives in breakout groups
 * -  International Court of Justice (The Hague) 
 * - EU Directive process 
 
+### Wish lists
+#### DeepBills (Jim Harper)
+* Being able to follow paths through legal process
+* Scriptable scaling of annotation (to help interns do their work -- beyond pie)
+* Identifying/encapsulating fuzziness (rather than letting this block it entirely)
+* Addressing the difficulty for third parties to use raw data until they understand context (e.g. learning civic process before grokking how to use USC data)
+
+#### Madison Project - http://keepthewebopen.com/
+* How could this be rebased on annotator?  
+* Wants less granular comments (by section, semantic awareness [and can you have comments on whole sections, not just clauses?]) 
+* Wants client/viz libraries that cluster & prioritise 100x of comments around clauses 
+
+#### Ravel (via the Stanford D-school)
+* Search-result interconnections: wants D3-friendly datasets
+* Articulate ways to anonymize, aggregate, and delay release of comments. 
+* Public/crowdsourced ontology for case law. public access, paragraph-specific.   
+
+#### H2O (including case law, building sourcebooks)
+* explanatory text / inline annotations
+* separate author's layer from others
+* Granular selection of different layers
+* Fine control of visual style (highlight color, style, shape)
+
+#### Casetext
+* Uses AngularJS for annotation; jQuery.  How would Annotator fit in?
+* Uses Bootstrap for displays - needs fine control of display format, spacing.
+
+#### Requests for data-aggregators like Mendeley
+* a hash index: hashes for PDFs
+* a who-cites-whom graph
+
+
 ### Attendees
 
 **Berkman**: Colin Maclay, Sam Klein, Adam Holland,  Charlie Nesson, Dustin Lewis (H2O)  
@@ -70,4 +102,3 @@ Participant proposed/led deep dives in breakout groups
 
 ## Annotating Policy Workshop, TBD
 _A policy-focused workshop is being planned for early October in DC._
-
