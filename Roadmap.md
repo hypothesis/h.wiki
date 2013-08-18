@@ -29,7 +29,7 @@
 - Delete private annotation bug “Sorry something went wrong with the annotation store”.  ([issue 472](https://github.com/hypothesis/h/issues/472)) (done)
 - Expose all features in annotation menu (reply/edit/delete) if space available. ([issue 476](https://github.com/hypothesis/h/issues/476)) (done)
 - Edit button should say “Save” not “Edit” ([issue 478](https://github.com/hypothesis/h/issues/478)) (done)
-- Two annotation bug ([issue 328](https://github.com/hypothesis/h/issues/328))
+- Two annotation bug ([issue 328](https://github.com/hypothesis/h/issues/328)) (done)
 
 
 
