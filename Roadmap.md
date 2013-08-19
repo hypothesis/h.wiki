@@ -32,7 +32,6 @@
 - Two annotation bug ([issue 328](https://github.com/hypothesis/h/issues/328)) (done)
 
 
-
 ### MVP release (target: Sep 1, 2013)
 - Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
 - [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) ([issue 514](https://github.com/hypothesis/h/issues/514)) (done)
@@ -55,6 +54,7 @@
 ### Post MVP Features 
 - [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495))  _requested 3x by law group_
 - [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
+- Highlight mode v1.5 (color separation for highlights vs annotations)
 - Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
 - Change email address capability
