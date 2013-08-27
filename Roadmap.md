@@ -12,7 +12,7 @@
 - Markdown (Done 11/15/2012)
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
-- Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
+- Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension)) (done)
 - Appify the website (login, register, etc)
 - UI polish (streams, standalone)
 - Annotations should show up in sidebar when launched if available ([issue 464](https://github.com/hypothesis/h/issues/464)) (done w/ multi-frame)
