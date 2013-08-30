@@ -1,0 +1,1 @@
+These are issues that are known limitations of the hypothes.is annotation platform.  This is not a place for [features which have not been built yet](#features), or more fine grained bugs or issues 
