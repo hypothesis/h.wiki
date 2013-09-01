@@ -59,6 +59,7 @@
 - PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
 - Change email address capability
 - Website (features around hypothes.is website)
+- Print-friendly mode for streams [issue 716](https://github.com/hypothesis/h/issues/716)
 - My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html)) _req by law group_
 - Views and sorts [issue 640](https://github.com/hypothesis/h/issues/640)
 - Export annotations to HTML, text, csv, json? ([issue 394](https://github.com/hypothesis/h/issues/394)) 
