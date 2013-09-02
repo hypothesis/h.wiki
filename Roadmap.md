@@ -5,12 +5,19 @@
 
 ### Candidate release (0.0.6) - Done, Jan 9, 2013
 [X] Flash messages (#233)
+
 [X] Static asset build script (#161)
+
 [X] Finish registration form flow (#159)
+
 [X] Separate detail and bucket views (#162)
+
 [X] slide over ([issue](https://github.com/hypothesis/h/issues/150), [mockup, click off of sidebar and then back onto summary view to see](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html))
+
 [X] Drag / resize sidebar frame (Done 11/25/2012)
+
 [X] replies
+
 [X] Markdown (Done 11/15/2012)
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
