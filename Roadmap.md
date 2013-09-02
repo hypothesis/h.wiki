@@ -1,3 +1,5 @@
+[X] Means done!
+
 ### Unified DB release Done
 - [X] Unify live and reserved username db
 
