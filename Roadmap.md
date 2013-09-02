@@ -57,13 +57,14 @@
 - [ ] [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495))  _requested 3x by law group_
 - [ ] [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations)
+- [ ] Streams + Search ([issue 719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - [ ] PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
 - [ ] Change email address capability
 - [ ] Website (features around hypothes.is website)
-- [ ] Print-friendly mode for streams [issue 716](https://github.com/hypothesis/h/issues/716)
+- [ ] Print-friendly mode for streams ([issue 716](https://github.com/hypothesis/h/issues/716))
 - [ ] My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html)) _req by law group_
-- [ ] Views and sorts [issue 640](https://github.com/hypothesis/h/issues/640)
+- [ ] Views and sorts ([issue 640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? ([issue 394](https://github.com/hypothesis/h/issues/394))
 - [ ] Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
 - [ ] Direct linking V2 (Peter Bol req) _req by law group_
