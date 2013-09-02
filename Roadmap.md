@@ -1,12 +1,12 @@
 [X] Means done!
 
 ### Unified DB release Done
-[X] Unify live and reserved username db
+-[X] Unify live and reserved username db
 
 ### Candidate release (0.0.6) - Done, Jan 9, 2013
-[X] Flash messages (#233)
-[X] Static asset build script (#161)
-[X] Finish registration form flow (#159)
+-[X] Flash messages (#233)
+-[X] Static asset build script (#161)
+-[X] Finish registration form flow (#159)
 
 [X] Separate detail and bucket views (#162)
 
