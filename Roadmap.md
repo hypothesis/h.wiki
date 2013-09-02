@@ -52,7 +52,6 @@
     - [ ] Python store wrapper improvements / completion
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
 
-
 ### Post MVP Features
 - [ ] [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495))  _requested 3x by law group_
 - [ ] [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
@@ -61,25 +60,24 @@
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - [ ] PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
 - [ ] Change email address capability
-- [ ] Website (features around hypothes.is website)
-- [ ] Print-friendly mode for streams ([issue 716](https://github.com/hypothesis/h/issues/716))
-- [ ] My annotations view ([mockup, click on clock icon in control bar](http://jtremback.github.com/fakebarUno/build-5f087a3/index.html)) _req by law group_
 - [ ] Views and sorts ([issue 640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? ([issue 394](https://github.com/hypothesis/h/issues/394))
+- [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
 - [ ] Direct linking V2 (Peter Bol req) _req by law group_
 - [ ] Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
-- [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
+- [ ] Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
+- [ ] Print-friendly mode for streams ([issue 716](https://github.com/hypothesis/h/issues/716))
+- [ ] FF extension
 - [ ] Following & other social features
 - [ ] Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
-- [ ] Embedded annotations([early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - [ ] User documentation
-- [ ] Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
 - [ ] Login with Twitter and Oauth
 - [ ] Feedback system
 - [ ] Profiles
 - [ ] RSS for streams
 - [ ] Style 404 page ([issue 480](https://github.com/hypothesis/h/issues/480))
 - [ ] Upvote / downvote moderation & meta-moderation ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
+- [ ] Embedded annotations ([early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - [ ] Tagging V2: reference external ontologies
 - [ ] Author identification.
 - [ ] Realtime updating
@@ -89,7 +87,6 @@
 - [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights
 - [ ] Heatmap V2 (doc overview)
 - [ ] Quotation autocomplete
-- [ ] FF extension
 - [ ] Readers packed w/ extension (pdf.js, epub.js, readium.js)
 - [ ] Wordpress Plugin
 - [ ] Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
