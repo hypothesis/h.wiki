@@ -59,7 +59,7 @@
 - [ ] Streams + Search ([issue 719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - [ ] PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
-- [ ] Change email address capability
+- [ ] Account functions (Change email address, delete account, profile info)
 - [ ] Views and sorts ([issue 640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? ([issue 394](https://github.com/hypothesis/h/issues/394))
 - [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
