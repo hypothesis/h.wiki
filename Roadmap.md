@@ -66,6 +66,7 @@
 - [ ] Direct linking V2 (Peter Bol req) _req by law group_
 - [ ] Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
 - [ ] Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
+- [ ] Math support ([issue 720](https://github.com/hypothesis/h/issues/720))
 - [ ] Print-friendly mode for streams ([issue 716](https://github.com/hypothesis/h/issues/716))
 - [ ] FF extension
 - [ ] Following & other social features
