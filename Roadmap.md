@@ -35,7 +35,7 @@
 
 
 ### MVP release (target: Sep 1, 2013)
-- [ ] Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
+- [X] Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
 - [X] [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) ([issue 514](https://github.com/hypothesis/h/issues/514))
 - [X] [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (done in alpha)
 - [X] [Always-on Annotations (all annotation highlighted on source page)](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)  ([issue 531](https://github.com/hypothesis/h/issues/531)) _requested by law-group_
