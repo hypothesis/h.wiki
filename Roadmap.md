@@ -49,7 +49,6 @@
         - [ ] Listening mode
     - [ ] Exception handling (rollbar, etc)
     - [X] Unit/functional testing
-    - [ ] Python store wrapper improvements / completion
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
 
 ### Post MVP Features
