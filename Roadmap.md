@@ -65,7 +65,7 @@
 - [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
 - [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.) ([issue #581](https://github.com/hypothesis/h/issues/581))
-- [ ] Direct linking V2 (Peter Bol req, req by law group & unanimously req'd by journalists)
+- [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
 - [ ] Link-only annotation view ([issue #424](https://github.com/hypothesis/h/issues/424))
 - [ ] Image annotation ([issue #380](https://github.com/hypothesis/h/issues/380))
 - [ ] Math support ([issue #720](https://github.com/hypothesis/h/issues/720))
