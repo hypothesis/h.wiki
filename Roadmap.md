@@ -73,11 +73,11 @@
 - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Following & other social features ([issue #131](https://github.com/hypothesis/h/issues/131) and possibly others)
 - [ ] Favoriting (hover any annotation and click on the star icon to favorite the annotation) ([issue #119](https://github.com/hypothesis/h/issues/119), [mockup](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
-- [ ] User documentation
+- [X] User documentation ([issue #680](https://github.com/hypothesis/h/issues/680))
 - [ ] Login with Twitter and Oauth
-- [ ] Feedback system
-- [ ] Profiles
-- [ ] RSS for streams
+- [ ] Feedback system ([PR #759](https://github.com/hypothesis/h/pull/759))
+- [ ] User profiles ([issue #128](https://github.com/hypothesis/h/issues/128))
+- [ ] RSS for streams ([issue #391](https://github.com/hypothesis/h/issues/391))
 - [ ] Style 404 page ([issue #480](https://github.com/hypothesis/h/issues/480))
 - [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Embedded annotations ([issue #141](https://github.com/hypothesis/h/issues/141); [early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
