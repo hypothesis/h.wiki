@@ -57,7 +57,7 @@
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
 - [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
 - [ ] Social views ([issue #535](https://github.com/hypothesis/h/issues/535), [specs](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing))
-- [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622))
+- [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - [ ] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
@@ -87,7 +87,7 @@
 - [ ] Clickable Hashtags
 - [ ] Annotating w/ images ([issue #600](https://github.com/hypothesis/h/issues/600))
 - [ ] Hypothesis.js packaging
-- [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights
+- [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Heatmap V2 (doc overview)
 - [ ] Quotation autocomplete
 - [ ] Readers packed w/ extension (pdf.js, epub.js, readium.js) ([issue #512](https://github.com/hypothesis/h/issues/512) about PDF.js))
