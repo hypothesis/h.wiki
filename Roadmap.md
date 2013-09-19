@@ -88,12 +88,11 @@
 - [ ] Annotating w/ images ([issue #600](https://github.com/hypothesis/h/issues/600))
 - [ ] Hypothesis.js packaging
 - [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
-- [ ] Heatmap V2 (doc overview)
 - [ ] Quotation autocomplete
 - [ ] Readers packed w/ extension (pdf.js, epub.js, readium.js) ([issue #512](https://github.com/hypothesis/h/issues/512) about PDF.js))
 - [ ] Wordpress Plugin ([early but fully functional version](http://wordpress.org/plugins/hypothesis/))
 - [ ] Wiki-style annotations / Collaborative authorship ([issue #300](https://github.com/hypothesis/h/issues/300))
-- [ ] Experiment w/ sticky-note style UI in certain circumstances?
+- [ ] Experiment w/ sticky-note style UI in certain circumstances? ([issue #341](https://github.com/hypothesis/h/issues/341))
 - [ ] Heatmap vs. Document Map option.
 - [ ] Allow the ability to scroll the sidebar and have it navigate the page.
 - [ ] “Click for more” - collapsing replies above or below a certain point to focus in a particular area.
@@ -110,3 +109,8 @@
 - [ ] Features targeting mobile functionality (issues [#237](https://github.com/hypothesis/h/issues/237), [#238](https://github.com/hypothesis/h/issues/238), [#587](https://github.com/hypothesis/h/issues/587), [#588](https://github.com/hypothesis/h/issues/588))
 - [ ] Integrate w/ the Internet Archive to archive a web page anytime it's annotated. _req by Perma project_
 - [ ] "Humble" or Follower-only visibility mode ([issue #536](https://github.com/hypothesis/h/issues/536))
+- [ ] Architecture / infrastructure work
+    - [ ] Change implementation of notifications (issues [#734](https://github.com/hypothesis/h/issues/734) [#726](https://github.com/hypothesis/h/issues/726))
+    - [ ] Use conneg for REST API Versioning (for smooth upgrades) (issue [#733](https://github.com/hypothesis/h/issues/733))
+    - [ ] Search in annotation body using the rendered form, not the source (issue [#677](https://github.com/hypothesis/h/issues/677))
+
