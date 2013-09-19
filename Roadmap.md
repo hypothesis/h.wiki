@@ -17,7 +17,7 @@
 - [X] Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Appify the website (login, register, etc)
 - [X] UI polish (streams, standalone)
-- [X] Annotations should show up in sidebar when launched if available ([issue 464](https://github.com/hypothesis/h/issues/464)) (done w/ multi-frame)
+- [X] Annotations should show up in sidebar when launched if available ([issue #464](https://github.com/hypothesis/h/issues/464)) (done w/ multi-frame)
 - [X] Improve documentation
 - [X] Personal annotations ([wiki](visibility), [mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html) This mockup depicts a superset of the behavior. For this release, it will not have the group selection)
 - [X] Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
@@ -25,24 +25,24 @@
 - [X] Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 - [X] New alpha page
 - [X] User streams
-- [X] Kill slide-over ([issue 466](https://github.com/hypothesis/h/issues/466))
+- [X] Kill slide-over ([issue #466](https://github.com/hypothesis/h/issues/466))
 - [X] Improve Auth/login/Reg process
-- [X] Fix broken navigation arrows ([issue 435](https://github.com/hypothesis/h/issues/435))
-- [X] Delete private annotation bug “Sorry something went wrong with the annotation store”.  ([issue 472](https://github.com/hypothesis/h/issues/472))
-- [X] Expose all features in annotation menu (reply/edit/delete) if space available. ([issue 476](https://github.com/hypothesis/h/issues/476))
-- [X] Edit button should say “Save” not “Edit” ([issue 478](https://github.com/hypothesis/h/issues/478))
-- [X] Two annotation bug ([issue 328](https://github.com/hypothesis/h/issues/328))
+- [X] Fix broken navigation arrows ([issue #435](https://github.com/hypothesis/h/issues/435))
+- [X] Delete private annotation bug “Sorry something went wrong with the annotation store”.  ([issue #472](https://github.com/hypothesis/h/issues/472))
+- [X] Expose all features in annotation menu (reply/edit/delete) if space available. ([issue #476](https://github.com/hypothesis/h/issues/476))
+- [X] Edit button should say “Save” not “Edit” ([issue #478](https://github.com/hypothesis/h/issues/478))
+- [X] Two annotation bug ([issue #328](https://github.com/hypothesis/h/issues/328))
 
 
 ### MVP release (target: Sep 1, 2013)
-- [X] Simple new user tour / help tips ([issue 469](https://github.com/hypothesis/h/issues/469))
-- [X] [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) ([issue 514](https://github.com/hypothesis/h/issues/514))
+- [X] Simple new user tour / help tips ([issue #469](https://github.com/hypothesis/h/issues/469))
+- [X] [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) ([issue #514](https://github.com/hypothesis/h/issues/514))
 - [X] [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (done in alpha)
-- [X] [Always-on Annotations (all annotation highlighted on source page)](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)  ([issue 531](https://github.com/hypothesis/h/issues/531)) _requested by law-group_
-- [X] [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) ([issue 549](https://github.com/hypothesis/h/issues/549))
-- [X] [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing) ([issue 530](https://github.com/hypothesis/h/issues/530))
-- [X] [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing) ([issue 115](https://github.com/hypothesis/h/issues/115))
-- [X] [Notifications of new annotations](https://docs.google.com/a/hypothes.is/document/d/1gD38gLJB7uxf2NZDqbuxUF1gRzHpqLhxkqNf5IVn8As) - click to load (simplified version of realtime updating) ([issue 568](https://github.com/hypothesis/h/issues/568))
+- [X] [Always-on Annotations (all annotation highlighted on source page)](https://docs.google.com/document/d/12dqspVLnvrLSBt0-YchjsEPt7F_84C5VeT3cMh7ebjM/edit?usp=sharing)  ([issue #531](https://github.com/hypothesis/h/issues/531)) _requested by law-group_
+- [X] [Search / Filters](https://docs.google.com/document/d/1mLxjZWAd-G35_DagYv9RcpMBoXUnoXBSQjZh8eodbJQ/edit?usp=sharing) ([issue #549](https://github.com/hypothesis/h/issues/549))
+- [X] [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing) ([issue #530](https://github.com/hypothesis/h/issues/530))
+- [X] [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing) ([issue #115](https://github.com/hypothesis/h/issues/115))
+- [X] [Notifications of new annotations](https://docs.google.com/a/hypothes.is/document/d/1gD38gLJB7uxf2NZDqbuxUF1gRzHpqLhxkqNf5IVn8As) - click to load (simplified version of realtime updating) ([issue #568](https://github.com/hypothesis/h/issues/568))
 - [ ] Architecture / infrastructure work
     - [ ] Interframe communication
         - [ ] Being able to target an iFrame for use with [Epub.js](https://github.com/fchasen/epub.js) and others.
@@ -58,32 +58,32 @@
 - [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
 - [ ] [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations)
-- [ ] Streams + Search ([issue 719](https://github.com/hypothesis/h/issues/719))
+- [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
-- [ ] PDF support ([wiki](PDF), FF fix [issue 430](https://github.com/hypothesis/h/issues/430), Chrome support [issue 512](https://github.com/hypothesis/h/issues/512))
+- [ ] PDF support ([wiki](PDF), FF fix [issue #430](https://github.com/hypothesis/h/issues/430), Chrome support [issue #512](https://github.com/hypothesis/h/issues/512))
 - [ ] Account functions (Change email address, delete account, profile info)
-- [ ] Views and sorts ([issue 640](https://github.com/hypothesis/h/issues/640))
-- [ ] Export annotations to HTML, text, csv, json? ([issue 394](https://github.com/hypothesis/h/issues/394))
+- [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
+- [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
 - [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.)
 - [ ] Direct linking V2 (Peter Bol req, req by law group & unanimously req'd by journalists)
-- [ ] Link-only annotation view ([issue 492](https://github.com/hypothesis/h/issues/492))
-- [ ] Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
-- [ ] Math support ([issue 720](https://github.com/hypothesis/h/issues/720))
-- [ ] Print-friendly mode for streams ([issue 716](https://github.com/hypothesis/h/issues/716))
+- [ ] Link-only annotation view ([issue #492](https://github.com/hypothesis/h/issues/492))
+- [ ] Image annotation ([issue #380](https://github.com/hypothesis/h/issues/380))
+- [ ] Math support ([issue #720](https://github.com/hypothesis/h/issues/720))
+- [ ] Print-friendly mode for streams ([issue #716](https://github.com/hypothesis/h/issues/716))
 - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
-- [ ] Following & other social features
+- [ ] Following & other social features ([issue #131](https://github.com/hypothesis/h/issues/131) and possibly others)
 - [ ] Favoriting (hover any annotation and click on the star icon to favorite the annotation) ([issue #119](https://github.com/hypothesis/h/issues/119), [mockup](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - [ ] User documentation
 - [ ] Login with Twitter and Oauth
 - [ ] Feedback system
 - [ ] Profiles
 - [ ] RSS for streams
-- [ ] Style 404 page ([issue 480](https://github.com/hypothesis/h/issues/480))
+- [ ] Style 404 page ([issue #480](https://github.com/hypothesis/h/issues/480))
 - [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
-- [ ] Embedded annotations ([early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
+- [ ] Embedded annotations ([issue #141](https://github.com/hypothesis/h/issues/141); [early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - [ ] Tagging V2: reference external ontologies
 - [ ] Author identification.
-- [ ] Realtime updating
+- [ ] Realtime updating ([issue #209](https://github.com/hypothesis/h/issues/209))
 - [ ] Clickable Hashtags
 - [ ] Annotating w/ images
 - [ ] Hypothesis.js packaging
@@ -97,8 +97,8 @@
 - [ ] Heatmap vs. Document Map option.
 - [ ] Allow the ability to scroll the sidebar and have it navigate the page.
 - [ ] “Click for more” - collapsing replies above or below a certain point to focus in a particular area.
-- [ ] Lock sidebar out (“pin” it).  Squeeze DOM.  This could be located in the Control Bar. ([issue 491](https://github.com/hypothesis/h/issues/491))
-- [ ] Logging out in one tab doesn’t log out of all tabs. ([issue 475](https://github.com/hypothesis/h/issues/475))
+- [ ] Lock sidebar out (“pin” it).  Squeeze DOM.  This could be located in the Control Bar. ([issue #491](https://github.com/hypothesis/h/issues/491))
+- [ ] Logging out in one tab doesn’t log out of all tabs. ([issue #475](https://github.com/hypothesis/h/issues/475))
 - [ ] Offline annotations
 - [ ] Selectable store of annotations in extension
 - [ ] Collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
