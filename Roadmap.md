@@ -53,10 +53,10 @@
 ### Post MVP Features
 - [ ] Architecture / infrastructure work
     - [ ] Better test coverage
-    - [ ] Exception handling (rollbar, etc)
+    - [ ] Exception handling (rollbar, source maps, etc) (issues [#347](https://github.com/hypothesis/h/issues/347) and [#393](https://github.com/hypothesis/h/issues/393))
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
 - [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
-- [ ] [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
+- [ ] Social views ([issue #535](https://github.com/hypothesis/h/issues/535), [specs](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing))
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations)
 - [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
@@ -107,6 +107,6 @@
 - [ ] Annotations of annotations ([issue #64](https://github.com/hypothesis/h/issues/64)) _noted by law group_
 - [ ] WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
 - [ ] Annotations that suggest changes to the source
-- [ ] Features targeting mobile functionality
+- [ ] Features targeting mobile functionality (issues [#237](https://github.com/hypothesis/h/issues/237), [#238](https://github.com/hypothesis/h/issues/238), [#587](https://github.com/hypothesis/h/issues/587), [#588](https://github.com/hypothesis/h/issues/588))
 - [ ] Integrate w/ the Internet Archive to archive a web page anytime it's annotated. _req by Perma project_
-- [ ] "Humble" or Follower-only visibility mode
+- [ ] "Humble" or Follower-only visibility mode ([issue #536](https://github.com/hypothesis/h/issues/536))
