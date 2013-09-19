@@ -110,7 +110,8 @@
 - [ ] Integrate w/ the Internet Archive to archive a web page anytime it's annotated. _req by Perma project_
 - [ ] "Humble" or Follower-only visibility mode ([issue #536](https://github.com/hypothesis/h/issues/536))
 - [ ] Architecture / infrastructure work
-    - [ ] Change implementation of notifications (issues [#734](https://github.com/hypothesis/h/issues/734) [#726](https://github.com/hypothesis/h/issues/726))
+    - [ ] Change implementation of notifications (issues [#734](https://github.com/hypothesis/h/issues/734) and [#726](https://github.com/hypothesis/h/issues/726))
     - [ ] Use conneg for REST API Versioning (for smooth upgrades) (issue [#733](https://github.com/hypothesis/h/issues/733))
     - [ ] Search in annotation body using the rendered form, not the source (issue [#677](https://github.com/hypothesis/h/issues/677))
-
+- [ ] Provide alternate methods for selecting text ([issue #382](https://github.com/hypothesis/h/issues/382)) _requested by PeerJ_
+- [ ] Social: Sharing via twitter, facebook ([issue #122](https://github.com/hypothesis/h/issues/122))
