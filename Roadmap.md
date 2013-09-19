@@ -14,14 +14,14 @@
 - [X] Markdown (Done 11/15/2012)
 
 ### Extension release (0.1) - CURRENT / IN DEVELOPMENT
-- [X] Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](https://github.com/hypothesis/h/wiki/Browser-extension))
+- [X] Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Appify the website (login, register, etc)
 - [X] UI polish (streams, standalone)
 - [X] Annotations should show up in sidebar when launched if available ([issue 464](https://github.com/hypothesis/h/issues/464)) (done w/ multi-frame)
 - [X] Improve documentation
 - [X] Personal annotations ([wiki](visibility), [mockup- click on "reply" control in annotation and then "public" dropdown in upper right corner](http://jtremback.github.com/fakebarDos/build-cea4d78/index.html) This mockup depicts a superset of the behavior. For this release, it will not have the group selection)
-- [X] Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](https://github.com/hypothesis/h/wiki/Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
-- [X] Link to an annotation ([wiki](https://github.com/hypothesis/h/wiki/Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
+- [X] Delete and modify / edit annotations ([issue](https://github.com/hypothesis/h/issues/213), [wiki](Deletion-and-Editing), [mockups](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
+- [X] Link to an annotation ([wiki](Linking-to-an-annotation), [mockup of standalone annotation](http://jtremback.github.com/standalone/build-a8213d8/index.html), [mockup of source site in frame](http://jtremback.github.com/hypotheFrame/build-7881d1e/index.html))
 - [X] Fuzzy Anchoring ([wiki](fuzzy-anchoring))
 - [X] New alpha page
 - [X] User streams
@@ -55,7 +55,7 @@
     - [ ] Better test coverage
     - [ ] Exception handling (rollbar, etc)
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
-- [ ] [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495))  _requested 3x by law group_
+- [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
 - [ ] [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations)
 - [ ] Streams + Search ([issue 719](https://github.com/hypothesis/h/issues/719))
@@ -70,16 +70,16 @@
 - [ ] Image annotation ([issue 380](https://github.com/hypothesis/h/issues/380))
 - [ ] Math support ([issue 720](https://github.com/hypothesis/h/issues/720))
 - [ ] Print-friendly mode for streams ([issue 716](https://github.com/hypothesis/h/issues/716))
-- [ ] FF extension
+- [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Following & other social features
-- [ ] Favoriting [hover any annotation and click on the star icon to favorite the annotation](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)
+- [ ] Favoriting (hover any annotation and click on the star icon to favorite the annotation) ([issue #119](https://github.com/hypothesis/h/issues/119), [mockup](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - [ ] User documentation
 - [ ] Login with Twitter and Oauth
 - [ ] Feedback system
 - [ ] Profiles
 - [ ] RSS for streams
 - [ ] Style 404 page ([issue 480](https://github.com/hypothesis/h/issues/480))
-- [ ] Upvote / downvote moderation & meta-moderation ([wiki](https://github.com/hypothesis/h/wiki/Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
+- [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Embedded annotations ([early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - [ ] Tagging V2: reference external ontologies
 - [ ] Author identification.
@@ -104,7 +104,7 @@
 - [ ] Collapsing threads ([issue](https://github.com/hypothesis/h/issues/188), [mockup, scroll to see](http://jtremback.github.com/fakebarUno/build-e7f7897/index.html))
 - [ ] Review markup to ensure accessibility via screenreaders, etc.
 - [ ] Increased text size support for reduced vision
-- [ ] Annotations of annotations _noted by law group_
+- [ ] Annotations of annotations ([issue #64](https://github.com/hypothesis/h/issues/64)) _noted by law group_
 - [ ] WYSIWYG editor ([discourse](https://github.com/discourse/discourse/blob/master/app/assets/javascripts/external/Markdown.Editor.js))
 - [ ] Annotations that suggest changes to the source
 - [ ] Features targeting mobile functionality
