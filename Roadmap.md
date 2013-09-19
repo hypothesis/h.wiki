@@ -51,9 +51,10 @@
 
 
 ### Post MVP Features
-- [ ] Better test coverage
-- [ ] Exception handling (rollbar, etc)
-- [ ] Auth out of the sidebar see the app.net hackathon branch.
+- [ ] Architecture / infrastructure work
+    - [ ] Better test coverage
+    - [ ] Exception handling (rollbar, etc)
+    - [ ] Auth out of the sidebar see the app.net hackathon branch.
 - [ ] [Groups](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing) ([issue 495](https://github.com/hypothesis/h/issues/495))  _requested 3x by law group_
 - [ ] [Social views](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing)
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations)
