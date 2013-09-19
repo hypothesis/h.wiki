@@ -60,7 +60,7 @@
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622))
 - [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
-- [ ] PDF support ([wiki](PDF), FF fix [issue #430](https://github.com/hypothesis/h/issues/430), Chrome support [issue #512](https://github.com/hypothesis/h/issues/512))
+- [ ] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
 - [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
