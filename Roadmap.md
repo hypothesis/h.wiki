@@ -81,18 +81,18 @@
 - [ ] Style 404 page ([issue #480](https://github.com/hypothesis/h/issues/480))
 - [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Embedded annotations ([issue #141](https://github.com/hypothesis/h/issues/141); [early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
-- [ ] Tagging V2: reference external ontologies
+- [ ] Tagging V2: reference external ontologies ([issue #142](https://github.com/hypothesis/h/issues/142), [specs](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit))
 - [ ] Author identification.
 - [ ] Realtime updating ([issue #209](https://github.com/hypothesis/h/issues/209))
 - [ ] Clickable Hashtags
-- [ ] Annotating w/ images
+- [ ] Annotating w/ images ([issue #600](https://github.com/hypothesis/h/issues/600))
 - [ ] Hypothesis.js packaging
 - [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights
 - [ ] Heatmap V2 (doc overview)
 - [ ] Quotation autocomplete
-- [ ] Readers packed w/ extension (pdf.js, epub.js, readium.js)
-- [ ] Wordpress Plugin
-- [ ] Wiki-style annotations / Collaborative authorship ([issue](https://github.com/hypothesis/h/issues/300))
+- [ ] Readers packed w/ extension (pdf.js, epub.js, readium.js) ([issue #512](https://github.com/hypothesis/h/issues/512) about PDF.js))
+- [ ] Wordpress Plugin ([early but fully functional version](http://wordpress.org/plugins/hypothesis/))
+- [ ] Wiki-style annotations / Collaborative authorship ([issue #300](https://github.com/hypothesis/h/issues/300))
 - [ ] Experiment w/ sticky-note style UI in certain circumstances?
 - [ ] Heatmap vs. Document Map option.
 - [ ] Allow the ability to scroll the sidebar and have it navigate the page.
