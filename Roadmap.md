@@ -121,7 +121,7 @@
 - [ ] Keyboard shortcuts ([issue #722](https://github.com/hypothesis/h/issues/722)) _requested by [@aculich](https://github.com/aculich)_
 - [ ] V2 of always-on annotations ([issue #620](https://github.com/hypothesis/h/issues/620))
 - [ ] Always-on mode redesign: show only stuff in currently selected view ([issue #639](https://github.com/hypothesis/h/issues/639))
-- [ ] Hypothes.is Flavored Markdown ([issues #580](https://github.com/hypothesis/h/issues/580))
+- [ ] Hypothes.is Flavored Markdown ([issue #763](https://github.com/hypothesis/h/issues/763))
 - [ ] Messaging: ability to send another user a private message ([issue #136](https://github.com/hypothesis/h/issues/136))
 - [ ] Chat interface in sidebar for whatever page you're on ([issue #147](https://github.com/hypothesis/h/issues/147))
 - [ ] Importing annotations ([issue #768](https://github.com/hypothesis/h/issues/768))
