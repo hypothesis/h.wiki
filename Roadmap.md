@@ -56,6 +56,7 @@
     - [ ] Exception handling (rollbar, source maps, etc) (issues [#347](https://github.com/hypothesis/h/issues/347) and [#393](https://github.com/hypothesis/h/issues/393))
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
 - [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
+    - [ ] Link-only annotation view ([issue #424](https://github.com/hypothesis/h/issues/424))
 - [ ] Social views ([issue #535](https://github.com/hypothesis/h/issues/535), [specs](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing))
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
@@ -66,12 +67,12 @@
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
 - [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.) ([issue #581](https://github.com/hypothesis/h/issues/581))
 - [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
-- [ ] Link-only annotation view ([issue #424](https://github.com/hypothesis/h/issues/424))
 - [ ] Image annotation ([issue #380](https://github.com/hypothesis/h/issues/380))
 - [ ] Math support ([issue #720](https://github.com/hypothesis/h/issues/720))
 - [ ] Print-friendly mode for streams ([issue #716](https://github.com/hypothesis/h/issues/716))
 - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Following & other social features ([issue #131](https://github.com/hypothesis/h/issues/131) and possibly others)
+    - [ ] "Humble" or Follower-only visibility mode ([issue #536](https://github.com/hypothesis/h/issues/536))
 - [ ] Favoriting (hover any annotation and click on the star icon to favorite the annotation) ([issue #119](https://github.com/hypothesis/h/issues/119), [mockup](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - [X] User documentation ([issue #680](https://github.com/hypothesis/h/issues/680))
 - [ ] Login with Twitter and Oauth
@@ -107,7 +108,6 @@
 - [ ] Annotations that suggest changes to the source
 - [ ] Features targeting mobile functionality (issues [#237](https://github.com/hypothesis/h/issues/237), [#238](https://github.com/hypothesis/h/issues/238), [#587](https://github.com/hypothesis/h/issues/587), [#588](https://github.com/hypothesis/h/issues/588))
 - [ ] Integrate w/ the Internet Archive to archive a web page anytime it's annotated. _req by Perma project_
-- [ ] "Humble" or Follower-only visibility mode ([issue #536](https://github.com/hypothesis/h/issues/536))
 - [ ] Architecture / infrastructure work
     - [ ] Change implementation of notifications (issues [#734](https://github.com/hypothesis/h/issues/734) and [#726](https://github.com/hypothesis/h/issues/726))
     - [ ] Use conneg for REST API Versioning (for smooth upgrades) (issue [#733](https://github.com/hypothesis/h/issues/733))
