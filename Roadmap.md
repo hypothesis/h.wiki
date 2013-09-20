@@ -115,3 +115,7 @@
     - [ ] Search in annotation body using the rendered form, not the source (issue [#677](https://github.com/hypothesis/h/issues/677))
 - [ ] Provide alternate methods for selecting text ([issue #382](https://github.com/hypothesis/h/issues/382)) _requested by PeerJ_
 - [ ] Social: Sharing via twitter, facebook ([issue #122](https://github.com/hypothesis/h/issues/122))
+- [ ] Identity: Login with Mozilla persona (issues [#126](https://github.com/hypothesis/h/issues/126), [#348](https://github.com/hypothesis/h/issues/348))
+- [ ] Client-side encryption ([issue #344](https://github.com/hypothesis/h/issues/344))
+- [ ] Settings panel (issues [#551](https://github.com/hypothesis/h/issues/551) and [#552](https://github.com/hypothesis/h/issues/552))
+- [ ] Keyboard shortcuts ([issue #722](https://github.com/hypothesis/h/issues/722)) _requested by _ @aculich
