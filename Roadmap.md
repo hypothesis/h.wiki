@@ -118,4 +118,4 @@
 - [ ] Identity: Login with Mozilla persona (issues [#126](https://github.com/hypothesis/h/issues/126), [#348](https://github.com/hypothesis/h/issues/348))
 - [ ] Client-side encryption ([issue #344](https://github.com/hypothesis/h/issues/344))
 - [ ] Settings panel (issues [#551](https://github.com/hypothesis/h/issues/551) and [#552](https://github.com/hypothesis/h/issues/552))
-- [ ] Keyboard shortcuts ([issue #722](https://github.com/hypothesis/h/issues/722)) _requested by _ @aculich
+- [ ] Keyboard shortcuts ([issue #722](https://github.com/hypothesis/h/issues/722)) _requested by [@aculich](https://github.com/aculich)_
