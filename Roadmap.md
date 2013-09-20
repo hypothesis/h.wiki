@@ -62,6 +62,7 @@
 - [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - [ ] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
+    - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
 - [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
@@ -70,7 +71,6 @@
 - [ ] Image annotation ([issue #380](https://github.com/hypothesis/h/issues/380))
 - [ ] Math support ([issue #720](https://github.com/hypothesis/h/issues/720))
 - [ ] Print-friendly mode for streams ([issue #716](https://github.com/hypothesis/h/issues/716))
-- [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Following & other social features ([issue #131](https://github.com/hypothesis/h/issues/131) and possibly others)
     - [ ] "Humble" or Follower-only visibility mode ([issue #536](https://github.com/hypothesis/h/issues/536))
 - [ ] Favoriting (hover any annotation and click on the star icon to favorite the annotation) ([issue #119](https://github.com/hypothesis/h/issues/119), [mockup](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
