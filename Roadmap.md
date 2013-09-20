@@ -113,7 +113,7 @@
     - [ ] Change implementation of notifications (issues [#734](https://github.com/hypothesis/h/issues/734) and [#726](https://github.com/hypothesis/h/issues/726))
     - [ ] Use conneg for REST API Versioning (for smooth upgrades) (issue [#733](https://github.com/hypothesis/h/issues/733))
     - [ ] Search in annotation body using the rendered form, not the source (issue [#677](https://github.com/hypothesis/h/issues/677))
-- [ ] Provide alternate methods for selecting text ([issue #382](https://github.com/hypothesis/h/issues/382)) _requested by PeerJ_
+- [ ] Provide alternate methods for selecting text ([issue #382](https://github.com/hypothesis/h/issues/382)) _requested by @IanMulvany of PeerJ_
 - [ ] Social: Sharing via twitter, facebook ([issue #122](https://github.com/hypothesis/h/issues/122))
 - [ ] Identity: Login with Mozilla persona (issues [#126](https://github.com/hypothesis/h/issues/126), [#348](https://github.com/hypothesis/h/issues/348))
 - [ ] Client-side encryption ([issue #344](https://github.com/hypothesis/h/issues/344))
@@ -124,3 +124,8 @@
 - [ ] Hypothes.is Flavored Markdown (issues [#580](https://github.com/hypothesis/h/issues/580) and [#763](https://github.com/hypothesis/h/issues/763))
 - [ ] Messaging: ability to send another user a private message ([issue #136](https://github.com/hypothesis/h/issues/136))
 - [ ] Chat interface in sidebar for whatever page you're on ([issue #147](https://github.com/hypothesis/h/issues/147))
+- [ ] Importing annotations ([issue #768](https://github.com/hypothesis/h/issues/768))
+- [ ] manually insert document equivalences into our DB ([issue #765](https://github.com/hypothesis/h/issues/765))
+- [ ] Narratives / Threads / Trails ([issue #385](https://github.com/hypothesis/h/issues/385)) _requested by @IanMulvany of PeerJ_
+- [ ] Web of ideas ([issue #386](https://github.com/hypothesis/h/issues/386))
+- [ ] Reconstructing existing articles as Narratives ([issue #767](https://github.com/hypothesis/h/issues/767))
