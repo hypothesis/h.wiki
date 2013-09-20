@@ -129,3 +129,7 @@
 - [ ] Narratives / Threads / Trails ([issue #385](https://github.com/hypothesis/h/issues/385)) _requested by @IanMulvany of PeerJ_
 - [ ] Web of ideas ([issue #386](https://github.com/hypothesis/h/issues/386))
 - [ ] Reconstructing existing articles as Narratives ([issue #767](https://github.com/hypothesis/h/issues/767))
+- [ ] Ability to handle dynamic content (issues [#397](https://github.com/hypothesis/h/issues/397) and [#744](https://github.com/hypothesis/h/issues/744))
+- [ ] Separation of the discourse of the subject matter from speech acts ([issue #667](https://github.com/hypothesis/h/issues/667))
+- [ ] entity-context annotations ([issue #766](https://github.com/hypothesis/h/issues/766]))
+- [ ] Faster loading (async scan) (issues [#334](https://github.com/hypothesis/h/issues/334), [#335](https://github.com/hypothesis/h/issues/335) and [#710](https://github.com/hypothesis/h/issues/710))
