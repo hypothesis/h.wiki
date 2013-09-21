@@ -77,7 +77,8 @@
 - [X] User documentation ([issue #680](https://github.com/hypothesis/h/issues/680))
 - [ ] Login with Twitter and Oauth
 - [ ] Feedback system ([PR #759](https://github.com/hypothesis/h/pull/759))
-- [ ] User profiles ([issue #128](https://github.com/hypothesis/h/issues/128))
+- [ ] Settings panel (issues [#551](https://github.com/hypothesis/h/issues/551) and [#552](https://github.com/hypothesis/h/issues/552))
+    - [ ] User profiles ([issue #128](https://github.com/hypothesis/h/issues/128))
 - [ ] RSS for streams ([issue #391](https://github.com/hypothesis/h/issues/391))
 - [ ] Style 404 page ([issue #480](https://github.com/hypothesis/h/issues/480))
 - [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
@@ -116,7 +117,6 @@
 - [ ] Social: Sharing via twitter, facebook ([issue #122](https://github.com/hypothesis/h/issues/122))
 - [ ] Identity: Login with Mozilla persona (issues [#126](https://github.com/hypothesis/h/issues/126), [#348](https://github.com/hypothesis/h/issues/348))
 - [ ] Client-side encryption ([issue #344](https://github.com/hypothesis/h/issues/344))
-- [ ] Settings panel (issues [#551](https://github.com/hypothesis/h/issues/551) and [#552](https://github.com/hypothesis/h/issues/552))
 - [ ] Keyboard shortcuts ([issue #722](https://github.com/hypothesis/h/issues/722)) _requested by [@aculich](https://github.com/aculich)_
 - [ ] V2 of always-on annotations ([issue #620](https://github.com/hypothesis/h/issues/620))
 - [ ] Always-on mode redesign: show only stuff in currently selected view ([issue #639](https://github.com/hypothesis/h/issues/639))
