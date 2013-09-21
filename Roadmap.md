@@ -131,8 +131,3 @@
 - [ ] Separation of the discourse of the subject matter from speech acts ([issue #667](https://github.com/hypothesis/h/issues/667))
 - [ ] entity-context annotations ([issue #766](https://github.com/hypothesis/h/issues/766]))
 - [ ] Faster loading (async scan) (issues [#334](https://github.com/hypothesis/h/issues/334), [#335](https://github.com/hypothesis/h/issues/335) and [#710](https://github.com/hypothesis/h/issues/710))
-- [ ] Local PDF support ([issue #770](https://github.com/hypothesis/h/issues/770))
-- [ ] Automatically search for multiple copies of the same document ([issue #772](https://github.com/hypothesis/h/issues/772))
-- [ ] Ability to link quotes back the their sources, and transparent annotating ([issue #773](https://github.com/hypothesis/h/issues/773))
-- [ ] transcending the language barrier 1: transparent annotation of translated documents ([issue #774](https://github.com/hypothesis/h/issues/774))
-- [ ] transcending the language barrier 2: offering automatic translations of annotations ([issue #775](https://github.com/hypothesis/h/issues/775))
