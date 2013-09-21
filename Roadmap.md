@@ -135,4 +135,4 @@
 - [ ] Automatically search for multiple copies of the same document ([issue #772](https://github.com/hypothesis/h/issues/772))
 - [ ] Ability to link quotes back the their sources, and transparent annotating ([issue #773](https://github.com/hypothesis/h/issues/773))
 - [ ] transcending the language barrier 1: transparent annotation of translated documents ([issue #774](https://github.com/hypothesis/h/issues/774))
-- [ ] transcending the language barrier 2: offering automatic translations of annotations enhancement snake ([issue #775](https://github.com/hypothesis/h/issues/775))
+- [ ] transcending the language barrier 2: offering automatic translations of annotations ([issue #775](https://github.com/hypothesis/h/issues/775))
