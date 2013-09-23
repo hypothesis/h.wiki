@@ -47,6 +47,7 @@
     - [ ] Interframe communication
         - [ ] Being able to target an iFrame for use with [Epub.js](https://github.com/fchasen/epub.js) and others.
         - [ ] Listening mode
+        - [ ] Enable turning off h. from page action icon ([issue 468](https://github.com/hypothesis/h/issues/468))
     - [X] Unit/functional testing
 
 
