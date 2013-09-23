@@ -56,14 +56,14 @@
     - [ ] Better test coverage
     - [ ] Exception handling (rollbar, source maps, etc) (issues [#347](https://github.com/hypothesis/h/issues/347) and [#393](https://github.com/hypothesis/h/issues/393))
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
+- [ ] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
+    - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
     - [ ] Link-only annotation view ([issue #424](https://github.com/hypothesis/h/issues/424))
 - [ ] Social views ([issue #535](https://github.com/hypothesis/h/issues/535), [specs](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing))
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
-- [ ] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
-    - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
 - [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
