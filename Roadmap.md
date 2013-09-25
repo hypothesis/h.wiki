@@ -132,3 +132,4 @@
 - [ ] Separation of the discourse of the subject matter from speech acts ([issue #667](https://github.com/hypothesis/h/issues/667))
 - [ ] entity-context annotations ([issue #766](https://github.com/hypothesis/h/issues/766]))
 - [ ] Faster loading (async scan) (issues [#334](https://github.com/hypothesis/h/issues/334), [#335](https://github.com/hypothesis/h/issues/335) and [#710](https://github.com/hypothesis/h/issues/710))
+- [ ] Support for IE (10+) ([issue #585](https://github.com/hypothesis/h/issues/585))
