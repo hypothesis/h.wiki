@@ -50,7 +50,6 @@
         - [ ] Enable turning off h. from page action icon ([issue 468](https://github.com/hypothesis/h/issues/468))
     - [X] Unit/functional testing
 
-
 ### Post MVP Features
 - [ ] Architecture / infrastructure work
     - [ ] Better test coverage
@@ -65,12 +64,14 @@
     - [ ] Link-only annotation view ([issue #424](https://github.com/hypothesis/h/issues/424))
     - [ ] Social views ([issue #535](https://github.com/hypothesis/h/issues/535), [specs](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing))
 - [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
+- [ ] Realtime updating ([issue #209](https://github.com/hypothesis/h/issues/209))
 - [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.) ([issue 
 #581](https://github.com/hypothesis/h/issues/581))
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
 - [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
+- [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Math support ([issue #720](https://github.com/hypothesis/h/issues/720))
 - [ ] Print-friendly mode for streams ([issue #716](https://github.com/hypothesis/h/issues/716))
 - [ ] Following & other social features ([issue #131](https://github.com/hypothesis/h/issues/131) and possibly others)
@@ -83,11 +84,9 @@
     - [ ] User profiles ([issue #128](https://github.com/hypothesis/h/issues/128))
 - [ ] RSS for streams ([issue #391](https://github.com/hypothesis/h/issues/391))
 - [ ] Style 404 page ([issue #480](https://github.com/hypothesis/h/issues/480))
-- [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Embedded annotations ([issue #141](https://github.com/hypothesis/h/issues/141); [early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - [ ] Tagging V2: reference external ontologies ([issue #142](https://github.com/hypothesis/h/issues/142), [specs](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit))
 - [ ] Author identification.
-- [ ] Realtime updating ([issue #209](https://github.com/hypothesis/h/issues/209))
 - [ ] Hypothes.is Flavored Markdown (Clickable @username, #tag and $annotationid links in annotations, going to the right place.) ([issue #763](https://github.com/hypothesis/h/issues/763))- [ ] Annotating w/ images ([issue #600](https://github.com/hypothesis/h/issues/600))
 - [ ] Hypothesis.js packaging
 - [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
