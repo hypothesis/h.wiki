@@ -51,6 +51,7 @@
     - [X] Unit/functional testing
 
 ### Post MVP Features
+- [X] Wordpress Plugin ([early but fully functional version](http://wordpress.org/plugins/hypothesis/))
 - [ ] Architecture / infrastructure work
     - [ ] Better test coverage
     - [ ] Exception handling (rollbar, source maps, etc) (issues [#347](https://github.com/hypothesis/h/issues/347) and [#393](https://github.com/hypothesis/h/issues/393))
@@ -92,7 +93,6 @@
 - [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Quotation autocomplete
 - [ ] Readers packed w/ extension (pdf.js, epub.js, readium.js) ([issue #512](https://github.com/hypothesis/h/issues/512) about PDF.js))
-- [ ] Wordpress Plugin ([early but fully functional version](http://wordpress.org/plugins/hypothesis/))
 - [ ] Wiki-style annotations / Collaborative authorship ([issue #300](https://github.com/hypothesis/h/issues/300))
 - [ ] Experiment w/ sticky-note style UI in certain circumstances? ([issue #341](https://github.com/hypothesis/h/issues/341))
 - [ ] Heatmap vs. Document Map option.
