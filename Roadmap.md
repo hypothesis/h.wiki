@@ -64,11 +64,12 @@
 - [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
     - [ ] Link-only annotation view ([issue #424](https://github.com/hypothesis/h/issues/424))
     - [ ] Social views ([issue #535](https://github.com/hypothesis/h/issues/535), [specs](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing))
+- [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
+- [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.) ([issue 
+#581](https://github.com/hypothesis/h/issues/581))
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
-- [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
-- [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.) ([issue #581](https://github.com/hypothesis/h/issues/581))
 - [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
 - [ ] Math support ([issue #720](https://github.com/hypothesis/h/issues/720))
 - [ ] Print-friendly mode for streams ([issue #716](https://github.com/hypothesis/h/issues/716))
