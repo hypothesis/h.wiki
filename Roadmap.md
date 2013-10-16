@@ -88,7 +88,8 @@
 - [ ] Embedded annotations ([issue #141](https://github.com/hypothesis/h/issues/141); [early version](http://hypothes.is/blog/embedded-annotations)) _use case for H2O_
 - [ ] Tagging V2: reference external ontologies ([issue #142](https://github.com/hypothesis/h/issues/142), [specs](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit))
 - [ ] Author identification.
-- [ ] Hypothes.is Flavored Markdown (Clickable @username, #tag and $annotationid links in annotations, going to the right place.) ([issue #763](https://github.com/hypothesis/h/issues/763))- [ ] Annotating w/ images ([issue #600](https://github.com/hypothesis/h/issues/600))
+- [ ] Hypothes.is Flavored Markdown (Clickable @username, #tag and $annotationid links in annotations, going to the right place.) ([issue #763](https://github.com/hypothesis/h/issues/763))
+- [ ] Annotating w/ images ([issue #600](https://github.com/hypothesis/h/issues/600))
 - [ ] Hypothesis.js packaging
 - [ ] Hightlighting Mode V2 Support for an Amazon Kindle like Popular Highlights ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Quotation autocomplete
