@@ -59,7 +59,7 @@
 - [ ] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
     - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Image annotation ([issue #380](https://github.com/hypothesis/h/issues/380))
-- [ ] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
+- [X] Streams + Search ([issue #719](https://github.com/hypothesis/h/issues/719))
 - [ ] Simple anti-spam controls ([hover over anyone but woah2, click downward arrow for flag menu](http://jtremback.github.com/fakebarDos/build-82150b4/index.html)) _requested by law group_
 - [ ] Groups (issues: [#120](https://github.com/hypothesis/h/issues/120), [#121](https://github.com/hypothesis/h/issues/120), [#495](https://github.com/hypothesis/h/issues/495); [specs](https://docs.google.com/document/d/17HDaujAt5P9o5x2Yinr8jL_tZS_3Zd36VBYbpPz-bkM/edit?usp=sharing))   _requested 3x by law group_
     - [ ] Link-only annotation view ([issue #424](https://github.com/hypothesis/h/issues/424))
