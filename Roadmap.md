@@ -69,7 +69,7 @@
 - [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.) ([issue 
 #1004](https://github.com/hypothesis/h/issues/1004))
 - [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
-- [ ] Upvote / downvote moderation & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
+- [ ] Upvote / downvote moderation ([issue #59](https://github.com/hypothesis/h/issues/59)) & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
