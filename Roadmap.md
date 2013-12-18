@@ -66,7 +66,7 @@
     - [ ] Social views ([issue #535](https://github.com/hypothesis/h/issues/535), [specs](https://docs.google.com/document/d/1bXRjm7rL8xlwsb-kXiRfxSeB8qLShSzmG1MP6cB7JI8/edit?usp=sharing))
 - [ ] Views and sorts ([issue #640](https://github.com/hypothesis/h/issues/640))
 - [ ] Realtime updating ([issue #209](https://github.com/hypothesis/h/issues/209))
-- [ ] Alerts / notifications (via email-- replies, follows, new annotations, stored searches, etc.) ([issue 
+- [ ] Alerts / notifications (via email-- replies, follows, mentions, new annotations, stored searches, etc.) ([issue 
 #1004](https://github.com/hypothesis/h/issues/1004))
 - [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
 - [ ] Upvote / downvote moderation ([issue #59](https://github.com/hypothesis/h/issues/59)) & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
