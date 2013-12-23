@@ -42,7 +42,7 @@
 - [X] [Highlighting Mode for researchers v1](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit?usp=sharing) ([issue #530](https://github.com/hypothesis/h/issues/530))
 - [X] [Unattached/unanchored annotations](https://docs.google.com/document/d/1KG6AoTPzI4_r3K996ggqR18qi_jdoogBjLpU9ytDEjQ/edit?usp=sharing) ([issue #115](https://github.com/hypothesis/h/issues/115))
 - [X] [Notifications of new annotations](https://docs.google.com/a/hypothes.is/document/d/1gD38gLJB7uxf2NZDqbuxUF1gRzHpqLhxkqNf5IVn8As) - click to load (simplified version of realtime updating) ([issue #568](https://github.com/hypothesis/h/issues/568))
-- [ ] Appify the website (login, register, etc)
+- [ ] Appify the website (login, register, reply, etc)
 - [ ] Architecture / infrastructure work
     - [X] Interframe communication
         - [X] Being able to target an iFrame for use with [Epub.js](https://github.com/fchasen/epub.js) and others.
