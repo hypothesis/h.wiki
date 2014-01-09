@@ -71,7 +71,7 @@
 - [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
 - [ ] Upvote / downvote moderation ([issue #59](https://github.com/hypothesis/h/issues/59) & [some design thinking](http://jtremback.github.io/fakebarUno/build-e7f7897/index.html)) & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
-- [ ] Login with Twitter and Oauth
+- [ ] Login with Oauth
 
 ### Future Features
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
