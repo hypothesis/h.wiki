@@ -71,6 +71,7 @@
 - [ ] Direct linking V2 ([issue #769](https://github.com/hypothesis/h/issues/769), [specs](https://docs.google.com/a/hypothes.is/document/d/1x9e7jX3Xor6kMpU0cqD0wV8Om8Mxa2VEvH3zGBPLx3c/edit)) (Peter Bol req, req by law group & unanimously req'd by journalists)
 - [ ] Upvote / downvote moderation ([issue #59](https://github.com/hypothesis/h/issues/59) & [some design thinking](http://jtremback.github.io/fakebarUno/build-e7f7897/index.html)) & meta-moderation ([wiki](Matching-Metamoderators)) ([needs work](http://jtremback.github.com/actStreamMock/build-1327dbf/index.html))
 - [ ] Account functions (Change email address, delete account, profile info) (issues [#551](https://github.com/hypothesis/h/issues/551), [#632](https://github.com/hypothesis/h/issues/632))
+- [ ] Login with Twitter and Oauth
 
 ### Future Features
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
@@ -81,7 +82,7 @@
     - [ ] "Humble" or Follower-only visibility mode ([issue #536](https://github.com/hypothesis/h/issues/536))
 - [ ] Favoriting (hover any annotation and click on the star icon to favorite the annotation) ([issue #119](https://github.com/hypothesis/h/issues/119), [mockup](http://jtremback.github.com/fakebarDos/build-82150b4/index.html))
 - [X] User documentation ([issue #680](https://github.com/hypothesis/h/issues/680))
-- [ ] Login with Twitter and Oauth
+- [ ] Support for IE (10+) ([issue #585](https://github.com/hypothesis/h/issues/585))
 - [ ] Feedback system ([PR #759](https://github.com/hypothesis/h/pull/759))
 - [ ] Settings panel (issues [#551](https://github.com/hypothesis/h/issues/551) and [#552](https://github.com/hypothesis/h/issues/552))
     - [ ] User profiles ([issue #128](https://github.com/hypothesis/h/issues/128))
@@ -135,4 +136,3 @@
 - [ ] Separation of the discourse of the subject matter from speech acts ([issue #667](https://github.com/hypothesis/h/issues/667))
 - [ ] entity-context annotations ([issue #766](https://github.com/hypothesis/h/issues/766]))
 - [ ] Faster loading (async scan) (issues [#334](https://github.com/hypothesis/h/issues/334), [#335](https://github.com/hypothesis/h/issues/335) and [#710](https://github.com/hypothesis/h/issues/710))
-- [ ] Support for IE (10+) ([issue #585](https://github.com/hypothesis/h/issues/585))
