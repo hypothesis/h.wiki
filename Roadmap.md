@@ -75,6 +75,7 @@
 
 ### Future Work
 - [ ] Export annotations to HTML, text, csv, json? (issues [#394](https://github.com/hypothesis/h/issues/394) and [#490](https://github.com/hypothesis/h/issues/490))
+- [ ] Always-on Mode v2 (onhover show annotation cards) ([issue #620] (https://github.com/hypothesis/h/issues/620))
 - [ ] Highlight mode v1.5 (color separation for highlights vs annotations) ([issue #622](https://github.com/hypothesis/h/issues/622), [specs](https://docs.google.com/document/d/1QSKY_Lc5et4F0pwu0d4AttxIME_E4rjaCHzuwQIgiyc/edit), [further discussion](https://docs.google.com/document/d/1kRVMVI1Pt2YdlDMfT3WESxa3rL7YqZj0xsHHG23GhHU/edit))
 - [ ] Math support ([issue #720](https://github.com/hypothesis/h/issues/720))
 - [ ] Print-friendly mode for streams ([issue #716](https://github.com/hypothesis/h/issues/716))
