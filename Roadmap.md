@@ -13,7 +13,7 @@
 - [X] replies
 - [X] Markdown (Done 11/15/2012)
 
-### Extension release (0.1) - CURRENT / IN DEVELOPMENT
+### Extension release - CURRENT / IN DEVELOPMENT
 - [X] Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [X] UI polish (streams, standalone)
 - [X] Annotations should show up in sidebar when launched if available ([issue #464](https://github.com/hypothesis/h/issues/464)) (done w/ multi-frame)
@@ -33,7 +33,7 @@
 - [X] Two annotation bug ([issue #328](https://github.com/hypothesis/h/issues/328))
 
 
-### MVP release (target: Sep 1, 2013)
+### MVP release (0.1 target: Feb 1, 2014)
 - [X] Simple new user tour / help tips ([issue #469](https://github.com/hypothesis/h/issues/469))
 - [X] [Basic Tagging](https://docs.google.com/document/d/1hdoxJZMxf2MCwT5IwuHvrkJ3s9qXCvtJx6oEP4QB5IE/edit?usp=sharing) ([issue #514](https://github.com/hypothesis/h/issues/514))
 - [X] [Control Bar](https://docs.google.com/document/d/1meXJaS1OdkrvC4-veCE4w5o9O9pP0tHO-7PsIzHTCt0/edit?usp=sharing) (done in alpha)
@@ -46,11 +46,11 @@
 - [ ] Architecture / infrastructure work
     - [X] Interframe communication
         - [X] Being able to target an iFrame for use with [Epub.js](https://github.com/fchasen/epub.js) and others.
-    - [ ] Listening mode ([issue 43](https://github.com/hypothesis/h/issues/43))
     - [ ] Enable turning off h. from page action icon ([issue 468](https://github.com/hypothesis/h/issues/468))
     - [X] Unit/functional testing
 
 ### Post MVP Features
+- [ ] Listening mode ([issue 43](https://github.com/hypothesis/h/issues/43))
 - [X] Wordpress Plugin ([early but fully functional version](http://wordpress.org/plugins/hypothesis/))
 - [ ] Architecture / infrastructure work
     - [ ] Better test coverage
