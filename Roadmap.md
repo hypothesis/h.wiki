@@ -57,6 +57,7 @@
     - [ ] Exception handling (rollbar, source maps, etc) (issues [#347](https://github.com/hypothesis/h/issues/347) and [#393](https://github.com/hypothesis/h/issues/393))
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
 - [ ] Relate HTTP and HTTPS  ([issue #1030](https://github.com/hypothesis/h/issues/1030))
+- [ ] Social: Sharing via twitter, facebook ([issue #122](https://github.com/hypothesis/h/issues/122))
 - [X] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
 - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Image annotation ([issue #380](https://github.com/hypothesis/h/issues/380))
@@ -121,7 +122,6 @@
     - [ ] Use conneg for REST API Versioning (for smooth upgrades) (issue [#733](https://github.com/hypothesis/h/issues/733))
     - [ ] Search in annotation body using the rendered form, not the source (issue [#677](https://github.com/hypothesis/h/issues/677))
 - [ ] Provide alternate methods for selecting text ([issue #382](https://github.com/hypothesis/h/issues/382)) _requested by @IanMulvany of PeerJ_
-- [ ] Social: Sharing via twitter, facebook ([issue #122](https://github.com/hypothesis/h/issues/122))
 - [ ] Identity: Login with Mozilla persona (issues [#126](https://github.com/hypothesis/h/issues/126), [#348](https://github.com/hypothesis/h/issues/348))
 - [ ] Client-side encryption ([issue #344](https://github.com/hypothesis/h/issues/344))
 - [ ] Keyboard shortcuts ([issue #722](https://github.com/hypothesis/h/issues/722)) _requested by [@aculich](https://github.com/aculich)_
