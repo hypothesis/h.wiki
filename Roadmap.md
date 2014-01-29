@@ -56,6 +56,7 @@
     - [ ] Better test coverage
     - [ ] Exception handling (rollbar, source maps, etc) (issues [#347](https://github.com/hypothesis/h/issues/347) and [#393](https://github.com/hypothesis/h/issues/393))
     - [ ] Auth out of the sidebar see the app.net hackathon branch.
+- [ ] Relate HTTP and HTTPS  ([issue #1030](https://github.com/hypothesis/h/issues/1030))
 - [X] PDF support ([wiki](PDF), [issue #758](https://github.com/hypothesis/h/issues/758))
 - [ ] FF extension ([issue #43](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [ ] Image annotation ([issue #380](https://github.com/hypothesis/h/issues/380))
