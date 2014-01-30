@@ -13,7 +13,7 @@
 - [X] replies
 - [X] Markdown (Done 11/15/2012)
 
-### Extension release 
+### Extension release - Done
 - [X] Chrome extension ([issue](https://github.com/hypothesis/h/issues/43), [wiki](Browser-extension))
 - [X] UI polish (streams, standalone)
 - [X] Annotations should show up in sidebar when launched if available ([issue #464](https://github.com/hypothesis/h/issues/464)) (done w/ multi-frame)
