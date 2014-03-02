@@ -1,1 +1,1 @@
-Moved to https://docs.hypothes.is/roadmap
+Moved to http://docs.hypothes.is/roadmap
