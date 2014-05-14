@@ -1,0 +1,29 @@
+At Hypothesis we use [dokku](https://github.com/progrium/dokku) to deploy test instances for feedback and QA.
+
+Talk to @tilgovi, @csillag, or @gergely-ujvari if you would like to upload a public key so that you can share your branches on the [Hypothesis dokku](https://*.dokku.hypothes.is/).
+
+Once you've got your key set up, it's simple to deploy. The following command will deploy the branch named "feature" to the subdomain "feature".
+
+```bash
+$ git push dokku@dokku.hypothes.is:feature feature:master
+```
+
+Since the backend has a service dependencies and it's convenient to share them amongst several test instances some services are deployed in other docker containers.
+
+The first time you push an application you must configure its docker options to link it to the dependent containers.
+
+```bash
+$ ssh dokku@dokku.hypothes.is docker-options:add feature --link elasticsearch:elasticsearch
+$ ssh dokku@dokku.hypothes.is docker-options:add feature --link postfix:mail
+$ ssh dokku@dokku.hypothes.is deploy feature
+```
+
+At this point, https://feature.dokku.hypothes.is/ should be hosting the instance.
+
+You may find that race conditions in the asset pipeline cause a few errors on the first request. Simply refresh the page and everything should be working!
+
+To debug, check the logs for the instance:
+
+```bash
+$ ssh dokku@dokku.hypothes.is logs feature
+```
