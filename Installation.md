@@ -6,7 +6,7 @@ Feel free to add a section for a new platform, particularly if you think it may 
 * [Debian](https://raw.github.com/hypothesis/h/master/INSTALL.Debian.rst)
 * [Fedora](https://raw.github.com/hypothesis/h/master/INSTALL.Fedora.rst)
 * [Ubuntu](https://raw.github.com/hypothesis/h/master/INSTALL.Ubuntu.rst)
-* [OS X](https://raw.github.com/hypothesis/h/develop/INSTALL.OSX.rst)
+* [OS X](https://raw.github.com/hypothesis/h/master/INSTALL.OSX.rst)
 * [Generic](https://raw.github.com/hypothesis/h/master/INSTALL.rst)
 
 ## Other, community-contributed instructions
