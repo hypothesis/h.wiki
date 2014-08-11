@@ -16,7 +16,7 @@ The first time you push an application you must configure its docker options to 
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link elasticsearch:elasticsearch
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link mail_ambassador:mail
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link redis:redis
-$ ssh dokku@dokku.hypothes.is deploy feature
+$ ssh dokku@dokku.hypothes.is config:set feature SESSION_SECRET=`head -c24 /dev/urandom | base64 | tr -d '\n'`
 ```
 
 At this point, https://feature.dokku.hypothes.is/ should be hosting the instance.
