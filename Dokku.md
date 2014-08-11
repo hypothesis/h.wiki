@@ -15,6 +15,7 @@ The first time you push an application you must configure its docker options to 
 ```bash
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link elasticsearch:elasticsearch
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link mail_ambassador:mail
+$ ssh dokku@dokku.hypothes.is docker-options:add feature --link redis:redis
 $ ssh dokku@dokku.hypothes.is deploy feature
 ```
 
