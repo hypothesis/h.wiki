@@ -28,3 +28,26 @@ To debug, check the logs for the instance:
 ```bash
 $ ssh dokku@dokku.hypothes.is logs feature
 ```
+
+Extra commands can be listed with the `help` command:
+
+```bash
+$ ssh dokku@dokku.hypothes.is help
+    backup:export [file]                            Export dokku configuration files
+    backup:import [file]                            Import dokku configuration files
+    config <app>                                    display the config vars for an app
+    config:get <app> KEY                            display a config value for an app
+    config:set <app> KEY1=VALUE1 [KEY2=VALUE2 ...]  set one or more config vars
+    config:unset <app> KEY1 [KEY2 ...]              unset one or more config vars
+    delete <app>                                    Delete an application
+    docker-options:add <app> OPTIONS_STRING         add an option string an app
+    docker-options <app>                            display docker options for an app
+    docker-options:remove <app> OPTIONS_STRING      remove an option string from an app
+    help            Print the list of commands
+    logs <app> [-t]                                 Show the last logs for an application (-t follows)
+    plugins-install Install active plugins
+    plugins         Print active plugins
+    run <app> <cmd>                                 Run a command in the environment of an application
+    url <app>                                       Show the URL for an application
+    version                                         Print dokku's version
+```
