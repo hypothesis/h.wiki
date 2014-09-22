@@ -25,7 +25,7 @@ Thematic roadmaps: [News](wiki/news), [Law](wiki/law), [Policy](wiki/policy), [E
 
 ### Issues
 
-We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and try to bucket them as ["cake" (easy)](https://github.com/hypothesis/h/issues?labels=cake&milestone=&page=1&state=open), ["steak" (meaty)](https://github.com/hypothesis/h/issues?labels=steak&milestone=&page=1&state=open) and ["snake" (thorny)](https://github.com/hypothesis/h/issues?labels=snake&milestone=&page=1&state=open).
+We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and try to label small tickets ideal for those new to the project under ["New Contributor Friendly"](https://github.com/hypothesis/h/labels/New%20Contributor%20Friendly).
 
 ### Work Areas
 
