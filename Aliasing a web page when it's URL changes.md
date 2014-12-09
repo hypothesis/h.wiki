@@ -1,6 +1,4 @@
-From time to time a website may change it's domain structure for example moving from `m.example.com` to `www.example.com` or similar. In these cases the annotations created on pages hosted on this domain will no longer appear.
-
-To fix this we can tell the annotation server that the two domains are equivalent.
+From time to time a webpage may change its URL, but for the system the new page is not related to the old page so existing annotations will not appear anymore. To fix this we can tell the annotation server that the two URLs are equivalent. The same trick can be used when a page is hosted on different locations, for example a cross-posted blog post.
 
 The approach is to create an annotation with manually crafted document metadata, mentioning both the old and the new URI for this document. From then onward, annotator-store will retrieve annotations for both these URIs whenever annotations for either of them are requested. To insert such an equivalence:
 
