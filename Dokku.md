@@ -5,7 +5,7 @@ Talk to @tilgovi, @csillag, or @gergely-ujvari if you would like to upload a pub
 Once you've got your key set up, it's simple to deploy. The following command will deploy the branch named "feature" to the subdomain "feature".
 
 ```bash
-$ git push dokku@dokku.hypothes.is:feature feature:master
+$ git push dokku@dokku.int.hypothes.is:feature feature:master
 ```
 
 Since the backend has a service dependencies and it's convenient to share them amongst several test instances some services are deployed in other docker containers.
@@ -13,10 +13,11 @@ Since the backend has a service dependencies and it's convenient to share them a
 The first time you push an application you must configure its docker options to link it to the dependent containers.
 
 ```bash
-$ ssh dokku@dokku.hypothes.is docker-options:add feature --link elasticsearch:elasticsearch
-$ ssh dokku@dokku.hypothes.is docker-options:add feature --link mail_ambassador:mail
-$ ssh dokku@dokku.hypothes.is docker-options:add feature --link redis:redis
-$ ssh dokku@dokku.hypothes.is config:set feature SESSION_SECRET=`head -c24 /dev/urandom | base64 | tr -d '\n'`
+$ ssh dokku@dokku.int.hypothes.is docker-options:add feature --link elasticsearch:elasticsearch
+$ ssh dokku@dokku.int.hypothes.is docker-options:add feature --link mail_ambassador:mail
+$ ssh dokku@dokku.int.hypothes.is docker-options:add feature --link redis:redis
+$ ssh dokku@dokku.int.hypothes.is config:set feature MODEL_CREATE_ALL=true 
+$ ssh dokku@dokku.int.hypothes.is config:set feature SECRET_KEY=`head -c24 /dev/urandom | base64 | tr -d '\n'`
 ```
 
 At this point, https://feature.dokku.hypothes.is/ should be hosting the instance.
@@ -26,13 +27,13 @@ You may find that race conditions in the asset pipeline cause a few errors on th
 To debug, check the logs for the instance:
 
 ```bash
-$ ssh dokku@dokku.hypothes.is logs feature
+$ ssh dokku@dokku.int.hypothes.is logs feature
 ```
 
 Extra commands can be listed with the `help` command:
 
 ```bash
-$ ssh dokku@dokku.hypothes.is help
+$ ssh dokku@dokku.int.hypothes.is help
     backup:export [file]                            Export dokku configuration files
     backup:import [file]                            Import dokku configuration files
     config <app>                                    display the config vars for an app
