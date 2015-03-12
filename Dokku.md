@@ -7,6 +7,7 @@ Since the backend has a service dependencies and it's convenient to share them a
 The first time you push an application you must configure its docker options to link it to the dependent containers.
 
 ```bash
+$ ssh dokku@dokku.hypothes.is apps:create feature
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link elasticsearch:elasticsearch
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link mail_ambassador:mail
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link nsqd:nsqd
