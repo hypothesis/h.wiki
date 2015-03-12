@@ -2,13 +2,7 @@ At Hypothesis we use [dokku](https://github.com/progrium/dokku) to deploy test i
 
 Talk to @tilgovi, @csillag, or @gergely-ujvari if you would like to upload a public key so that you can share your branches on the [Hypothesis dokku](https://*.dokku.hypothes.is/).
 
-Once you've got your key set up, it's simple to deploy. The following command will deploy the branch named "feature" to the subdomain "feature".
-
-```bash
-$ git push dokku@dokku.hypothes.is:feature feature:master
-```
-
-Since the backend has a service dependencies and it's convenient to share them amongst several test instances some services are deployed in other docker containers.
+Since the backend has a service dependencies and it's convenient to share them amongst several test instances some services are deployed in docker containers.
 
 The first time you push an application you must configure its docker options to link it to the dependent containers.
 
@@ -17,7 +11,13 @@ $ ssh dokku@dokku.hypothes.is docker-options:add feature --link elasticsearch:el
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link mail_ambassador:mail
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link nsqd:nsqd
 $ ssh dokku@dokku.hypothes.is docker-options:add feature --link redis:redis
-$ ssh dokku@dokku.hypothes.is config:set feature MODEL_CREATE_ALL=true '\n'`
+$ ssh dokku@dokku.hypothes.is config:set feature MODEL_CREATE_ALL=true
+```
+
+The following command will deploy the branch named "feature" to the subdomain "feature".
+
+```bash
+$ git push dokku@dokku.hypothes.is:feature feature:master
 ```
 
 At this point, https://feature.dokku.hypothes.is/ should be hosting the instance.
