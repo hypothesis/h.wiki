@@ -25,7 +25,7 @@ At this point, https://feature.dokku.hypothes.is/ should be hosting the instance
 
 You may find that race conditions in the asset pipeline cause a few errors on the first request. Simply refresh the page and everything should be working!
 
-Email is captured by a [MailHog](https://github.com/mailhog/MailHog) instance and all email is visible from http://dokku.hypothes.is:8025.
+Mail is captured by a [MailHog](https://github.com/mailhog/MailHog) instance visible at http://dokku.hypothes.is:8025.
 
 To debug, check the logs for the instance:
 
