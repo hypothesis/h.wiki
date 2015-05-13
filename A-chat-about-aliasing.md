@@ -1,4 +1,4 @@
-_A chat transcript that was meant for the public IRC channel but inadvertently conducted in a private channel_
+_A chat transcript from May 13 2015 that was meant for the public IRC channel but inadvertently conducted in a private channel_
 
 3:22 PM <judell> so i wrote a post at http://blog.jonudell.net/2015/05/13/farewell-to-bookmarklets/ which is aliased to http://jonudell.net/h/farewell-01.html and http://jonudell.net/h/farewell-02.html  
 
