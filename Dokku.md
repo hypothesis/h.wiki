@@ -8,10 +8,10 @@ The first time you push an application you must configure its docker options to 
 
 ```bash
 $ ssh dokku@dokku.hypothes.is apps:create feature
-$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy "--link elasticsearch:elasticsearch"
-$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy "--link mail:mail"
-$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy "--link nsqd:nsqd"
-$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy "--link redis:redis"
+$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy \"--link elasticsearch:elasticsearch\"
+$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy \"--link mail:mail\"
+$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy \"--link nsqd:nsqd\"
+$ ssh dokku@dokku.hypothes.is docker-options:add feature deploy \"--link redis:redis\"
 $ ssh dokku@dokku.hypothes.is config:set feature MODEL_CREATE_ALL=true
 ```
 
