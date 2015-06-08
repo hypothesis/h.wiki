@@ -30,11 +30,11 @@ Mail is captured by a [MailHog](https://github.com/mailhog/MailHog) instance vis
 To debug, check the logs for the instance:
 
 ```bash
-$ ssh dokku@dokku.int.hypothes.is logs feature
+$ ssh dokku@dokku.hypothes.is logs feature
 ```
 
 Extra commands can be listed with the `help` command:
 
 ```bash
-$ ssh dokku@dokku.int.hypothes.is help
+$ ssh dokku@dokku.hypothes.is help
 ```
