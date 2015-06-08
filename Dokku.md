@@ -18,7 +18,7 @@ $ ssh dokku@dokku.hypothes.is config:set feature MODEL_CREATE_ALL=true
 The following command will deploy the branch named "feature" to the subdomain "feature".
 
 ```bash
-$ git push dokku@dokku.hypothes.is:feature feature:master
+$ git push dokku@dokku.hypothes.is:feature branch:master
 ```
 
 At this point, https://feature.dokku.hypothes.is/ should be hosting the instance.
