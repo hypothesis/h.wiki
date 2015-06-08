@@ -15,7 +15,7 @@ $ ssh dokku@dokku.hypothes.is docker-options:add feature deploy \"--link redis:r
 $ ssh dokku@dokku.hypothes.is config:set feature MODEL_CREATE_ALL=true
 ```
 
-The following command will deploy the branch named "feature" to the subdomain "feature".
+The following command will deploy the app named "feature" to the subdomain "feature" from branch "branch"
 
 ```bash
 $ git push dokku@dokku.hypothes.is:feature branch:master
