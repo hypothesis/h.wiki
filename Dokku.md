@@ -1,6 +1,6 @@
 At Hypothesis we use [dokku](https://github.com/progrium/dokku) to deploy test instances for feedback and QA.
 
-Talk to @tilgovi, or @nickstenning if you would like to upload a public key so that you can share your branches on the [Hypothesis dokku](https://*.dokku.hypothes.is/).
+Talk to @nickstenning if you would like to upload a public key so that you can share your branches on the [Hypothesis dokku](https://*.dokku.hypothes.is/).
 
 Since the backend has a service dependencies and it's convenient to share them amongst several test instances some services are deployed in docker containers.
 
