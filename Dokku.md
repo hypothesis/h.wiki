@@ -38,3 +38,24 @@ Extra commands can be listed with the `help` command:
 ```bash
 $ ssh dokku@dokku.hypothes.is help
 ```
+
+Running commands in the Docker containers
+-----------------------------------------
+
+The h [Dockerfile](https://github.com/hypothesis/h/blob/master/Dockerfile)
+uses the [honcho](https://pypi.python.org/pypi/honcho) command as its
+`ENTRYPOINT`, so to run a shell command in the context of the container you
+need to do `dokku run <dokku_app> run <command>` (the first `run` is the
+`dokku run` command, the second one is `honcho run`). For example to run the
+`hypothesis` command in the staging container:
+
+```bash
+$ ssh dokku@dokku.hypothes.is run stage run hypothesis -h
+```
+
+Most `hypothesis` subcommands will require you to give the configuration file
+path `conf/production.ini`, for example:
+
+```bash
+$ ssh dokku@dokku.hypothes.is run stage run hypothesis admin conf/production.ini seanh
+```
