@@ -1,1 +1,1 @@
-To make things as easy as possible for all downstream consumers of the project, h is deployed exclusively as a Docker container and instructors are available [here](https://github.com/hypothesis/h/blob/master/docs/INSTALL.rst).
+To make things as easy as possible for all downstream consumers of the project, h is deployed exclusively as a Docker container and instructions are available [here](https://github.com/hypothesis/h/blob/master/docs/INSTALL.rst).
