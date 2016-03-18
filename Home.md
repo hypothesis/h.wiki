@@ -1,10 +1,10 @@
-### Welcome to Hypothes.is - an open-source web annotation platform.
+### Welcome to Hypothesis - an open-source web annotation platform.
 
 This wiki is the main source of documentation for developers interested in using or contributing to the Hypothes.is Project.  You might also check out the main [Hypothes.is website](http://hypothes.is) for more information about the organization, our people and our mission.
 
 ### Installation
 
-* [How to install hypothes.is locally](wiki/installation).
+* [How to install Hypothesis locally](wiki/installation).
 * [Notes on automated testing](wiki/Testing).
 
 ### Roadmap
@@ -21,10 +21,6 @@ Thematic roadmaps: [News](wiki/news), [Law](wiki/law), [Policy](wiki/policy), [E
 
 * [Integrations](wiki/integration) with other software and services.
 * [Publisher Best Practices](wiki/publisher-best-practices)
-
-### Issues
-
-We maintain an active [issues](https://github.com/hypothesis/h/issues) list, and try to label small tickets ideal for those new to the project under ["New Contributor Friendly"](https://github.com/hypothesis/h/labels/New%20Contributor%20Friendly).
 
 ### Work Areas
 
