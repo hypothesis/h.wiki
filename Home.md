@@ -1,36 +1,23 @@
 ### Welcome to Hypothesis - an open-source web annotation platform.
 
-This wiki is the main source of documentation for developers interested in using or contributing to the Hypothes.is Project.  You might also check out the main [Hypothes.is website](http://hypothes.is) for more information about the organization, our people and our mission.
+This wiki is rather outdated. The main source of documentation for developers interested in using or contributing to the Hypothes.is Project is hosted at [Read the docs] (http://h.readthedocs.io/en/latest/).  There you will find documentation for:
 
-### Installation
+* Publishers embedding Hypothesis in their web pages.
+* Developers working with data stored in the Hypothesis service.
+* Contributors to the Hypothesis service and client.
 
-* [How to install Hypothesis locally](wiki/installation).
-* [Notes on automated testing](wiki/Testing).
+You might also check out the main [Hypothes.is website](http://hypothes.is) for more information about the organization, our people and our mission.
 
 ### Roadmap
 
-The project maintains a high level [roadmap](http://hypothes.is/roadmap/) of future versions, subject to ongoing revision.
+The project maintains a high level [roadmap](https://trello.com/b/2ajZ2dWe/public-roadmap) we update often. Please leave a comment or vote. 
 
-Thematic roadmaps: [News](wiki/news), [Law](wiki/law), [Policy](wiki/policy), [Education](wiki/edu), [Journals](wiki/journals), [Literature](wiki/lit)
+### Integration and use cases
 
-### Mockups
-
-[Mockups of key functionality](wiki/mockup-index) we have built or are intending to build.
-
-### Integration
-
-* [Integrations](wiki/integration) with other software and services.
-* [Publisher Best Practices](wiki/publisher-best-practices)
-
-### Work Areas
-
-* [Matching metamoderators](wiki/matching-metamoderators)
-* [Robust anchoring](wiki/robust-anchors) and [Fuzzy anchoring](wiki/fuzzy-anchoring)
-* [Linking to annotations](wiki/linking-to-an-annotation)
-* [Cross format annotations](wiki/cross-format-annotations)
-* [Reputation System Design Doc] (wiki/reputation-design-doc)
-* [Reputation System How To](https://docs.google.com/a/ucsc.edu/document/d/1pvS_a3kJyXa2hNoz4PeT_b2fkYMR4Zhr7B5jxadt5aw/edit#heading=h.gj320bhni5iv)
+* [Publisher Best Practices](https://hypothes.is/for-publishers/)
+* [Education](https://hypothes.is/education/)
+* [Bioscience](https://hypothes.is/bioscience/)
 
 ### Discuss / Listen / Lurk / Contact
 
-You can find [all the ways to talk to or listen to us here](wiki/Discuss,-Listen,-Lurk,-Contact).
+You can find [all the ways to talk to or listen to us here](http://h.readthedocs.io/en/latest/community/).
