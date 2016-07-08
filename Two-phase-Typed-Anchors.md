@@ -1,1 +1,0 @@
-Here is some explanation of our latest anchoring system, implemented in our (intentional, and temporal) fork of Annotator.
